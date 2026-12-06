@@ -274,6 +274,18 @@ View options, for both: `key` (render transposed), `simplifyChords`,
 after its sections. `hideNotes` leaves such notes out; a note the Structure
 names stays in its place either way.
 
+`hideLeadingBars` takes the `|` bar marks out of lyric lines: the ones that
+open a chord and the bare ones a bar-aligned lyric writes between syllables
+(`ទោស​|សោះ` reads `ទោស​សោះ`). `hideChords` does the same, so the pptx and
+slideshow decks never show them. A progression (`| G | D |`) and repeat signs
+(`|:`, `:|`) keep their bars.
+
+Left shown, the HTML renders put every bar of a lyric line in the chord row,
+above the syllable it leads — a bare one too, so a line with bars and no chords
+still gets a chord row. `text` lifts only a bar written directly against a
+chord (`|[G]` reads `|G` on the chord row) and keeps the bare ones in the lyric
+line, which is where `import_plain_text` reads them back from.
+
 ### Files
 
 | Tool | |
