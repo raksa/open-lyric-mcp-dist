@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { a as OPEN_LYRIC_MCP_VERSION, i as createOpenLyricMcpServer, n as runStdioServer, t as runHttpServer } from "./chunks/transports-Cv5Rf9dA.js";
+import { a as OPEN_LYRIC_MCP_VERSION, i as createOpenLyricMcpServer, n as runStdioServer, t as runHttpServer } from "./chunks/transports-BhNll5HZ.js";
 import { format } from "node:util";
 //#region src/mcp-common/console.ts
 /**

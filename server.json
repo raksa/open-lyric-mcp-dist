@@ -7,12 +7,12 @@
     "url": "https://github.com/raksa/open-lyric-mcp-dist",
     "source": "github"
   },
-  "version": "0.1.21",
+  "version": "0.1.22",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "open-lyric-mcp",
-      "version": "0.1.21",
+      "version": "0.1.22",
       "transport": {
         "type": "stdio"
       },
