@@ -39,7 +39,7 @@ export interface FenceTypeInfo {
     allowsDuplicates: boolean;
     /** The `Structure` code, or null (Config). */
     structureCode: string | null;
-    /** `lyric`, `progression`, `mixed`, `freeText` or `config` (reference §2). */
+    /** `lyric`, `progression`, `mixed`, `freeText`, `score` or `config` (reference §2). */
     bodyRule: string;
     bodyRuleDescription: string;
     /** The fence opening line, e.g. ```` ```ol:Verse 1 ````. */

@@ -149,17 +149,17 @@ why — an unknown section, a file outside the roots, an invalid key.
 | --- | --- |
 | `validate_song` | Every diagnostic, from the editor's validator. |
 | `parse_song` | The song object `{ config, sections }` (schema: `open-lyric://schema/song.schema.json`) plus the Markdown `preamble` outside the fences. |
-| `get_song_info` | Title and metadata, Structure step by step (with undeclared and unused parts), the sections, every chord, attachments, strumming patterns. |
+| `get_song_info` | Title and metadata, Structure step by step (with undeclared and unused parts), the sections, every chord, attachments, strumming patterns, and the scores `Score Notation` lists (`scoreNotation`; empty when the field is missing, and then the lyric view shows no score). |
 | `list_sections` | Each section fence in written order: part name, type, line range, whether Structure plays it. |
 | `get_section` | One section's body lines (`section`: its part name, e.g. `Verse 1`). |
 | `explain_structure` | A Structure value read step by step (`structure`, optionally with the song to check it against). |
-| `list_chords` | Every distinct chord: name, simplified triad, degree hints, diatonic or not. |
+| `list_chords` | Every distinct chord, the symbols over sheet music included: name, simplified triad, degree hints, diatonic or not. |
 
 ### Music theory
 
 | Tool | |
 | --- | --- |
-| `transpose_song` | Rewrites every `[Chord]` and progression chord and the Config `Key`. `toKey` (same mode as the song — a mode change is refused) or `semitones`. |
+| `transpose_song` | Rewrites every `[Chord]` and progression chord, the notes, keys and chord symbols of the sheet music, and the Config `Key`. `toKey` (same mode as the song — a mode change is refused) or `semitones`. |
 | `transpose_chord` | One chord by `semitones`, or `fromKey` → `toKey`, spelled the way the target key spells it. |
 | `get_key_chords` | A key's diatonic triads, and the keys Config accepts. |
 | `describe_chord` | Is the symbol valid Open Lyric, its name and simplified triad, and fingerings on `guitar` or `ukulele` (easiest first; `limit`). |
@@ -168,13 +168,13 @@ why — an unknown section, a file outside the roots, an invalid key.
 
 | Tool | |
 | --- | --- |
-| `create_song` | A new valid song from fields (`title` required; `key`, `tempo` — `72` becomes `72bpm` —, `time`, `locales`, `keywords`, `year`, `melody`, `attachments`, `strummingPatterns`, …) and `sections`. Structure defaults to every section once, in order, adjacent repeats merged (`Cx2`). |
+| `create_song` | A new valid song from fields (`title` required; `key`, `tempo` — `72` becomes `72bpm` —, `time`, `locales`, `keywords`, `year`, `melody`, `version` — `1` or `"2.3.4"` —, `attachments`, `strummingPatterns`, `scoreNotation` — the `Score` sections to show, such as `["Score 1"]`; every one by default —, …) and `sections`. Structure defaults to every section once, in order, adjacent repeats merged (`Cx2`), without any `Score`: sheet music is never a step of it. |
 | `song_from_json` | A song object → notation, validated. |
 | `import_plain_text` | Plain text in Open Lyric's own text layout (what `render_song` `text` produces: title/artist lines, a `Key: G, Tempo: 68bpm, Time: 4/4` line, `Section:` headings, indented chord/lyric lines) → notation. Unknown section labels are mapped and reported. |
 | `set_config_field` | Set, replace, or (empty `value`) remove one Config field; a new field goes in canonical order. Title and Structure cannot be removed. |
-| `add_section` | A new fence after the last one. Numbered types take the next free number unless `index` is given; its code is appended to Structure unless `appendToStructure: false`. |
-| `rename_section` | Rename, renumber or retype a section; every Structure step that plays it follows. |
-| `delete_section` | Remove a fence and every Structure step that plays it. |
+| `add_section` | A new fence after the last one. Numbered types take the next free number unless `index` is given; its code is appended to Structure unless `appendToStructure: false`. A `Score` has no code; it joins `Score Notation`, which the first score of a song adds. A song that has scores but no such field hides them, and stays that way. |
+| `rename_section` | Rename, renumber or retype a section; every Structure step that plays it follows, or its entry in `Score Notation`. A section retyped to `Score` leaves the Structure. |
+| `delete_section` | Remove a fence and every Structure step that plays it, or its entry in `Score Notation`. |
 | `set_section_lines` | Replace a section's whole body. |
 | `format_song` | The editor's Format Document as it runs with no language plugin: repeated invisible characters collapsed, trailing whitespace trimmed. A language's word-separator repair comes from its editor plugin, and none runs here: Khmer's (the km-KH plugin turns a space typed between Khmer letters into U+200B) is `fix_khmer` with `rules: ['word-separator']` on the Khmer Lint MCP server. When the song's `Locales` include Khmer (`km`, `km-KH`), the result carries a `hint` saying so. |
 | `apply_fixes` | Applies the `fix` of every diagnostic that has one — a near-miss fence header, a Config field name or value, a chord annotation, a repeat mark — then validates again and repeats while fixes are left (correcting a header can clear the Structure error it caused; at most 10 rounds; overlapping fixes wait for the next round). `applied` lists each fix made (`message`, `title`, and the 1-based `line` and `column` it was at); diagnostics with no known fix stay in `validation`. |
@@ -199,6 +199,11 @@ All HTML is static: the editor's in-place editing controls are removed, and
 what the editor makes clickable (chords, tempo, a pattern reference) is plain
 text.
 
+Sheet music (`ol:Score`) comes out as its ABC notation in every format, in the
+key the song is rendered in (the markdown view keeps the key it is written in).
+This server draws no staves; the Open Lyric apps do. `text` has the scores last,
+and the lyric view has them over the sections. Both follow `Score Notation`.
+
 `export_song` `format`: `docx` (Word, from the markdown view), `pptx` (text
 slides: a title slide, then each section in performance order, then the song
 notes the Structure leaves out; `theme`, default `dark`), `slideshow` (that
@@ -215,10 +220,10 @@ without it the file comes back as an embedded resource (base64 `blob` for
 docx/pptx, `text` for the rest). A `slideshow` page is about 100 KB, mostly
 its viewer: to keep one, give `outputPath`.
 
-The `pptx` and `slideshow` decks are lyrics only unless `hideChords` is
-`false`: chords, and lines that are only a chord progression, are left out,
-including a progression led by a `{p:}` or `{c:}` cue (which `hideChords`
-keeps in the other formats). Notation directives (`{p: #1}`, `{c: …}`) never
+The `pptx` and `slideshow` decks never have sheet music. They are lyrics only
+unless `hideChords` is `false`: chords, and lines that are only a chord
+progression, are left out, including a progression led by a `{p:}` or `{c:}` cue
+(which `hideChords` keeps in the other formats). Notation directives (`{p: #1}`, `{c: …}`) never
 reach a slide, and a line that held nothing else is left out. Each lyric slide has the song's title,
 the section's name, and the lyrics in a box. These options lay the deck out
 (the other formats ignore them, except `fontFace`, below):
@@ -269,10 +274,12 @@ the section's name, and the lyrics in a box. These options lay the deck out
 
 View options, for both: `key` (render transposed), `simplifyChords`,
 `hideChords`, `hideLeadingBars`, `hideStrummingPatterns`, `hideAttachments`,
-`showComments`, `hideNotes`, `section` (one part only — not for
+`showComments`, `hideNotes`, `hideScores`, `section` (one part only — not for
 `markdown-html`). An `ol:Note` the Structure leaves out follows the song,
 after its sections. `hideNotes` leaves such notes out; a note the Structure
-names stays in its place either way.
+names stays in its place either way. `hideScores` leaves the sheet music out
+of `text` and the lyric view. `hideChords` and `simplifyChords` apply to its
+chord symbols too.
 
 `hideLeadingBars` takes the `|` bar marks out of lyric lines: the ones that
 open a chord and the bare ones a bar-aligned lyric writes between syllables

@@ -30,6 +30,11 @@ export interface SongViewOptions {
      * it does not name), which otherwise follow the song.
      */
     hideNotes?: boolean;
+    /**
+     * Leave out the sheet music (`ol:Score`), which otherwise comes last in the
+     * text and over the sections in the lyric view.
+     */
+    hideScores?: boolean;
     /** Lyric view and text only: just this section (`Chorus`, `Verse 2` …). */
     section?: string;
 }

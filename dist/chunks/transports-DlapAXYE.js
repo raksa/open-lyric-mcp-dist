@@ -813,10 +813,13 @@ var CONFIG_LOCALE_VALUES = [
 ];
 //#endregion
 //#region src/plugins/OpenLyric/examples/example1.ol.md?raw
-var example1_ol_default = "# Extended Worship Build\r\n\r\nUse this example to test an extended worship flow with multiple bridges, instrumentals, repeat counts, and a final chorus.\r\n\r\n```ol:Config\r\n- Title: Extended Worship Build\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: E\r\n- Tempo: 70bpm\r\n- Time: 4/4\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u-d-\r\n	// Lift on the chorus\r\n	ddu--u | d-d-du\r\n- Structure: IV1x2Cx2V2x2Cx4IS1B1x6IS2B2x4B1x6IS1Cx4FO\r\n```\r\n\r\n```ol:Verse 1\r\n// Keys only on the first pass; band joins on the repeat\r\nTo the earth You humbly came,  The King of kings to take my place\r\nOn the cross You died for me,  Your mercy made a way for grace\r\n```\r\n\r\n```ol:Verse 2\r\nWhen I look upon Your face,  I see compassion without end\r\nThe Name of Jesus Christ our King,  My faithful healer and my friend\r\n```\r\n\r\n```ol:Intro\r\n||: C#m | B/D# | E | E :|| E |\r\n```\r\n\r\n```ol:Chorus\r\n|[C#m]Jesus, You carried my [B/D#]burden\r\n|[E]far beyond the reach of night\r\n// Drums build from here\r\n|[C#m]Jesus, You opened my [B/D#]future\r\n|[E]with resurrection light\r\n```\r\n\r\n```ol:Bridge 1\r\n// Six times through: add one layer each pass\r\n|[E]I am healed now      |[C#m]I am standing free\r\n    You have called me out  From all my slavery\r\n|[A]Every chain is broken |[B]Faith is rising here\r\n    Hearts awake in wonder  Love has drawn us near\r\n```\r\n\r\n```ol:Instrumental 1\r\n// Guitar takes the chorus melody\r\n{c: Gtr Solo } | E | C#m | A | B | (2x)\r\n```\r\n\r\n```ol:Instrumental 2\r\n{c: Keys + Gtr Solo } | E | C#m | A | B | (4x)\r\n```\r\n\r\n```ol:Bridge 2\r\n|[E]Oh....     |[C#m]Oh....     |[A]Oh....     |[B]Oh....\r\n```\r\n\r\n```ol:Outro\r\n{c: Piano + pads } | E | C#m | A | B |\r\n```\r\n\r\n```ol:Final-Chorus\r\n// Up a whole step from E to F#m\r\n|[F#m]Jesus, You carried my [C#]burden\r\n|[B]far beyond the reach of night\r\n|[F#m]Jesus, You opened my [C#]future\r\n|[B]with resurrection light\r\n// Hold the last chord, then straight into the outro\r\n```\r\n";
+var example1_ol_default = "# Extended Worship Build\n\nUse this example to test an extended worship flow with multiple bridges, instrumentals, repeat counts, and a final chorus.\n\n```ol:Config\n- Title: Extended Worship Build\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: E\n- Tempo: 70bpm\n- Time: 4/4\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u-d-\n	// Lift on the chorus\n	ddu--u | d-d-du\n- Structure: IV1x2Cx2V2x2Cx4IS1B1x6IS2B2x4B1x6IS1Cx4FO\n- Score Notation: Score 1\n```\n\n```ol:Verse 1\n// Keys only on the first pass; band joins on the repeat\nTo the earth You humbly came,  The King of kings to take my place\nOn the cross You died for me,  Your mercy made a way for grace\n```\n\n```ol:Verse 2\nWhen I look upon Your face,  I see compassion without end\nThe Name of Jesus Christ our King,  My faithful healer and my friend\n```\n\n```ol:Intro\n||: C#m | B/D# | E | E :|| E |\n```\n\n```ol:Chorus\n|[C#m]Jesus, You carried my [B/D#]burden\n|[E]far beyond the reach of night\n// Drums build from here\n|[C#m]Jesus, You opened my [B/D#]future\n|[E]with resurrection light\n```\n\n```ol:Bridge 1\n// Six times through: add one layer each pass\n|[E]I am healed now      |[C#m]I am standing free\n    You have called me out  From all my slavery\n|[A]Every chain is broken |[B]Faith is rising here\n    Hearts awake in wonder  Love has drawn us near\n```\n\n```ol:Instrumental 1\n// Guitar takes the chorus melody\n{c: Gtr Solo } | E | C#m | A | B | (2x)\n```\n\n```ol:Instrumental 2\n{c: Keys + Gtr Solo } | E | C#m | A | B | (4x)\n```\n\n```ol:Bridge 2\n|[E]Oh....     |[C#m]Oh....     |[A]Oh....     |[B]Oh....\n```\n\n```ol:Outro\n{c: Piano + pads } | E | C#m | A | B |\n```\n\n```ol:Final-Chorus\n// Up a whole step from E to F#m\n|[F#m]Jesus, You carried my [C#]burden\n|[B]far beyond the reach of night\n|[F#m]Jesus, You opened my [C#]future\n|[B]with resurrection light\n// Hold the last chord, then straight into the outro\n```\n\n```ol:Score 1\n// The chorus\nL:1/8\n\"C#m\"G2 EE B2 AG | \"B/D#\"F4 F2 z2 | \"E\"G3 F E3 F | G2 F2 E4 |\nw: Je-sus, You car-ried my bur-den far be-yond the reach of night.\n\"C#m\"G2 EE c2 BA | \"B/D#\"B4 F2 z2 | \"E\"E2 GA B2 (AG) | E6 z2 |]\nw: Je-sus, You o-pened my fu-ture with res-ur-rec-tion_ light.\n```\n";
+//#endregion
+//#region src/editor/assets/examples/editor-community-update.md?raw
+var editor_community_update_default = "# សេចក្ដីព្រាងព័ត៌មានសហគមន៍\n\n## សេចក្ដីសង្ខេប\n\nនេះជាគំរូសេចក្ដីប្រកាស សម្រាប់ទំព័រកែសម្រួលអត្ថបទ។\n\n## សេចក្ដីប្រកាស\n\n- ការហាត់សមនៅថ្ងៃសៅរ៍ ចាប់ផ្ដើមនៅម៉ោង ៨:៣០ ព្រឹក។\n- សូមយកឯកសារដែលបានបោះពុម្ព និងឧបករណ៍ផ្ទុកទិន្នន័យបម្រុងមកជាមួយ។\n- ការពិនិត្យចុងក្រោយ នឹងធ្វើឡើងបន្ទាប់ពីសម្រាកអាហារថ្ងៃត្រង់។\n\n## កំណត់ចំណាំ\n\n| ផ្នែក         | ភារកិច្ច              | អ្នកទទួលខុសត្រូវ   |\n| ------------- | --------------------- | ------------------ |\n| អ្នកទទួលភ្ញៀវ | ស្វាគមន៍ភ្ញៀវ         | តុព័ត៌មាន          |\n| ប្រព័ន្ធសំឡេង | ពិនិត្យម៉ាស៊ីនបញ្ចាំង | ក្រុមបច្ចេកទេស     |\n| ការអធិស្ឋាន   | រៀបចំការបិទកម្មវិធី   | អ្នកដឹកនាំកម្មវិធី |\n";
 //#endregion
 //#region src/editor/assets/examples/editor-welcome-note.md?raw
-var editor_welcome_note_default = "# Team Welcome Notes\n\n## Welcome\n\nWelcome to the editor workspace.\nintendedspellcheck\n\nThis page is for writing notes, adjusting formatting, and organizing content\nbefore converting it into anything else.\n\n## Checklist\n\n- Confirm the event title\n- Add speaker notes\n- Share the final draft\n\n> Plain markdown notes of any kind live comfortably in the editor page.\n";
+var editor_welcome_note_default = "# កំណត់ចំណាំស្វាគមន៍ក្រុមការងារ\n\n## សូមស្វាគមន៍\n\nសូមស្វាគមន៍មកកាន់កន្លែងសរសេរអត្ថបទ។\n\nទំព័រនេះសម្រាប់សរសេរកំណត់ចំណាំ កែសម្រួលទម្រង់អត្ថបទ និងរៀបចំខ្លឹមសារ\nមុននឹងយកទៅប្រើប្រាស់នៅកន្លែងផ្សេងទៀត។\n\n## បញ្ជីត្រួតពិនិត្យ\n\n- បញ្ជាក់ចំណងជើងកម្មវិធី\n- បន្ថែមកំណត់ចំណាំសម្រាប់អ្នកថ្លែង\n- ចែករំលែកសេចក្ដីព្រាងចុងក្រោយ\n\n## គន្លឹះ\n\n1. ចុច **រក្សាទុក** ដើម្បីរក្សាទុកឯកសារ។\n2. បើកក្ដារចុចខ្មែរ ដើម្បីវាយអក្សរខ្មែរ។\n3. ពិនិត្យអក្ខរាវិរុទ្ធ មុនពេលចែករំលែក។\n\n> កំណត់ចំណាំគ្រប់ប្រភេទ អាចសរសេរបានយ៉ាងងាយស្រួលនៅក្នុងទំព័រនេះ។\n";
 //#endregion
 //#region src/editor/html/markup-fragments.ts
 /**
@@ -870,11 +873,12 @@ function getDefaultPanelVisibilityForCurrentPage() {
 var DEFAULT_EDITOR_ONLY_DRAFT_EXAMPLE = {
 	id: "editor-welcome-note",
 	fileName: "editor-welcome-note.md",
-	title: "Welcome Note",
-	description: "Plain markdown welcome notes for the editor-only page.",
-	content: editor_welcome_note_default,
+	title: "កំណត់ចំណាំស្វាគមន៍",
+	description: "កំណត់ចំណាំស្វាគមន៍ បញ្ជីត្រួតពិនិត្យ និងគន្លឹះប្រើប្រាស់ទំព័រកែសម្រួលអត្ថបទ។",
+	content: editor_welcome_note_default.replace(/\r\n?/g, "\n"),
 	editorShellModes: [EDITOR_ONLY_SHELL_MODE]
 };
+editor_community_update_default.replace(/\r\n?/g, "\n");
 //#endregion
 //#region src/editor/scripts/default-draft-example.ts
 var DEFAULT_FULL_DRAFT_EXAMPLE = {
@@ -882,7 +886,7 @@ var DEFAULT_FULL_DRAFT_EXAMPLE = {
 	fileName: "example1.ol.md",
 	title: "Extended Worship Build",
 	description: "Extended worship flow with multiple bridges, instrumentals, repeat counts, and a final chorus.",
-	content: example1_ol_default,
+	content: example1_ol_default.replace(/\r\n?/g, "\n"),
 	editorShellModes: [FULL_EDITOR_SHELL_MODE]
 };
 function getDefaultDraftExample() {
@@ -893,7 +897,7 @@ getDefaultDraftExample();
 //#region src/editor/scripts/editor-metadata.ts
 var OPEN_LYRIC_EDITOR_INFO = Object.freeze({
 	name: "Open Lyric",
-	version: "0.1.9-dev"
+	version: "0.1.130"
 });
 function getCurrentEditorShell() {
 	return String(globalThis.document?.documentElement?.dataset?.editorShell ?? "").trim();
@@ -916,9 +920,18 @@ function getEditorSignature() {
 	if (editorName) return editorName;
 	return versionLabel ? `Editor ${versionLabel}` : "Editor";
 }
+/**
+* The top-bar badge's product label: the full shell (`open-lyric.html`) is
+* the Open Lyric app itself, the editor-only shell (`editor.html`) a plain
+* markdown editor.
+*/
+function getEditorBadgeLabel() {
+	return getCurrentEditorShell() === "editor-only" ? "Editor" : "OpenLyric";
+}
 function getEditorVersionBadgeText() {
+	const badgeLabel = getEditorBadgeLabel();
 	const versionLabel = formatEditorVersion();
-	return versionLabel ? `Editor ${versionLabel}` : "Editor";
+	return versionLabel ? `${badgeLabel} ${versionLabel}` : badgeLabel;
 }
 function getEditorMetadataTitle() {
 	return [getEditorSignature(), getCurrentBrowserLocationUrl()].filter(Boolean).join(" · ");
@@ -1046,11 +1059,13 @@ var CONFIG_FIELD_NAMES$1 = [
 	"Time",
 	"Theme",
 	"Structure",
+	"Score Notation",
 	"Genre",
 	"Style",
 	"Keywords",
 	"Year",
 	"Melody",
+	"Version",
 	"Attachments",
 	"Strumming Patterns"
 ];
@@ -1105,12 +1120,14 @@ var CONFIG_ENUM_FIELD_VALUES$1 = {
 };
 var CONFIG_PATTERN_FIELD_VALUES$1 = {
 	Tempo: /^[1-9]\d*bpm$/,
-	Year: /^[1-9]\d{3}$/
+	Year: /^[1-9]\d{3}$/,
+	Version: /^(?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*))*$/
 };
 /** What a value failing its {@link CONFIG_PATTERN_FIELD_VALUES} pattern is told. */
 var CONFIG_PATTERN_FIELD_MESSAGES$1 = {
 	Tempo: "Tempo must be a whole number of beats per minute then bpm, such as 76bpm.",
-	Year: "Year must be a four-digit year, such as 2024."
+	Year: "Year must be a four-digit year, such as 2024.",
+	Version: "Version must be a number or dotted numbers, such as 1 or 2.3.4."
 };
 var CONFIG_LOCALE_VALUE_SET = new Set(CONFIG_LOCALE_VALUES);
 var CONFIG_LOCALE_VALUES_BY_LOWERCASE = new Map(CONFIG_LOCALE_VALUES.map((localeTag) => [localeTag.toLowerCase(), localeTag]));
@@ -1201,15 +1218,15 @@ function normalizeConfigFieldName(fieldName) {
 	return CONFIG_FIELD_ALIASES[trimmedFieldName] || trimmedFieldName;
 }
 /**
-* Split a `Locales` value into its comma-separated tags, each with the offsets
-* it occupies inside the value text.
+* Split a comma-separated value — `Locales`, `Score Notation` — into its
+* entries, each with the offsets it occupies inside the value text.
 *
 * The offsets are what make this shared: validation turns them into marker
 * columns, and the Monaco completion turns them into a replace range. Empty
 * segments (a stray or trailing comma) are kept rather than dropped — an empty
 * entry is a thing to report, so it must survive the parse.
 */
-function parseConfigLocaleEntries(value, allowZeroWidthSpace = true) {
+function parseConfigListEntries(value, allowZeroWidthSpace = true) {
 	const text = String(value ?? "");
 	const entries = [];
 	let segmentStartOffset = 0;
@@ -1326,7 +1343,7 @@ var CHORD_QUALITY_SOURCE = String.raw`(?:maj|min|m|dim|aug)`;
 var CHORD_DECORATION_SOURCE = String.raw`(?:${CHORD_QUALITY_SOURCE}(?:${CHORD_EXTENSION_SOURCE})?|sus(?:2|4)?|(?:add|no|omit)${CHORD_EXTENSION_SOURCE}|${CHORD_EXTENSION_SOURCE})?`;
 var CHORD_SYMBOL_SOURCE = String.raw`[A-G](?:#|b)?${CHORD_DECORATION_SOURCE}(?:\/[A-G](?:#|b)?)?`;
 var CHORD_SYMBOL_RE = new RegExp(`^${CHORD_SYMBOL_SOURCE}`);
-var BARE_CHORD_RE$4 = new RegExp(`^${CHORD_SYMBOL_SOURCE}$`);
+var BARE_CHORD_RE$5 = new RegExp(`^${CHORD_SYMBOL_SOURCE}$`);
 var CHORD_ANNOTATION_RE = new RegExp(`^\\[${CHORD_SYMBOL_SOURCE}\\]$`);
 var INTRO_DIRECTIVE_RE = /^\{p:\s*#[1-9]\d*\s*\}/;
 var INSTRUMENTAL_DIRECTIVE_RE = /^\{c:\s*[A-Za-z0-9 +\-\/#]+\s*\}/;
@@ -1336,7 +1353,7 @@ var DEFAULT_DRAFT_EXAMPLE = getDefaultDraftExample();
 function hasChordProgressionText(value, allowZeroWidthSpace = true) {
 	const source = String(value ?? "");
 	if (!source.includes("|")) return false;
-	return source.replace(/(\{[^{}\r\n]+\}|\|\|:|\|:|:\|\||:\||\||\([1-9]\d*x\))/g, " ").split(allowZeroWidthSpace ? /[\s\u200B]+/u : /\s+/).some((segment) => BARE_CHORD_RE$4.test(segment));
+	return source.replace(/(\{[^{}\r\n]+\}|\|\|:|\|:|:\|\||:\||\||\([1-9]\d*x\))/g, " ").split(allowZeroWidthSpace ? /[\s\u200B]+/u : /\s+/).some((segment) => BARE_CHORD_RE$5.test(segment));
 }
 var DEFAULT_CONTENT = DEFAULT_DRAFT_EXAMPLE.content;
 var DEFAULT_PANEL_VISIBILITY = getDefaultPanelVisibilityForCurrentPage();
@@ -1353,6 +1370,7 @@ var state = {
 	openLyricSimplifyChords: false,
 	openLyricShowComments: true,
 	openLyricShowNotes: true,
+	openLyricShowScores: true,
 	openLyricStructureKeys: {},
 	theme: DEFAULT_THEME,
 	highlightInvisibleCharacters: true,
@@ -1518,6 +1536,7 @@ function resolveElementRefs(root = document) {
 		previewOpenLyricHideKeysBtn: root.querySelector("[data-ol-ref=\"previewOpenLyricHideKeysBtn\"]"),
 		previewOpenLyricShowCommentsToggle: root.querySelector("[data-ol-ref=\"previewOpenLyricShowCommentsToggle\"]"),
 		previewOpenLyricShowNotesToggle: root.querySelector("[data-ol-ref=\"previewOpenLyricShowNotesToggle\"]"),
+		previewOpenLyricShowScoresToggle: root.querySelector("[data-ol-ref=\"previewOpenLyricShowScoresToggle\"]"),
 		previewOpenLyricSimplifyBtn: root.querySelector("[data-ol-ref=\"previewOpenLyricSimplifyBtn\"]"),
 		previewSettings: root.querySelector("[data-ol-ref=\"previewSettings\"]"),
 		previewSettingsBtn: root.querySelector("[data-ol-ref=\"previewSettingsBtn\"]"),
@@ -1570,9 +1589,10 @@ var refs = resolveElementRefs();
 function syncEditorVersionBadge() {
 	if (!refs.editorVersionBadge) return;
 	const metadataLabel = getEditorMetadataTitle();
-	refs.editorVersionBadge.textContent = getEditorVersionBadgeText();
+	const badgeText = getEditorVersionBadgeText();
+	refs.editorVersionBadge.textContent = badgeText;
 	refs.editorVersionBadge.title = metadataLabel;
-	refs.editorVersionBadge.setAttribute("aria-label", metadataLabel);
+	refs.editorVersionBadge.setAttribute("aria-label", refs.editorVersionBadge instanceof HTMLAnchorElement ? `${badgeText}: open-lyric on npm (opens in a new tab)` : metadataLabel);
 }
 syncEditorVersionBadge();
 syncEditorActivityState();
@@ -1845,6 +1865,7 @@ var OLFenceDefinition = class {
 	* - `mixed` — decided per line: bare on a line that already reads as a
 	*   progression (a `|` beside a chord, or a `{c:}`/`{p:}` cue), `[G]`
 	*   everywhere else.
+	* - `quoted` — `"G"` before the note (sheet music).
 	*/
 	getPreviewChordInsertStyle() {
 		return "annotation";
@@ -2384,6 +2405,28 @@ function describeChordKey(chordKey) {
 	return `Chord ${normalizedChordKey}`;
 }
 //#endregion
+//#region src/plugins/OpenLyric/domain/score/score-notation.ts
+/**
+* The `Score Notation` field of `ol:Config`: which scores the lyric view
+* shows, and in what order — `- Score Notation: Score 1, Score 2`. A song
+* without the field shows none.
+*/
+var SCORE_NOTATION_FIELD = "Score Notation";
+var SCORE_NAME_RE$1 = /^Score(?: [1-9]\d*)?$/;
+/** Whether a section name is one of sheet music: `Score`, `Score 2`. */
+function isScoreName(partName) {
+	return SCORE_NAME_RE$1.test(partName);
+}
+/** The names a value lists, each once. */
+function parseScoreNotation(value) {
+	const names = parseConfigListEntries(value).map(({ text }) => text);
+	return Array.from(new Set(names.filter(Boolean)));
+}
+/** The scores to show, of the ones a song declares. */
+function selectShownScores(declaredScores, value) {
+	return parseScoreNotation(value).filter((partName) => declaredScores.includes(partName));
+}
+//#endregion
 //#region src/plugins/OpenLyric/domain/parser/fences/OLConfig.ts
 /**
 * The `Config` fields whose value is one line of free text the reader simply
@@ -2393,8 +2436,8 @@ function describeChordKey(chordKey) {
 * never opens the text panel still has to be able to put a title, an artist and
 * a copyright line on the song, and those are exactly the fields no menu can
 * offer choices for. Every other field already owns a purpose-built control
-* (`Key`, `Time`, `Tempo`, `Locales`, `Structure`, `Attachments`,
-* `Strumming Patterns`), so none of them appears here.
+* (`Key`, `Time`, `Tempo`, `Locales`, `Structure`, `Score Notation`,
+* `Attachments`, `Strumming Patterns`), so none of them appears here.
 */
 var EDITABLE_TEXT_CONFIG_FIELD_NAMES = /* @__PURE__ */ new Set([
 	"Title",
@@ -2407,7 +2450,8 @@ var EDITABLE_TEXT_CONFIG_FIELD_NAMES = /* @__PURE__ */ new Set([
 	"Style",
 	"Keywords",
 	"Year",
-	"Melody"
+	"Melody",
+	"Version"
 ]);
 /**
 * The field name the Config card prints: the translation the view options
@@ -2460,42 +2504,68 @@ function renderEditableTempoField(context, valueEntry) {
 	].join("");
 }
 /**
-* `Locales` as removable chips plus an add action — the Structure field's
-* editing model applied to a comma-separated list.
+* A comma-separated field — `Locales`, `Score Notation` — as removable chips
+* plus an add action: the Structure field's editing model applied to a list.
+* The class names are from when `Locales` was the only one.
 *
-* Each chip carries its own tag and source column, so removing one edits that
-* locale out of the single `- Locales:` line and a double-click still lands on
-* it in the editor. The `+` opens the locale picker (every supported tag the
-* line does not already list).
+* Each chip carries its own entry and source column, so removing one edits
+* that entry out of the field's single line and a double-click still lands on
+* it in the editor. The `+` opens the picker of what the line does not list.
 */
-function renderConfigLocalesValue(context, valueEntry) {
+function renderConfigListValue(context, valueEntry, field) {
+	const { escapeHtml } = context.helpers;
 	const valueColumn = valueEntry?.valueColumn || valueEntry?.lineEntry?.column || 1;
 	const lineNumber = valueEntry?.lineEntry?.lineNumber;
-	const localeEntries = parseConfigLocaleEntries(String(valueEntry?.text ?? "")).filter((localeEntry) => localeEntry.text);
+	const listEntries = parseConfigListEntries(String(valueEntry?.text ?? "")).filter((listEntry) => listEntry.text);
 	const addActionHtml = [
 		"<div class=\"ol-preview-config__locales-action\">",
-		`<button class="ol-preview-config__part-action" type="button" data-preview-action="toggle-config-locale-menu" data-config-field="Locales" data-config-current-value="${context.helpers.escapeHtml(localeEntries.map((localeEntry) => localeEntry.text).join(", "))}" aria-haspopup="dialog" aria-expanded="false" aria-label="Add locale" title="Add locale">+</button>`,
+		field.renderAddButton(escapeHtml(listEntries.map((listEntry) => listEntry.text).join(", "))),
 		"</div>"
 	].join("");
-	if (!localeEntries.length) return [
+	if (!listEntries.length) return [
 		"<div class=\"ol-preview-config__locales-value ol-preview-config__locales-value--empty\">",
 		addActionHtml,
 		"</div>"
 	].join("");
 	return [
 		"<div class=\"ol-preview-config__locales-value\">",
-		`<div class="ol-preview-config__locales-list">${localeEntries.map((localeEntry) => {
-			const localeTag = context.helpers.escapeHtml(localeEntry.text);
+		`<div class="ol-preview-config__locales-list">${listEntries.map((listEntry) => {
+			const text = escapeHtml(listEntry.text);
 			return [
-				`<span class="ol-preview-config__locale-item" data-config-locale="${localeTag}"${context.helpers.getEditorDataAttributes(lineNumber, valueColumn + localeEntry.startOffset)}>`,
-				`<span class="ol-preview-config__locale-name">${localeTag}</span>`,
-				`<button class="ol-preview-config__locale-remove" type="button" data-preview-action="remove-config-locale" data-config-locale="${localeTag}" aria-label="Remove locale ${localeTag}" title="Remove locale"></button>`,
+				`<span class="ol-preview-config__locale-item" ${field.attribute}="${text}"${context.helpers.getEditorDataAttributes(lineNumber, valueColumn + listEntry.startOffset)}>`,
+				field.renderName(text),
+				`<button class="ol-preview-config__locale-remove" type="button" data-preview-action="${field.removeAction}" ${field.attribute}="${text}" aria-label="${field.getRemoveLabel(text)}" title="${field.removeTitle}"></button>`,
 				"</span>"
 			].join("");
 		}).join("")}</div>`,
 		addActionHtml,
 		"</div>"
 	].join("");
+}
+/** The `+` opens every supported tag the line does not already list. */
+function renderConfigLocalesValue(context, valueEntry) {
+	return renderConfigListValue(context, valueEntry, {
+		attribute: "data-config-locale",
+		removeAction: "remove-config-locale",
+		removeTitle: "Remove locale",
+		getRemoveLabel: (localeTag) => `Remove locale ${localeTag}`,
+		renderName: (localeTag) => `<span class="ol-preview-config__locale-name">${localeTag}</span>`,
+		renderAddButton: (listed) => `<button class="ol-preview-config__part-action" type="button" data-preview-action="toggle-config-locale-menu" data-config-field="Locales" data-config-current-value="${listed}" aria-haspopup="dialog" aria-expanded="false" aria-label="Add locale" title="Add locale">+</button>`
+	});
+}
+/** A score's chip leads to its card; the `+` opens the song's other scores. */
+function renderConfigScoresValue(context, valueEntry) {
+	return renderConfigListValue(context, valueEntry, {
+		attribute: "data-config-score",
+		removeAction: "remove-config-score",
+		removeTitle: "Remove score",
+		getRemoveLabel: (score) => `Remove ${score} from ${SCORE_NOTATION_FIELD}`,
+		renderName: (score) => {
+			const targetId = context.helpers.escapeHtml(isScoreName(score) ? context.helpers.createPreviewTargetId(score) : "");
+			return targetId ? `<a class="ol-preview-config__locale-name" href="#${targetId}" data-preview-target-id="${targetId}">${score}</a>` : `<span class="ol-preview-config__locale-name">${score}</span>`;
+		},
+		renderAddButton: () => `<button class="ol-preview-config__part-action" type="button" data-preview-action="toggle-declare-part-menu" data-config-field="${SCORE_NOTATION_FIELD}" aria-haspopup="menu" aria-expanded="false" aria-label="Add score to ${SCORE_NOTATION_FIELD}" title="Add score to ${SCORE_NOTATION_FIELD}">+</button>`
+	});
 }
 function renderAttachmentsAddAction() {
 	return [
@@ -2581,6 +2651,7 @@ function renderEditableConfigValue(context, entry) {
 	if (entry.key === "Time") return renderEditableTimeField(context, valueEntry);
 	if (entry.key === "Tempo") return renderEditableTempoField(context, valueEntry);
 	if (entry.key === "Locales") return renderConfigLocalesValue(context, valueEntry);
+	if (entry.key === "Score Notation") return renderConfigScoresValue(context, valueEntry);
 	if (EDITABLE_TEXT_CONFIG_FIELD_NAMES.has(entry.key)) return renderEditableTextField(context, entry, valueEntry);
 	return null;
 }
@@ -2682,6 +2753,7 @@ var OLConfig = class extends OLFenceDefinition {
 			"- Keywords:",
 			"- Year:",
 			"- Melody:",
+			"- Version:",
 			"- Attachments:",
 			"- Strumming Patterns:",
 			"  $0"
@@ -2830,7 +2902,7 @@ function findClosestName(typed, candidates) {
 }
 //#endregion
 //#region src/plugins/OpenLyric/domain/parser/fences/OLFenceRegistry.ts
-var UNSUPPORTED_PART_MESSAGE = "Unsupported ol part. Use Config, Intro, Instrumental, Interlude, Turnaround, lyric sections, Breakdown, Vamp, or Solo.";
+var UNSUPPORTED_PART_MESSAGE = "Unsupported ol part. Use Config, Intro, Instrumental, Interlude, Turnaround, lyric sections, Breakdown, Vamp, Solo, or Score.";
 var OLFenceRegistry = class {
 	constructor(definitions) {
 		this.definitions = definitions.slice();
@@ -3058,6 +3130,44 @@ var OLRefrain = class extends OLLyricFence {
 	}
 };
 //#endregion
+//#region src/plugins/OpenLyric/domain/parser/fences/OLScore.ts
+/**
+* Sheet music, written in ABC notation.
+*
+* It belongs to the whole song rather than to a step of it, so it has no
+* `Structure` code; the Config's `Score Notation` names the ones the song
+* shows. Several scores are several arrangements (`Score 1` piano, `Score 2`
+* melody) — the hands of one piano part are voices inside one fence.
+*/
+var OLScore = class extends OLFenceDefinition {
+	constructor() {
+		super({
+			className: "OLScore",
+			header: "Score",
+			kind: "score",
+			description: "Sheet music in ABC notation.",
+			tokenState: "olScore",
+			allowsNumbering: true
+		});
+	}
+	getSnippetBodyLines() {
+		return [
+			"L:1/8",
+			"\"${1:C}\"${2:C2 E2 G2} |]",
+			"w: ${3:one two three}$0"
+		];
+	}
+	validateBody(context) {
+		context.validators.validateScoreBlock(context.bodyLines, context.startLineNumber, context.markers);
+	}
+	getPreviewChordInsertStyle() {
+		return "quoted";
+	}
+	renderPreviewBody(context) {
+		return context.helpers.renderScore(context.body, context.sourceLocation);
+	}
+};
+//#endregion
 //#region src/plugins/OpenLyric/domain/parser/fences/OLSolo.ts
 var OLSolo = class extends OLFreeTextFence {
 	constructor() {
@@ -3154,7 +3264,8 @@ var definitions = [
 	new OLInterlude(),
 	new OLBreakdown(),
 	new OLVamp(),
-	new OLSolo()
+	new OLSolo(),
+	new OLScore()
 ];
 var registry = new OLFenceRegistry(definitions);
 Object.fromEntries(definitions.map((definition) => [definition.className, definition]));
@@ -3264,6 +3375,11 @@ var STRUCTURE_TOKEN_DEFINITIONS_BY_LENGTH = [...STRUCTURE_TOKEN_DEFINITIONS].sor
 Math.max(...STRUCTURE_TOKEN_DEFINITIONS.map((definition) => definition.code.length));
 var STRUCTURE_SYNTAX_EXAMPLE = "IV1x2CV1V2CO";
 var STRUCTURE_CODE_LIST = STRUCTURE_TOKEN_DEFINITIONS.map((definition) => definition.code).join(", ");
+var SCORE_NAME_RE = /^Score(?: ?[1-9]\d*)?/;
+/** The code `Structure` plays a section by, or `''` for one it cannot play. */
+function getStructureCode(header) {
+	return STRUCTURE_TOKEN_DEFINITIONS.find((definition) => definition.header === header)?.code ?? "";
+}
 function matchStructureDefinition(source, offset) {
 	return STRUCTURE_TOKEN_DEFINITIONS_BY_LENGTH.find((definition) => source.startsWith(definition.code, offset)) || null;
 }
@@ -3303,6 +3419,12 @@ function parseStructureValue(value) {
 			text: source,
 			steps,
 			error: createStructureError(offset, offset + 1, `Structure must use compact codes like ${STRUCTURE_SYNTAX_EXAMPLE}.`)
+		};
+		const scoreName = source.slice(offset).match(SCORE_NAME_RE)?.[0];
+		if (scoreName) return {
+			text: source,
+			steps,
+			error: createStructureError(offset, offset + scoreName.length, "Score cannot be used in Structure. Sheet music is not a step of the song.")
 		};
 		const definition = matchStructureDefinition(source, offset);
 		if (!definition) return {
@@ -3369,6 +3491,1315 @@ function parseStructureValue(value) {
 	};
 }
 //#endregion
+//#region src/plugins/OpenLyric/domain/score/score-lyrics.ts
+/**
+* The `w:` lines of a score: which syllable lands under which note.
+*/
+var ZERO_WIDTH_SPACE = String.fromCodePoint(8203);
+/**
+* Songs in scripts that run their words together mark the breaks with a
+* zero-width space (Khmer, Thai, Lao …). In a `w:` line it moves to the next
+* note, as the space it stands for does; the engraver only knows the space.
+*/
+function spaceScoreLyrics(text) {
+	return text.replaceAll(ZERO_WIDTH_SPACE, " ");
+}
+/** Split a whole `w:` line into steps, the way the engraver reads it. */
+function parseScoreLyrics(line) {
+	const text = spaceScoreLyrics(line).replace(/%.*$/, "");
+	const steps = [];
+	const first = text.indexOf("w:") + 2;
+	let wordStart = first;
+	const endWord = (index) => {
+		const word = text.slice(wordStart, index);
+		const isWord = Boolean(word.trim());
+		if (isWord) {
+			const indent = word.length - word.trimStart().length;
+			steps.push({
+				type: "syllable",
+				start: wordStart + indent,
+				end: wordStart + word.trimEnd().length
+			});
+		}
+		wordStart = index + 1;
+		return isWord;
+	};
+	const skip = (type, index) => steps.push({
+		type,
+		start: index,
+		end: index + 1
+	});
+	for (let index = first; index < text.length; index += 1) {
+		const character = text[index];
+		const isEscaped = text[index - 1] === "\\";
+		if (character === " " || character === "	") endWord(index);
+		else if (isEscaped) continue;
+		else if (character === "-") {
+			if (!endWord(index) && steps.length) skip("note", index);
+		} else if (character === "_" || character === "*") {
+			endWord(index);
+			skip("note", index);
+		} else if (character === "|") {
+			endWord(index);
+			skip("bar", index);
+		}
+	}
+	endWord(text.length);
+	return steps;
+}
+/** The syllables of a `w:` line that find no note in the line above it. */
+function findUnsungSyllables(steps, row) {
+	let next = 0;
+	for (const event of row) {
+		const step = steps[next];
+		if (!step) break;
+		if (step.type === "bar" ? event === "bar" : step.type === "note" ? event !== "bar" : event === "note") next += 1;
+	}
+	return steps.slice(next).filter((step) => step.type === "syllable");
+}
+//#endregion
+//#region src/plugins/OpenLyric/domain/score/score-key.ts
+/**
+* The pitch side of a score: note letters, key signatures, and the `K:` field
+* that names them. Checking and transposing share it.
+*/
+/** Note letters by step above C. */
+var SCORE_LETTERS = [
+	"C",
+	"D",
+	"E",
+	"F",
+	"G",
+	"A",
+	"B"
+];
+/** Semitones above C of the natural notes, by step. */
+var NATURAL_SEMITONES = [
+	0,
+	2,
+	4,
+	5,
+	7,
+	9,
+	11
+];
+/** The order sharps join a key signature, as steps; flats join in reverse. */
+var SHARP_ORDER = [
+	3,
+	0,
+	4,
+	1,
+	5,
+	2,
+	6
+];
+/** How far a mode's signature is from the major key on the same tonic. */
+var MODE_FIFTHS = {
+	maj: 0,
+	ion: 0,
+	min: -3,
+	aeo: -3,
+	m: -3,
+	mix: -1,
+	dor: -2,
+	phr: -4,
+	lyd: 1,
+	loc: -5
+};
+/** An accidental as semitones, and back. Quarter tones are halves. */
+var ACCIDENTAL_SEMITONES = {
+	__: -2,
+	_: -1,
+	"_/": -.5,
+	"=": 0,
+	"^/": .5,
+	"^": 1,
+	"^^": 2
+};
+function formatAccidental(semitones) {
+	return Object.entries(ACCIDENTAL_SEMITONES).find(([, value]) => value === semitones)?.[0] ?? null;
+}
+/** Semitones of a natural note, counted from middle C, by diatonic step. */
+function getNaturalSemitones(step) {
+	const octave = Math.floor(step / 7);
+	return octave * 12 + NATURAL_SEMITONES[step - octave * 7];
+}
+/** The diatonic step of a written note: 0 is `C`, 7 is `c`, -7 is `C,`. */
+function getNoteStep(letter, octave) {
+	const step = SCORE_LETTERS.indexOf(letter.toUpperCase());
+	const isUpper = letter === letter.toUpperCase();
+	const marks = octave.split("").reduce((sum, mark) => sum + (mark === "'" ? 1 : -1), 0);
+	return step + (isUpper ? 0 : 7) + marks * 7;
+}
+/** {@link getNoteStep} the other way: `7` is `c`, `14` is `c'`. */
+function formatNoteStep(step) {
+	const octave = Math.floor(step / 7);
+	const letter = SCORE_LETTERS[step - octave * 7];
+	if (octave < 1) return `${letter}${",".repeat(-octave)}`;
+	return `${letter.toLowerCase()}${"'".repeat(octave - 1)}`;
+}
+/** The alteration of each step (C first) in a signature of `fifths` sharps. */
+function getSignature(fifths) {
+	const signature = [
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	];
+	const order = fifths < 0 ? SHARP_ORDER.slice().reverse() : SHARP_ORDER;
+	for (const step of order.slice(0, Math.abs(fifths))) signature[step] = Math.sign(fifths);
+	return signature;
+}
+/** Sharps in the major key on `tonic` (`F#` → 6, `Bb` → -2). */
+function getMajorFifths(tonic) {
+	const step = SCORE_LETTERS.indexOf(tonic[0]);
+	const alteration = tonic[1] === "#" ? 1 : tonic[1] === "b" ? -1 : 0;
+	return [
+		0,
+		2,
+		4,
+		-1,
+		1,
+		3,
+		5
+	][step] + alteration * 7;
+}
+/** The major key with `fifths` sharps: how chords of that signature are spelt. */
+function getMajorTonic(fifths) {
+	const natural = (fifths + 1 + 70) % 7 - 1;
+	const letter = {
+		"-1": "F",
+		0: "C",
+		1: "G",
+		2: "D",
+		3: "A",
+		4: "E",
+		5: "B"
+	}[natural];
+	const alteration = (fifths - natural) / 7;
+	return `${letter}${alteration > 0 ? "#" : alteration < 0 ? "b" : ""}`;
+}
+var KEYLESS_RE = /^\s*(?:none|HP|Hp)(?=\s|$)/;
+var TONIC_RE = /^(\s*)([A-G](?:#|b(?!ass))?)\s*((?:maj|ion|min|aeo|mix|dor|phr|lyd|loc)[a-z]*|m(?![a-z]))?/i;
+var EXTRA_ACCIDENTAL_RE = /(\^\/|_\/|\^\^?|__?|=)([A-Ga-g])/g;
+/** What may follow a key, or stand in its place: clef and staff settings. */
+var KEY_SETTING_RE = /^\s*(?:(?:clef|middle|m|transpose|octave|stafflines|staffscale|style)\s*=|(?:treble|bass|alto|tenor|perc|none|exp|oct)(?![a-z]))/;
+/**
+* Read a `K:` value. `null` means the value changes no key (a clef on its
+* own); `undefined` that it is not one abcjs knows.
+*/
+function parseScoreKey(value) {
+	const keyless = value.match(KEYLESS_RE);
+	const named = keyless ? null : value.match(TONIC_RE);
+	const isNamed = Boolean(named && /[A-G]/.test(named[2][0]));
+	if (!keyless && !isNamed && value.trim()) {
+		if (!(KEY_SETTING_RE.test(value) || /^\s*[\^_=]/.test(value))) return;
+		if (!/^\s*(?:exp\s*)?[\^_=][\^_/]?[A-Ga-g]/.test(value)) return null;
+	}
+	const tonic = isNamed && named ? named[2][0] + named[2].slice(1) : "";
+	const mode = isNamed && named?.[3]?.slice(0, 3).toLowerCase() || "maj";
+	const fifths = tonic ? getMajorFifths(tonic) + MODE_FIFTHS[mode] : 0;
+	if (Math.abs(fifths) > 7) return;
+	const signature = getSignature(keyless?.[0].trim() === "Hp" ? 2 : fifths);
+	const keyEnd = (keyless?.[0] ?? (isNamed ? named?.[0] : "") ?? "").length;
+	const settings = value.slice(keyEnd).search(/(?<![\^_=/a-z])[a-z]+\s*=/);
+	const extrasEnd = settings === -1 ? value.length : keyEnd + settings;
+	const extras = Array.from(value.slice(0, extrasEnd).matchAll(EXTRA_ACCIDENTAL_RE), (match) => ({
+		accidental: match[1],
+		letter: match[2],
+		start: match.index,
+		end: match.index + match[0].length
+	}));
+	for (const { accidental, letter } of extras) signature[getNoteStep(letter.toUpperCase(), "")] = ACCIDENTAL_SEMITONES[accidental];
+	return {
+		tonic,
+		fifths,
+		tonicStart: isNamed ? named?.[1].length ?? 0 : 0,
+		extras,
+		signature
+	};
+}
+//#endregion
+//#region src/plugins/OpenLyric/domain/score/score-lexer.ts
+/** The fields that may open a line (abcjs ignores or misreads any other). */
+var LINE_FIELD_LETTERS = /* @__PURE__ */ new Set("ABCDFGHIKLMNOPQRSTUVWXZsw");
+/** Fields of the ABC standard that abcjs has no use for. */
+var UNSUPPORTED_LINE_FIELD_LETTERS = /* @__PURE__ */ new Set("Em+");
+var NOTE_AND_REPEAT_RE = /^[A-G]:\|/;
+var WORD_LINE_PROBLEM = "This line is not music. Start a line of words with w:.";
+/** `r:` is a remark; abcjs reads the whole line as notes, so it is dropped. */
+var REMARK_FIELD_RE = /^r:/;
+/** The fields that may stand inside a music line, as `[K:G]`. */
+var INLINE_FIELD_LETTERS = /* @__PURE__ */ new Set("IKLMPQVr");
+var COMMENT_LINE_RE$2 = /^(?:\/\/|%)/;
+var TEXT_BLOCK_START_RE = /^%%begin(\w+)/;
+/** The `!name!` decorations abcjs draws. */
+var SCORE_DECORATIONS = /* @__PURE__ */ new Set([
+	"trill",
+	"trillh",
+	"lowermordent",
+	"uppermordent",
+	"mordent",
+	"pralltriller",
+	"accent",
+	"fermata",
+	"invertedfermata",
+	"tenuto",
+	"0",
+	"1",
+	"2",
+	"3",
+	"4",
+	"5",
+	"+",
+	"wedge",
+	"open",
+	"thumb",
+	"snap",
+	"turn",
+	"roll",
+	"breath",
+	"shortphrase",
+	"mediumphrase",
+	"longphrase",
+	"segno",
+	"coda",
+	"D.S.",
+	"D.C.",
+	"fine",
+	"beambr1",
+	"beambr2",
+	"slide",
+	"marcato",
+	"upbow",
+	"downbow",
+	"/",
+	"//",
+	"///",
+	"////",
+	"trem1",
+	"trem2",
+	"trem3",
+	"trem4",
+	"turnx",
+	"invertedturn",
+	"invertedturnx",
+	"trill(",
+	"trill)",
+	"arpeggio",
+	"xstem",
+	"mark",
+	"umarcato",
+	"style=normal",
+	"style=harmonic",
+	"style=rhythm",
+	"style=x",
+	"style=triangle",
+	"D.C.alcoda",
+	"D.C.alfine",
+	"D.S.alcoda",
+	"D.S.alfine",
+	"dacapo",
+	"dacoda",
+	"editorial",
+	"courtesy",
+	"p",
+	"pp",
+	"f",
+	"ff",
+	"mf",
+	"mp",
+	"ppp",
+	"pppp",
+	"fff",
+	"ffff",
+	"sfz",
+	"crescendo(",
+	"crescendo)",
+	"diminuendo(",
+	"diminuendo)",
+	"glissando(",
+	"glissando)",
+	"~(",
+	"~)",
+	"<",
+	">",
+	"tr",
+	"plus",
+	"emphasis",
+	"^",
+	"<(",
+	"<)",
+	">(",
+	">)"
+]);
+var INVISIBLE_TEXT_RE = /^[\s\p{Cf}]+$/u;
+/** What a run of characters that is no notation is told. */
+function describeUnknownText(text) {
+	if (/\p{L}/u.test(text)) return `"${text}" is not a note. Chord symbols go in quotes, such as "Am"; a line of words starts with w:.`;
+	if (/^[0-9/]/.test(text)) return "A length goes right after its note, such as G2.";
+	if (/^[\]}]/.test(text)) return `This ${text} closes nothing.`;
+	if (INVISIBLE_TEXT_RE.test(text)) return `Invisible character U+${(text.codePointAt(0) ?? 0).toString(16).toUpperCase().padStart(4, "0")} in a line of music. Remove it.`;
+	return `Unknown character "${text}" in a line of music.`;
+}
+var IN_MUSIC = ["music"];
+var IN_GROUP = ["group"];
+var IN_GRACE = ["grace"];
+var NOT_IN_GRACE = ["music", "group"];
+var LENGTH = String.raw`(\d*(?:\/\/+|\/\d*)?)`;
+var QUOTED = String.raw`"(?:\\.|[^"\\])*"`;
+/** Longest first: `:||:` is one bar line, not `:||` and a stray colon. */
+var BAR = String.raw`:\|\]\|:|:\|\|:|:\|\]|:\|\||:\|:|:\||::|\[\|[:\]]?|\|\|:|\|:+|\|\||\|\]|\||\]\|`;
+/** `(3` without a time is in the time of 2, `(2` in the time of 3 … */
+var TUPLET_TIMES = {
+	2: 3,
+	3: 2,
+	4: 3,
+	5: 2,
+	6: 2,
+	7: 2,
+	8: 3,
+	9: 2
+};
+function readTuplet([, p, q, r]) {
+	const isIncomplete = q === "" && !r || r === "";
+	return {
+		tuplet: {
+			p: Number(p),
+			q: Number(q) || TUPLET_TIMES[p],
+			r: Number(r) || Number(p),
+			hasOwnTime: Boolean(q)
+		},
+		...isIncomplete ? { problem: "Write a tuplet as (3, (3:2 or (3:2:4." } : {}
+	};
+}
+function readDecoration([text]) {
+	const name = text.slice(1, -1);
+	const bareName = name.length > 1 ? name.replace(/^[\^_]/, "") : name;
+	return SCORE_DECORATIONS.has(bareName) || name.startsWith("class=") ? {} : { problem: `Unknown decoration "${name}".` };
+}
+/** Every token of a music line, tried in this order. */
+var TOKEN_RULES = [
+	{
+		type: "space",
+		pattern: /[ \t`]+/y
+	},
+	{
+		type: "comment",
+		pattern: /%.*$/y,
+		places: IN_MUSIC
+	},
+	{
+		type: "note",
+		pattern: new RegExp(String.raw`(\^\/|_\/|\^\^?|__?|=)?([A-Ga-g])([,']*)${LENGTH}`, "y"),
+		read: ([, accidental = "", letter, octave, length]) => ({
+			accidental,
+			letter,
+			octave,
+			length
+		})
+	},
+	{
+		type: "group-end",
+		pattern: new RegExp(String.raw`\]${LENGTH}`, "y"),
+		places: IN_GROUP,
+		read: ([, length]) => ({ length })
+	},
+	{
+		type: "grace-end",
+		pattern: /\}/y,
+		places: IN_GRACE
+	},
+	{
+		type: "decoration",
+		pattern: /\//y,
+		places: IN_GRACE
+	},
+	{
+		type: "tuplet",
+		pattern: /\(([2-9])(?::([1-9]?)(?::([1-9]?))?)?/y,
+		places: IN_MUSIC,
+		read: readTuplet
+	},
+	{
+		type: "slur",
+		pattern: /\.?\(|\)/y
+	},
+	{
+		type: "tie",
+		pattern: /\.?-/y
+	},
+	{
+		type: "decoration",
+		pattern: /[.~uvHJLMOPRSTt]/y,
+		places: NOT_IN_GRACE
+	},
+	{
+		type: "decoration",
+		pattern: /![^!]*!|\+[^+]*\+/y,
+		places: NOT_IN_GRACE,
+		read: readDecoration
+	},
+	{
+		type: "linebreak",
+		pattern: /!/y,
+		places: IN_MUSIC
+	},
+	{
+		type: "rest",
+		pattern: new RegExp(String.raw`([xyz])${LENGTH}|([XZ])(\d*)`, "y"),
+		places: IN_MUSIC,
+		read: ([, rest, length, bars, count]) => ({
+			letter: rest ?? bars,
+			length: length ?? count
+		})
+	},
+	{
+		type: "annotation",
+		pattern: /"([\^_<>@](?:\\.|[^"\\])*)"/y,
+		places: IN_MUSIC,
+		read: ([, value]) => ({ value })
+	},
+	{
+		type: "chord-symbol",
+		pattern: /"((?:\\.|[^"\\])*)"/y,
+		places: IN_MUSIC,
+		read: ([, value]) => ({ value })
+	},
+	{
+		type: "unknown",
+		pattern: /".*$/y,
+		places: IN_MUSIC,
+		read: () => ({ problem: "A chord symbol needs a closing quote, such as \"Am\"." })
+	},
+	{
+		type: "bar",
+		pattern: new RegExp(String.raw`(${BAR})(?:(?: *\[)?([0-9,][0-9,-]*)| *\[(${QUOTED}))?`, "y"),
+		places: IN_MUSIC,
+		read: ([, symbol, ending, namedEnding]) => ({
+			symbol,
+			ending: ending ?? namedEnding ?? ""
+		})
+	},
+	{
+		type: "bar",
+		pattern: new RegExp(String.raw`\[([1-9][0-9,-]*|${QUOTED})`, "y"),
+		places: IN_MUSIC,
+		read: ([, ending]) => ({
+			symbol: "",
+			ending
+		})
+	},
+	{
+		type: "field",
+		pattern: /\[([A-Za-z]):([^\]]*)\]/y,
+		places: IN_MUSIC,
+		read: ([, name, value]) => ({
+			field: {
+				name,
+				value
+			},
+			...INLINE_FIELD_LETTERS.has(name) ? {} : { problem: `[${name}:] cannot stand inside a line of music. Give it a line of its own.` }
+		})
+	},
+	{
+		type: "group-start",
+		pattern: /\[/y,
+		places: IN_MUSIC
+	},
+	{
+		type: "grace-start",
+		pattern: /\{(?=[^}]*\})/y,
+		places: IN_MUSIC
+	},
+	{
+		type: "unknown",
+		pattern: /\{/y,
+		places: IN_MUSIC,
+		read: () => ({ problem: "Grace notes need a closing brace, such as {ga}." })
+	},
+	{
+		type: "broken",
+		pattern: />{1,3}|<{1,3}/y,
+		places: IN_MUSIC
+	},
+	{
+		type: "overlay",
+		pattern: /&/y,
+		places: IN_MUSIC
+	},
+	{
+		type: "continuation",
+		pattern: /\\(?=[ \t]*(?:%.*)?$)/y,
+		places: IN_MUSIC
+	}
+];
+/** Tokens that open a {@link TokenPlace}, or go back to the music. */
+var PLACE_AFTER = {
+	"group-start": "group",
+	"group-end": "music",
+	"grace-start": "grace",
+	"grace-end": "music"
+};
+/**
+* The tokens of one music line. `macros` are the letters the score's `U:`
+* lines define as decorations.
+*/
+function tokenizeScoreMusic(line, macros = /* @__PURE__ */ new Set()) {
+	const tokens = [];
+	let place = "music";
+	let group = null;
+	let offset = 0;
+	const push = (type, text, details = {}) => {
+		tokens.push({
+			type,
+			text,
+			start: offset,
+			...details
+		});
+		offset += text.length;
+		place = PLACE_AFTER[type] ?? place;
+	};
+	const leaveGroup = () => {
+		if (place === "group" && group) {
+			group.problem = "Notes struck together need a closing bracket, such as [CEG].";
+			place = "music";
+			return true;
+		}
+		return false;
+	};
+	while (offset < line.length) {
+		if (macros.has(line[offset]) && place !== "grace") {
+			push("decoration", line[offset]);
+			continue;
+		}
+		let match = null;
+		const rule = TOKEN_RULES.find(({ pattern, places }) => {
+			if (places && !places.includes(place)) return false;
+			pattern.lastIndex = offset;
+			match = pattern.exec(line);
+			return Boolean(match);
+		});
+		if (rule && match) {
+			push(rule.type, match[0], rule.read?.(match));
+			if (rule.type === "group-start") group = tokens[tokens.length - 1];
+			continue;
+		}
+		if (leaveGroup()) continue;
+		const text = line.slice(offset).match(/^[^\x00-\x7f]+/u)?.[0] ?? String.fromCodePoint(line.codePointAt(offset) ?? 0);
+		push("unknown", text, {
+			problem: place === "grace" ? "Only notes can stand between { and }." : describeUnknownText(text),
+			...INVISIBLE_TEXT_RE.test(text) ? { fix: "" } : {}
+		});
+	}
+	leaveGroup();
+	checkTokenPlaces(tokens);
+	return tokens;
+}
+/** Waits for the note after it, which it belongs to. */
+var LEADING_TOKEN_RE = /^(?:annotation|chord-symbol|decoration|grace-start)$/;
+/**
+* Marks tokens that are fine in themselves but mean nothing where they stand.
+* The engraver drops most of them without a word.
+*/
+function checkTokenPlaces(tokens) {
+	/** What waits for a note, such as a chord symbol. */
+	let waiting = null;
+	let isAfterNote = false;
+	let isInGroup = false;
+	let isInGrace = false;
+	let tupletNotesLeft = 0;
+	const takeNote = () => {
+		waiting = null;
+		isAfterNote = true;
+		tupletNotesLeft = Math.max(tupletNotesLeft - 1, 0);
+	};
+	tokens.forEach((token, index) => {
+		const { type, text } = token;
+		const previous = tokens[index - 1];
+		const isOpening = type === "tuplet" || type === "slur" && text !== ")";
+		const report = (problem) => {
+			token.problem ??= problem;
+		};
+		if (type === "grace-start" || type === "grace-end") isInGrace = type === "grace-start";
+		else if (isInGrace) return;
+		if (LEADING_TOKEN_RE.test(type) || isOpening) {
+			if (!isInGroup) {
+				waiting ??= token;
+				isAfterNote = false;
+			}
+			if (type === "tuplet") {
+				if (tupletNotesLeft) report("A tuplet cannot start inside another one.");
+				tupletNotesLeft = token.tuplet?.r ?? 0;
+			}
+			return;
+		}
+		switch (type) {
+			case "note":
+				if (!isInGroup) takeNote();
+				return;
+			case "rest":
+				if (token.letter !== "y") takeNote();
+				return;
+			case "group-start":
+				isInGroup = true;
+				return;
+			case "group-end":
+				isInGroup = false;
+				takeNote();
+				return;
+			case "bar":
+				waiting = null;
+				isAfterNote = false;
+				return;
+			case "slur": {
+				const beforeBlank = previous?.type === "space" && tokens[index - 2];
+				const isDetached = beforeBlank && !beforeBlank.length && beforeBlank.type !== "group-end";
+				if (!isAfterNote && previous?.type !== "grace-end" || isDetached) report("A slur ends right after a note, such as (AB).");
+				return;
+			}
+			case "tie":
+				if (!isAfterNote && tokens[index + 1]?.type !== "note") report("A tie goes right after a note, such as A2-A.");
+				return;
+			case "broken":
+				if (!isAfterNote) report(`${text} goes between two notes, such as A${text}B.`);
+				return;
+			case "field":
+				if (waiting) report(`${text} cannot come between ${waiting.text} and its note. Move it in front.`);
+				isAfterNote = false;
+				return;
+			case "overlay":
+			case "unknown":
+				isAfterNote = false;
+				return;
+		}
+	});
+	const isContinued = tokens.some((token) => token.type === "continuation");
+	const left = waiting;
+	if (left && !isContinued) left.problem ??= left.type === "grace-start" ? "No note follows these grace notes, so they are not drawn." : `No note follows ${left.text}, so it is not drawn.`;
+}
+/**
+* Is this a line of words someone forgot to start with `w:`? Some letters of
+* any sentence are notes, so more than a slip or two decides it. A chord
+* symbol still being typed takes in the rest of its line, and is no word.
+*/
+function isWordLine(tokens) {
+	const strayWords = tokens.filter(({ type, text }) => type === "unknown" && /^[^"]*\p{L}/u.test(text));
+	return strayWords.length > 2 || strayWords.length > 0 && tokens.every((token) => /^(?:unknown|space|slur|tie)$/.test(token.type));
+}
+/** The letter a `U: T = !trill!` line defines, or an empty string. */
+function getMacroLetter(value) {
+	const [name = "", meaning = ""] = value.split("=").map((part) => part.trim());
+	return meaning && /^[H-Wh-w~]$/.test(name) ? name : "";
+}
+/** Read a whole score body, one {@link ScoreLine} per source line. */
+function parseScoreLines(sourceLines) {
+	const macros = /* @__PURE__ */ new Set();
+	let textBlockEnd = "";
+	let isHistory = false;
+	return sourceLines.map((source) => {
+		const indent = source.length - source.trimStart().length;
+		const text = source.slice(indent);
+		const line = (kind, details = {}) => ({
+			kind,
+			text: source,
+			indent,
+			tokens: [],
+			...details
+		});
+		if (textBlockEnd) {
+			if (text.startsWith(textBlockEnd)) textBlockEnd = "";
+			return line("text");
+		}
+		if (!text) return line("blank");
+		if (text.startsWith("%%")) {
+			const block = text.match(TEXT_BLOCK_START_RE);
+			textBlockEnd = block ? `%%end${block[1]}` : "";
+			return line(block ? "text" : "directive");
+		}
+		if (COMMENT_LINE_RE$2.test(text) || REMARK_FIELD_RE.test(text)) return line("comment");
+		const name = text[1] === ":" && !NOTE_AND_REPEAT_RE.test(text) ? text[0] : "";
+		if (LINE_FIELD_LETTERS.has(name)) {
+			const value = text.slice(2).replace(/%.*$/, "").trim();
+			isHistory = name === "H";
+			if (name === "U") {
+				const letter = getMacroLetter(value);
+				if (letter) macros.add(letter);
+			}
+			return line(name === "w" ? "lyrics" : "field", { field: {
+				name,
+				value
+			} });
+		}
+		if (UNSUPPORTED_LINE_FIELD_LETTERS.has(name)) return line("unknown", { problem: `${name}: lines are not supported in a score.` });
+		if (isHistory) return line("text");
+		const tokens = tokenizeScoreMusic(text, macros);
+		if (isWordLine(tokens)) return line("unknown", { problem: WORD_LINE_PROBLEM });
+		return line("music", { tokens: tokens.map((token) => ({
+			...token,
+			start: token.start + indent
+		})) });
+	});
+}
+//#endregion
+//#region src/plugins/OpenLyric/domain/score/score-time.ts
+var ZERO = [0, 1];
+var ONE = [1, 1];
+function getGreatestDivisor(left, right) {
+	return right ? getGreatestDivisor(right, left % right) : Math.abs(left);
+}
+function fraction(numerator, denominator = 1) {
+	const divisor = getGreatestDivisor(numerator, denominator) || 1;
+	return [numerator / divisor, denominator / divisor];
+}
+function add(left, right) {
+	return fraction(left[0] * right[1] + right[0] * left[1], left[1] * right[1]);
+}
+function subtract(left, right) {
+	return add(left, [-right[0], right[1]]);
+}
+function multiply(left, right) {
+	return fraction(left[0] * right[0], left[1] * right[1]);
+}
+function divide(left, right) {
+	return fraction(left[0] * right[1], left[1] * right[0]);
+}
+/** Negative when `left` is the shorter one, 0 when they are equal. */
+function compare(left, right) {
+	return left[0] * right[1] - right[0] * left[1];
+}
+function formatFraction([numerator, denominator]) {
+	return denominator === 1 ? String(numerator) : `${numerator}/${denominator}`;
+}
+/** `''` → 1, `2` → 2, `/` → 1/2, `//` → 1/4, `3/2` → 3/2. */
+function parseScoreLength(text = "") {
+	const [, count, slashes, divisor] = text.match(/^(\d*)(\/*)(\d*)$/) ?? [];
+	return fraction(count ? Number(count) : 1, slashes ? divisor ? Number(divisor) || 1 : 2 ** slashes.length : 1);
+}
+/** {@link parseScoreLength} the other way. */
+function formatScoreLength([numerator, denominator]) {
+	return `${numerator === 1 ? "" : numerator}${denominator === 1 ? "" : `/${denominator}`}`;
+}
+function isPowerOfTwo(value) {
+	return Number.isInteger(Math.log2(value));
+}
+/** Can one note head with its dots last this long? (1/2, 3/8, 7/16 …) */
+function isOneNoteLong(length) {
+	const [numerator, denominator] = length;
+	return compare(length, ONE) >= 0 || numerator === 0 || isPowerOfTwo(denominator) && isPowerOfTwo(numerator + 1);
+}
+/**
+* The fewest notes that last `length` together: 5/8 is 1/2 and 1/8. None for
+* a length that only a tuplet has, such as 1/12.
+*/
+function splitIntoNotes([numerator, denominator]) {
+	if (!isPowerOfTwo(denominator)) return [];
+	const bits = numerator.toString(2);
+	return Array.from(bits.matchAll(/1+/g), ({ 0: run, index }) => fraction((2 ** run.length - 1) * 2 ** (bits.length - index - run.length), denominator));
+}
+/** Read an `M:` value; `undefined` when it is not a time signature. */
+function parseScoreMeter(value) {
+	const text = value.trim();
+	if (text === "C" || text === "C|") return {
+		text,
+		bar: ONE,
+		unit: text === "C" ? 4 : 2,
+		isCompound: false
+	};
+	if (!text || /^none$/i.test(text) || /^[oc]\.?$/.test(text)) return {
+		text,
+		bar: null,
+		unit: 4,
+		isCompound: false
+	};
+	const match = text.match(/^\(?(\d+(?:[+.]\d+)*)\)?\s*\/\s*(\d+)$/);
+	const unit = Number(match?.[2]);
+	const beats = (match?.[1] ?? "").split(/[+.]/).reduce((sum, count) => sum + Number(count), 0);
+	return match && unit && beats ? {
+		text,
+		bar: fraction(beats, unit),
+		unit,
+		isCompound: unit >= 8 && beats % 3 === 0 && beats > 3
+	} : void 0;
+}
+/** Read an `L:` value; `undefined` when it is not a note length. */
+function parseScoreUnit(value) {
+	const match = value.replace(/\s+/g, "").match(/^(\d+)\/(\d+)$|^1$/);
+	if (!match) return;
+	if (!match[2]) return ONE;
+	return Number(match[1]) && Number(match[2]) ? fraction(Number(match[1]), Number(match[2])) : void 0;
+}
+/**
+* The note length `L:` stands for until a score sets one: a sixteenth in
+* times shorter than 3/4, an eighth otherwise.
+*/
+function getDefaultScoreUnit(meter) {
+	return meter?.bar && meter.text !== "C" && compare(meter.bar, [3, 4]) < 0 ? [1, 16] : [1, 8];
+}
+//#endregion
+//#region src/plugins/OpenLyric/domain/score/score-check.ts
+var TEMPO_RE = /^(?:"[^"]*"\s*)?(?:(?:C\d*|\d+\/\d+(?:\s+\d+\/\d+)*)\s*=\s*)?\d*\s*(?:"[^"]*")?$/;
+var OPENING_BAR_RE = /:|\|\||\[\||\|\]|\]\|/;
+/** How much longer the first note of `>`, `>>`, `>>>` gets. */
+var BROKEN_SCALES = [
+	[3, 2],
+	[7, 4],
+	[15, 8]
+];
+function createBar() {
+	return {
+		parts: [ZERO],
+		hasNotes: false,
+		isUncounted: false,
+		lineIndex: -1,
+		start: 0,
+		end: 0
+	};
+}
+function createVoice() {
+	return {
+		bar: createBar(),
+		closed: [],
+		isAfterOpening: false,
+		previous: null,
+		nextScale: null,
+		meter: null,
+		row: []
+	};
+}
+/** The voices a `%%score` line names, or `null` for any other directive. */
+function getScoreLayoutVoices(text) {
+	const match = text.trim().match(/^%%(?:score|staves)\s+(.*)$/);
+	return match ? match[1].split(/[\s()[\]{}|*]+/).filter(Boolean) : null;
+}
+var ScoreChecker = class {
+	lines;
+	problems = [];
+	#voices = /* @__PURE__ */ new Map();
+	#voice = createVoice();
+	#unit = [1, 8];
+	#isUnitSet = false;
+	#meter = null;
+	/** Every time signature of the score: a bar may fit any of them. */
+	#meters = [];
+	#layoutVoices = null;
+	#hasMusic = false;
+	#tunes = 0;
+	constructor(lines, defaults) {
+		this.lines = lines;
+		this.#voices.set("", this.#voice);
+		const meter = defaults.time ? parseScoreMeter(defaults.time) : void 0;
+		const hasOwnMeter = lines.slice(0, lines.findIndex((line) => line.kind === "music") + 1 || lines.length).some((line) => line.field?.name === "M");
+		if (meter && !hasOwnMeter) this.#setMeter(meter);
+	}
+	run() {
+		this.lines.forEach((line, lineIndex) => this.#readLine(line, lineIndex));
+		for (const voice of this.#voices.values()) this.#finishVoice(voice);
+		return this.problems.sort((left, right) => left.lineIndex - right.lineIndex || left.start - right.start);
+	}
+	#report(lineIndex, start, end, message, fix) {
+		this.problems.push({
+			lineIndex,
+			start,
+			end,
+			message,
+			...fix === void 0 ? {} : { fix }
+		});
+	}
+	#setMeter(meter) {
+		if (!this.#isUnitSet) {
+			this.#unit = getDefaultScoreUnit(meter);
+			this.#isUnitSet = true;
+		}
+		this.#meter = meter;
+		this.#meters.push(meter);
+	}
+	#readLine(line, lineIndex) {
+		if (line.kind === "directive") this.#layoutVoices = getScoreLayoutVoices(line.text) ?? this.#layoutVoices;
+		else if (line.kind === "field" && line.field) this.#readField(line.field, lineIndex, line.indent, line.text.length);
+		else if (line.kind === "lyrics") this.#readLyrics(line, lineIndex);
+		else if (line.kind === "music") this.#readMusic(line, lineIndex);
+		else if (line.kind === "unknown") {
+			const end = line.text.trimEnd().length;
+			this.#report(lineIndex, line.indent, end, line.problem ?? "");
+			this.#voice.bar.isUncounted = true;
+		}
+	}
+	#readField({ name, value }, lineIndex, start, end, isInline = false) {
+		const report = (message) => this.#report(lineIndex, start, end, message);
+		switch (name) {
+			case "X":
+				this.#tunes += 1;
+				if (this.#tunes > 1 || this.#hasMusic) report("A score holds one tune. Put the next one in an ol:Score of its own.");
+				return;
+			case "L": {
+				const unit = parseScoreUnit(value);
+				if (unit) {
+					this.#unit = unit;
+					this.#isUnitSet = true;
+				} else report("L: must be a note length, such as 1/8.");
+				return;
+			}
+			case "M": {
+				const meter = parseScoreMeter(value);
+				if (!meter) report("M: must be a time signature, such as 6/8, C or none.");
+				else if (isInline) {
+					this.#voice.meter = meter;
+					this.#meters.push(meter);
+				} else this.#setMeter(meter);
+				return;
+			}
+			case "K":
+				if (parseScoreKey(value) === void 0) report("K: must be a key, such as G, F#m or D dorian.");
+				return;
+			case "Q":
+				if (!TEMPO_RE.test(value)) report("Q: must be a tempo, such as 1/4=90.");
+				return;
+			case "V": {
+				const [id = ""] = value.split(/\s+/);
+				if (!id) report("V: must name a voice, such as V:1 or V:RH.");
+				else if (this.#layoutVoices && !this.#layoutVoices.includes(id)) report(`Voice ${id} is not in %%score. Use ${this.#layoutVoices.join(", ")}, or add it there.`);
+				this.#voice = this.#voices.get(id) ?? createVoice();
+				this.#voices.set(id, this.#voice);
+				return;
+			}
+		}
+	}
+	#readLyrics(line, lineIndex) {
+		const unsung = findUnsungSyllables(parseScoreLyrics(line.text), this.#voice.row);
+		if (!unsung.length) return;
+		const message = this.#voice.row.length ? unsung.length === 1 ? "This syllable has no note above it." : `These ${unsung.length} syllables have no notes above them.` : "Words need a line of music above them.";
+		this.#report(lineIndex, unsung[0].start, unsung[unsung.length - 1].end, message);
+	}
+	#readMusic(line, lineIndex) {
+		const { tokens } = line;
+		for (const { start, text, problem, fix } of tokens) if (problem) this.#report(lineIndex, start, start + text.length, problem, fix);
+		this.#hasMusic = true;
+		const startedVoices = /* @__PURE__ */ new Set();
+		const startRow = () => {
+			if (!startedVoices.has(this.#voice)) {
+				startedVoices.add(this.#voice);
+				if (!this.#isContinued) this.#voice.row = [];
+			}
+		};
+		let group = null;
+		let isInGrace = false;
+		let tuplet = null;
+		const addElement = (start, end, written, spelling, isRest = false) => {
+			startRow();
+			const voice = this.#voice;
+			let length = multiply(written, this.#unit);
+			if (voice.nextScale) {
+				length = multiply(length, voice.nextScale);
+				voice.nextScale = null;
+				spelling = "";
+			}
+			const bar = (voice.meter ?? this.#meter)?.bar;
+			if (isRest && bar && !compare(length, ONE) && compare(bar, ONE) < 0) length = bar;
+			const element = {
+				lineIndex,
+				start,
+				end,
+				length,
+				tupletScale: tuplet?.scale ?? ONE,
+				spelling,
+				unit: this.#unit,
+				isRest
+			};
+			if (tuplet) {
+				tuplet.left -= 1;
+				if (!tuplet.left) tuplet = null;
+			}
+			this.#settle(voice.previous);
+			voice.previous = element;
+			this.#addToBar(voice, element, length);
+			voice.row.push(isRest ? "rest" : "note");
+		};
+		tokens.forEach((token, index) => {
+			const end = token.start + token.text.length;
+			if (token.problem) this.#voice.bar.isUncounted = true;
+			switch (token.type) {
+				case "field":
+					if (token.field) this.#readField(token.field, lineIndex, token.start, end, true);
+					return;
+				case "grace-start":
+					isInGrace = true;
+					return;
+				case "grace-end":
+					isInGrace = false;
+					return;
+				case "group-start":
+					group = {
+						start: token.start,
+						length: null
+					};
+					return;
+				case "group-end":
+					if (group) {
+						const ownLength = token.length ?? "";
+						addElement(group.start, end, multiply(parseScoreLength(group.length ?? ""), parseScoreLength(ownLength)), group.length ? "" : line.text.slice(group.start, end - ownLength.length));
+					}
+					group = null;
+					return;
+				case "note":
+					if (isInGrace) return;
+					if (group) {
+						group.length ??= token.length ?? "";
+						return;
+					}
+					addElement(token.start, end, parseScoreLength(token.length), token.text.slice(0, token.text.length - (token.length ?? "").length));
+					return;
+				case "rest":
+					this.#readRest(token, lineIndex, addElement);
+					return;
+				case "tuplet":
+					if (token.tuplet) {
+						const { p, q, r, hasOwnTime } = token.tuplet;
+						tuplet = {
+							left: r,
+							scale: fraction(q, p)
+						};
+						if (p % 2 && p > 3 && !hasOwnTime) this.#voice.bar.isUncounted ||= Boolean((this.#voice.meter ?? this.#meter)?.isCompound);
+					}
+					return;
+				case "broken":
+					this.#breakRhythm(token.text);
+					return;
+				case "overlay":
+					this.#voice.bar.parts.push(ZERO);
+					return;
+				case "linebreak":
+					this.#voice.row = [];
+					return;
+				case "bar": {
+					startRow();
+					this.#voice.row.push("bar");
+					const isDotted = tokens[index - 1]?.type === "decoration" && tokens[index - 1].text === ".";
+					this.#closeBar(token, isDotted);
+					return;
+				}
+			}
+		});
+		this.#isContinued = tokens.some((token) => token.type === "continuation");
+	}
+	#isContinued = false;
+	#readRest(token, lineIndex, addElement) {
+		if (token.letter === "y") return;
+		if (token.letter === "Z" || token.letter === "X") {
+			const { bar } = this.#voice;
+			bar.hasNotes = true;
+			bar.isUncounted = true;
+			bar.lineIndex = lineIndex;
+			this.#voice.row.push("rest");
+			return;
+		}
+		addElement(token.start, token.start + token.text.length, parseScoreLength(token.length), token.letter ?? "", true);
+	}
+	#addToBar(voice, element, length) {
+		const { bar } = voice;
+		const last = bar.parts.length - 1;
+		bar.parts[last] = add(bar.parts[last], multiply(length, element.tupletScale));
+		if (bar.lineIndex !== element.lineIndex) {
+			bar.lineIndex = element.lineIndex;
+			bar.start = element.start;
+		}
+		bar.end = element.end;
+		bar.hasNotes = true;
+	}
+	/** `A>B`: the note before gets longer by what the one after loses. */
+	#breakRhythm(text) {
+		const voice = this.#voice;
+		const long = BROKEN_SCALES[text.length - 1];
+		const short = subtract([2, 1], long);
+		const [before, after] = text.startsWith(">") ? [long, short] : [short, long];
+		voice.nextScale = after;
+		if (voice.previous) {
+			const { previous } = voice;
+			const length = multiply(previous.length, before);
+			this.#addToBar(voice, previous, subtract(length, previous.length));
+			previous.length = length;
+			previous.spelling = "";
+		}
+	}
+	/** Once a note's length is final: can one note be drawn that long? */
+	#settle(element) {
+		if (!element || isOneNoteLong(element.length)) return;
+		const { length, unit, spelling, isRest } = element;
+		const parts = splitIntoNotes(length);
+		const fix = spelling ? parts.map((part, index) => {
+			return `${index ? spelling.replace(/[\^_=]+\/?/g, "") : spelling}${formatScoreLength(divide(part, unit))}`;
+		}).join(isRest ? "" : "-") : "";
+		const advice = isRest ? "Write shorter ones" : "Tie shorter ones together";
+		this.#report(element.lineIndex, element.start, element.end, `One ${isRest ? "rest" : "note"} cannot last ${formatFraction(length)}. ${parts.length ? `${advice}${fix ? `, such as ${fix}` : ""}` : "Write a tuplet, such as (3CDE"}.`, fix || void 0);
+	}
+	#closeBar(token, isDotted) {
+		const voice = this.#voice;
+		const { bar } = voice;
+		const symbol = token.symbol ?? "";
+		const isOpening = OPENING_BAR_RE.test(symbol) || Boolean(token.ending);
+		if (!symbol || symbol === "[|]") {
+			voice.isAfterOpening ||= isOpening;
+			return;
+		}
+		if (isDotted) {
+			bar.isUncounted = true;
+			return;
+		}
+		this.#settle(voice.previous);
+		voice.previous = null;
+		if (bar.hasNotes) {
+			const verdict = this.#judgeBar(voice);
+			voice.closed.push({
+				problem: verdict?.problem ?? null,
+				isShort: verdict?.isShort ?? false,
+				isBesideOpening: voice.isAfterOpening || isOpening,
+				isRepeated: symbol.includes(":")
+			});
+			voice.isAfterOpening = isOpening;
+		} else voice.isAfterOpening ||= isOpening;
+		voice.bar = createBar();
+	}
+	#judgeBar(voice) {
+		const { bar } = voice;
+		const meter = voice.meter ?? this.#meter;
+		const isAnyMeter = (total) => this.#meters.some((each) => !each.bar || !compare(each.bar, total));
+		if (!meter?.bar || bar.isUncounted) return null;
+		const overlong = bar.parts.find((part) => compare(part, meter.bar) > 0 && !isAnyMeter(part));
+		const isShort = !overlong && compare(bar.parts[0], meter.bar) < 0 && !isAnyMeter(bar.parts[0]);
+		if (!overlong && !isShort) return null;
+		const gap = subtract(overlong ?? bar.parts[0], meter.bar);
+		return {
+			isShort,
+			problem: {
+				lineIndex: bar.lineIndex,
+				start: bar.start,
+				end: bar.end,
+				message: `This bar is ${formatFraction([Math.abs(gap[0]), gap[1]])} too ${isShort ? "short" : "long"} for ${meter.text} time.`
+			}
+		};
+	}
+	/**
+	* Keep the problems of a voice's bars, but for the bars that may be short:
+	* a pickup, the last bar that makes up for it, and the two halves of a bar
+	* a repeat sign or double bar line splits.
+	*/
+	#finishVoice(voice) {
+		this.#settle(voice.previous);
+		const { closed } = voice;
+		const hasPickup = closed.slice(0, -1).some((bar, index) => bar.isShort && (!index || bar.isBesideOpening));
+		closed.forEach(({ problem, isShort, isBesideOpening, isRepeated }, index) => {
+			const isLast = index === closed.length - 1 && !voice.bar.hasNotes;
+			if (problem && !(isShort && (index === 0 || (isLast ? hasPickup || isRepeated : isBesideOpening)))) this.problems.push(problem);
+		});
+		if (voice.bar.hasNotes) {
+			const verdict = this.#judgeBar(voice);
+			if (verdict && !verdict.isShort) this.problems.push(verdict.problem);
+		}
+	}
+};
+/** Everything wrong in the body of an `ol:Score` fence, in reading order. */
+function findScoreProblems(bodyLines, defaults = {}) {
+	return new ScoreChecker(parseScoreLines(bodyLines), defaults).run();
+}
+//#endregion
+//#region src/plugins/OpenLyric/domain/fence-locations.ts
+/**
+* Where the fences of a document sit in its source, and how the previews key
+* them.
+*
+* Deliberately dependency-light — the parser registry and nothing else — so a
+* surface that renders no preview (a bare `Editor`, the editor-only page) can
+* ask "which line is `Chorus 1` on?" without pulling the markdown render
+* pipeline (`marked`, the preview helpers) into its bundle. The preview layer
+* imports the same functions rather than keeping its own copies, so a fence id
+* computed here is exactly the id the preview rendered.
+*/
+/** One complete ```` ```ol:… ```` block: header info and body captured. */
+var OL_FENCE_BLOCK_RE$1 = /^```ol:([^\r\n]*)[ \t]*\r?\n([\s\S]*?)^```[ \t]*$/gm;
+var PREVIEW_TARGET_ID_PREFIX = "ol-preview-target-";
+var SONG_VIEW_TARGET_ID_PREFIX = "ol-song-view-target-";
+function normalizeNewlines$5(value) {
+	return String(value ?? "").replace(/\r\n?/g, "\n");
+}
+function createPreviewTargetId(value) {
+	const slug = String(value ?? "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+	return slug ? `${PREVIEW_TARGET_ID_PREFIX}${slug}` : "";
+}
+function createSongViewTargetId(partName) {
+	const previewTargetId = createPreviewTargetId(partName);
+	return previewTargetId ? previewTargetId.replace(PREVIEW_TARGET_ID_PREFIX, SONG_VIEW_TARGET_ID_PREFIX) : "";
+}
+function getLineNumberAtOffset$2(text, offset) {
+	if (offset <= 0) return 1;
+	return text.slice(0, offset).split("\n").length;
+}
+function getLineNumberAtEndOffset$1(text, endOffset) {
+	if (endOffset <= 0) return 1;
+	return getLineNumberAtOffset$2(text, Math.max(0, endOffset - 1));
+}
+function parseOpenLyricFences(markdown) {
+	const normalizedMarkdown = normalizeNewlines$5(markdown);
+	return Array.from(normalizedMarkdown.matchAll(OL_FENCE_BLOCK_RE$1)).map((match) => {
+		const info = String(match[1] ?? "").trim();
+		const parsedHeader = parseFenceHeader(info);
+		if (!parsedHeader?.definition) return null;
+		return {
+			info,
+			raw: match[0] || "",
+			body: match[2] || "",
+			parsedHeader,
+			startLineNumber: getLineNumberAtOffset$2(normalizedMarkdown, match.index || 0),
+			endLineNumber: getLineNumberAtEndOffset$1(normalizedMarkdown, (match.index || 0) + String(match[0] || "").length)
+		};
+	}).filter((fence) => Boolean(fence));
+}
+/**
+* Every recognized fence the document declares, in source order.
+*
+* Only fences whose header the registry knows are listed — the same rule the
+* previews render by, so `id`/`songViewId` always name an element the
+* corresponding preview actually emitted (an unrecognized ```` ```ol:… ````
+* block renders as an "unknown" fence and is skipped here too).
+*/
+function listOpenLyricFences(markdown) {
+	return parseOpenLyricFences(markdown).map((fence) => {
+		const partName = String(fence.parsedHeader?.partName ?? "");
+		return {
+			id: createPreviewTargetId(partName),
+			songViewId: createSongViewTargetId(partName),
+			partName,
+			kind: String(fence.parsedHeader?.kind ?? ""),
+			header: String(fence.parsedHeader?.header ?? ""),
+			startLine: fence.startLineNumber,
+			endLine: fence.endLineNumber
+		};
+	});
+}
+//#endregion
+//#region src/plugins/OpenLyric/domain/score/score-defaults.ts
+/**
+* What a song's `Config` already says about its music. A score need not
+* repeat it: the key, time and tempo it leaves out come from here.
+*/
+var CONFIG_FIELD_RE = /^\s*-\s*(Key|Time|Tempo)\s*:\s*(.*?)\s*$/gm;
+/** A half-typed or wrong value counts as none, so the score still draws. */
+function readConfigScoreDefaults(configBody) {
+	const { Key = "", Time = "", Tempo = "" } = Object.fromEntries(Array.from(configBody.matchAll(CONFIG_FIELD_RE), ([, name, value]) => [name, value]));
+	return {
+		...parseMainKey(Key) ? { key: Key } : {},
+		...grammar.CONFIG_ENUM_FIELD_VALUES.Time.includes(Time) ? { time: Time } : {},
+		...grammar.CONFIG_PATTERN_FIELD_VALUES.Tempo.test(Tempo) ? { tempo: Tempo } : {}
+	};
+}
+/** {@link readConfigScoreDefaults} for a whole song document. */
+function readScoreDefaults(markdown) {
+	const config = parseOpenLyricFences(markdown).find((fence) => fence.parsedHeader?.header === "Config");
+	return config ? readConfigScoreDefaults(config.body) : {};
+}
+//#endregion
 //#region src/plugins/OpenLyric/document/validation.ts
 var { CONFIG_ENUM_FIELD_VALUES, CONFIG_FIELD_NAMES, CONFIG_FIELD_MATCH_NAMES, CONFIG_MULTILINE_FIELD_NAMES, CONFIG_PATTERN_FIELD_MESSAGES, CONFIG_PATTERN_FIELD_VALUES, CONFIG_REQUIRED_FIELD_NAMES } = grammar;
 /** Every field name, in canonical order, as the message lists them. */
@@ -3387,9 +4818,9 @@ function suggestConfigFieldName(rawFieldName, takenFieldNames = /* @__PURE__ */ 
 /** `Key` values by their spelling with case, spaces and ♯/♭ folded away. */
 var CONFIG_KEY_VALUES_BY_FOLDED_SPELLING = new Map(CONFIG_ENUM_FIELD_VALUES.Key.map((key) => [key.toLowerCase(), key]));
 /**
-* The value a `Key`, `Time` or `Tempo` entry was plainly meant to hold, or
+* The value a `Key`, `Time`, `Tempo` or `Version` entry was plainly meant to hold, or
 * `''` when there is no single one: `g` → `G`, `f♯m` → `F#m`, `4 / 4` →
-* `4/4`, `70 bpm` → `70bpm`. A Key ending in a capital `M` gets none, since
+* `4/4`, `70 bpm` → `70bpm`, `v1.2` → `1.2`. A Key ending in a capital `M` gets none, since
 * `GM` may mean G major as well as G minor.
 */
 function suggestConfigFieldValue(fieldName, valueText) {
@@ -3402,6 +4833,10 @@ function suggestConfigFieldValue(fieldName, valueText) {
 	if (fieldName === "Tempo") {
 		const beats = value.match(/^0*([1-9]\d*)\s*(?:bpm)?$/iu)?.[1];
 		return beats ? `${beats}bpm` : "";
+	}
+	if (fieldName === "Version") {
+		const version = value.replace(/^v\s*/iu, "");
+		return CONFIG_PATTERN_FIELD_VALUES.Version.test(version) ? version : "";
 	}
 	return "";
 }
@@ -3585,7 +5020,7 @@ function validateStructureValue(valueText, lineNumber, valueColumn, markers, dec
 * three-locale list with one typo should squiggle the typo.
 */
 function validateLocalesValue(valueText, lineNumber, valueColumn, markers, allowZwspSeparators = true) {
-	const localeEntries = parseConfigLocaleEntries(valueText, allowZwspSeparators);
+	const localeEntries = parseConfigListEntries(valueText, allowZwspSeparators);
 	const seenLocaleTags = /* @__PURE__ */ new Set();
 	localeEntries.forEach((localeEntry) => {
 		const startColumn = valueColumn + localeEntry.startOffset;
@@ -3604,6 +5039,25 @@ function validateLocalesValue(valueText, lineNumber, valueColumn, markers, allow
 			return;
 		}
 		seenLocaleTags.add(localeEntry.text);
+	});
+}
+/**
+* Mark every problem in a `Score Notation` value: an empty entry, one that is
+* no score of this song, and a score listed twice.
+*/
+function validateScoreNotationValue(valueText, lineNumber, valueColumn, markers, declaredParts, allowZwspSeparators = true) {
+	const listed = /* @__PURE__ */ new Set();
+	parseConfigListEntries(valueText, allowZwspSeparators).forEach((entry) => {
+		const mark = (message, suggestion = "") => {
+			markers.push(withMarkerFix(createMarker(lineNumber, valueColumn + entry.startOffset, valueColumn + entry.endOffset, message), suggestion));
+		};
+		if (!entry.text) mark("Score Notation must be a comma-separated list of scores with no empty entry.");
+		else if (!isScoreName(entry.text)) {
+			const suggestion = findClosestName(entry.text, Array.from(declaredParts.keys()).filter((partName) => isScoreName(partName) && !listed.has(partName)));
+			mark(suggestion ? `Score Notation can only list Score sections. Did you mean ${suggestion}?` : "Score Notation can only list Score sections, such as Score 1.", suggestion);
+		} else if (!declaredParts.has(entry.text)) mark(`Score Notation references undeclared ol part. ${entry.text} is not declared.`);
+		else if (listed.has(entry.text)) mark(`Duplicate score. ${entry.text} is already listed.`);
+		listed.add(entry.text);
 	});
 }
 function validateConfigBlock(bodyLines, startLineNumber, markers, declaredParts, allowZwspSeparators = true) {
@@ -3660,6 +5114,7 @@ function validateConfigBlock(bodyLines, startLineNumber, markers, declaredParts,
 			}
 			if (fieldName === "Locales" && valueText) validateLocalesValue(valueText, lineNumber, valueColumn, markers, allowZwspSeparators);
 			if (fieldName === "Structure" && valueText) validateStructureValue(valueText, lineNumber, valueColumn, markers, declaredParts);
+			if (fieldName === "Score Notation" && valueText) validateScoreNotationValue(valueText, lineNumber, valueColumn, markers, declaredParts, allowZwspSeparators);
 			activeMultilineField = multilineFieldNames.has(fieldName) ? fieldName : "";
 			return;
 		}
@@ -3852,7 +5307,17 @@ function validateMixedBlock(bodyLines, startLineNumber, markers, sectionLabel, a
 		validateLyricBlock([line], lineNumber, markers, allowZwspSeparators);
 	});
 }
-function validateFenceBody(header, bodyLines, startLineNumber, markers, declaredParts, allowZwspSeparators = true) {
+function validateScoreBlock(bodyLines, startLineNumber, markers, defaults) {
+	for (const problem of findScoreProblems(bodyLines, defaults)) {
+		const marker = createMarker(startLineNumber + problem.lineIndex, problem.start + 1, problem.end + 1, problem.message);
+		if (problem.fix !== void 0) marker.fix = {
+			title: problem.fix ? `Change to ${problem.fix}` : "Remove it",
+			text: problem.fix
+		};
+		markers.push(marker);
+	}
+}
+function validateFenceBody(header, bodyLines, startLineNumber, markers, declaredParts, allowZwspSeparators = true, getScoreDefaults = () => ({})) {
 	header.definition.validateBody({
 		header,
 		bodyLines,
@@ -3863,7 +5328,8 @@ function validateFenceBody(header, bodyLines, startLineNumber, markers, declared
 			validateConfigBlock: (...args) => validateConfigBlock(...args, allowZwspSeparators),
 			validateDirectiveBlock: (...args) => validateDirectiveBlock(...args, allowZwspSeparators),
 			validateLyricBlock: (...args) => validateLyricBlock(...args, allowZwspSeparators),
-			validateMixedBlock: (...args) => validateMixedBlock(...args, allowZwspSeparators)
+			validateMixedBlock: (...args) => validateMixedBlock(...args, allowZwspSeparators),
+			validateScoreBlock: (scoreLines, firstLineNumber, scoreMarkers) => validateScoreBlock(scoreLines, firstLineNumber, scoreMarkers, getScoreDefaults())
 		},
 		directivePatterns: {
 			intro: INTRO_OR_CUE_DIRECTIVE_RE,
@@ -3893,6 +5359,8 @@ function collectMarkdownOlMarkersFromLines(lines) {
 	const markers = [];
 	const allowZwspSeparators = shouldAllowInvisibleWordSeparators(lines.join("\n"));
 	const declaredParts = collectDeclaredParts(lines);
+	let scoreDefaults = null;
+	const getScoreDefaults = () => scoreDefaults ??= readScoreDefaults(lines.join("\n"));
 	const seenParts = /* @__PURE__ */ new Map();
 	let lineIndex = 0;
 	while (lineIndex < lines.length) {
@@ -3918,7 +5386,7 @@ function collectMarkdownOlMarkersFromLines(lines) {
 				const infoOffset = Math.max(0, line.indexOf("ol:") + 3);
 				markers.push(createMarker(lineIndex + 1, infoOffset + 1, Math.max(infoOffset + header.partName.length + 1, line.length + 1), `Duplicate ol part. ${header.partName} is already declared on line ${existingLineNumber}.`));
 			} else seenParts.set(header.partName, lineIndex + 1);
-			validateFenceBody(header, bodyLines, lineIndex + 2, markers, declaredParts, allowZwspSeparators);
+			validateFenceBody(header, bodyLines, lineIndex + 2, markers, declaredParts, allowZwspSeparators, getScoreDefaults);
 		}
 		if (!hasClosingFence) {
 			markers.push(createMarker(lineIndex + 1, 1, Math.max(4, line.length + 1), "Unclosed ol fence."));
@@ -3935,88 +5403,18 @@ function splitMarkdownOlText(text) {
 	return String(text).replace(/\r\n?/g, "\n").split("\n");
 }
 //#endregion
-//#region src/plugins/OpenLyric/domain/fence-locations.ts
-/**
-* Where the fences of a document sit in its source, and how the previews key
-* them.
-*
-* Deliberately dependency-light — the parser registry and nothing else — so a
-* surface that renders no preview (a bare `Editor`, the editor-only page) can
-* ask "which line is `Chorus 1` on?" without pulling the markdown render
-* pipeline (`marked`, the preview helpers) into its bundle. The preview layer
-* imports the same functions rather than keeping its own copies, so a fence id
-* computed here is exactly the id the preview rendered.
-*/
-/** One complete ```` ```ol:… ```` block: header info and body captured. */
-var OL_FENCE_BLOCK_RE$1 = /^```ol:([^\r\n]*)[ \t]*\r?\n([\s\S]*?)^```[ \t]*$/gm;
-var PREVIEW_TARGET_ID_PREFIX = "ol-preview-target-";
-var SONG_VIEW_TARGET_ID_PREFIX = "ol-song-view-target-";
-function normalizeNewlines$5(value) {
-	return String(value ?? "").replace(/\r\n?/g, "\n");
-}
-function createPreviewTargetId(value) {
-	const slug = String(value ?? "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-	return slug ? `${PREVIEW_TARGET_ID_PREFIX}${slug}` : "";
-}
-function createSongViewTargetId(partName) {
-	const previewTargetId = createPreviewTargetId(partName);
-	return previewTargetId ? previewTargetId.replace(PREVIEW_TARGET_ID_PREFIX, SONG_VIEW_TARGET_ID_PREFIX) : "";
-}
-function getLineNumberAtOffset$2(text, offset) {
-	if (offset <= 0) return 1;
-	return text.slice(0, offset).split("\n").length;
-}
-function getLineNumberAtEndOffset$1(text, endOffset) {
-	if (endOffset <= 0) return 1;
-	return getLineNumberAtOffset$2(text, Math.max(0, endOffset - 1));
-}
-function parseOpenLyricFences(markdown) {
-	const normalizedMarkdown = normalizeNewlines$5(markdown);
-	return Array.from(normalizedMarkdown.matchAll(OL_FENCE_BLOCK_RE$1)).map((match) => {
-		const info = String(match[1] ?? "").trim();
-		const parsedHeader = parseFenceHeader(info);
-		if (!parsedHeader?.definition) return null;
-		return {
-			info,
-			raw: match[0] || "",
-			body: match[2] || "",
-			parsedHeader,
-			startLineNumber: getLineNumberAtOffset$2(normalizedMarkdown, match.index || 0),
-			endLineNumber: getLineNumberAtEndOffset$1(normalizedMarkdown, (match.index || 0) + String(match[0] || "").length)
-		};
-	}).filter((fence) => Boolean(fence));
-}
-/**
-* Every recognized fence the document declares, in source order.
-*
-* Only fences whose header the registry knows are listed — the same rule the
-* previews render by, so `id`/`songViewId` always name an element the
-* corresponding preview actually emitted (an unrecognized ```` ```ol:… ````
-* block renders as an "unknown" fence and is skipped here too).
-*/
-function listOpenLyricFences(markdown) {
-	return parseOpenLyricFences(markdown).map((fence) => {
-		const partName = String(fence.parsedHeader?.partName ?? "");
-		return {
-			id: createPreviewTargetId(partName),
-			songViewId: createSongViewTargetId(partName),
-			partName,
-			kind: String(fence.parsedHeader?.kind ?? ""),
-			header: String(fence.parsedHeader?.header ?? ""),
-			startLine: fence.startLineNumber,
-			endLine: fence.endLineNumber
-		};
-	});
-}
-//#endregion
 //#region src/plugins/OpenLyric/document/song-object.ts
 var LIST_FIELD_NAMES = /* @__PURE__ */ new Set(["Description", "Attachments"]);
 var STRUMMING_PATTERNS_FIELD = "Strumming Patterns";
 /**
-* Fields written as one comma-separated line and carried as a list. Both use
+* Fields written as one comma-separated line and carried as a list. All use
 * the `Locales` separator, a plain comma.
 */
-var COMMA_LIST_FIELD_NAMES = /* @__PURE__ */ new Set(["Locales", "Keywords"]);
+var COMMA_LIST_FIELD_NAMES = /* @__PURE__ */ new Set([
+	"Locales",
+	"Keywords",
+	SCORE_NOTATION_FIELD
+]);
 var CONFIG_HEADER = "Config";
 var COMMENT_LINE_RE$1 = /^\s*\/\//;
 var COMMENT_PREFIX_RE = /^\s*\/\/\s?/;
@@ -4267,10 +5665,11 @@ function songObjectToMarkdown(song, { preamble = "", indent = "	" } = {}) {
 var CHORD_INSERT_STYLES = /* @__PURE__ */ new Set([
 	"annotation",
 	"progression",
-	"mixed"
+	"mixed",
+	"quoted"
 ]);
 var SONG_CHORD_LIMIT = 16;
-var BARE_CHORD_RE$3 = new RegExp(`^${CHORD_SYMBOL_SOURCE}$`);
+var BARE_CHORD_RE$4 = new RegExp(`^${CHORD_SYMBOL_SOURCE}$`);
 var CHORD_ANNOTATION_GLOBAL_RE = new RegExp(String.raw`\[(${CHORD_SYMBOL_SOURCE})\]`, "g");
 var PROGRESSION_SEPARATOR_RE = /(\{[^{}\r\n]+\}|\|\|:|\|:|:\|\||:\||\||\([1-9]\d*x\))/g;
 function normalizeChordInsertStyle(value) {
@@ -4278,7 +5677,7 @@ function normalizeChordInsertStyle(value) {
 	return CHORD_INSERT_STYLES.has(style) ? style : "annotation";
 }
 function isValidChordSymbol(value) {
-	return BARE_CHORD_RE$3.test(String(value ?? ""));
+	return BARE_CHORD_RE$4.test(String(value ?? ""));
 }
 /** Does this line read as a chord progression rather than a sung line? */
 function isProgressionLine(line) {
@@ -4292,6 +5691,10 @@ function collectLineChords(line, style, into) {
 	for (const match of String(line ?? "").matchAll(CHORD_ANNOTATION_GLOBAL_RE)) into.push(match[1]);
 	if (style === "progression" || isProgressionLine(line)) into.push(...listBareChordTokens(line));
 }
+/** The chord symbols over a score's notes; its other quoted text is not one. */
+function listScoreChords(bodyLines) {
+	return parseScoreLines(bodyLines).flatMap((line) => line.tokens).filter((token) => token.type === "chord-symbol").map((token) => String(token.value).trim()).filter(isValidChordSymbol);
+}
 /**
 * Every chord the song already uses, in first-appearance order, deduplicated.
 *
@@ -4299,14 +5702,21 @@ function collectLineChords(line, style, into) {
 * chord the reader has just inserted there is one they will want again on the
 * next line.
 */
-function collectSongChords(markdown, draftText = "", limit = SONG_CHORD_LIMIT) {
+function collectSongChords(markdown, draftText = "", limit = SONG_CHORD_LIMIT, draftStyle = "annotation") {
 	const chords = [];
+	const collect = (body, style) => {
+		const lines = String(body ?? "").split("\n");
+		if (style === "quoted") {
+			chords.push(...listScoreChords(lines));
+			return;
+		}
+		lines.forEach((line) => collectLineChords(line, style, chords));
+	};
 	for (const fence of parseOpenLyricFences(markdown)) {
 		if (fence.parsedHeader?.header === "Config") continue;
-		const style = normalizeChordInsertStyle(fence.parsedHeader?.definition?.getPreviewChordInsertStyle?.());
-		for (const line of String(fence.body ?? "").split("\n")) collectLineChords(line, style, chords);
+		collect(fence.body, normalizeChordInsertStyle(fence.parsedHeader?.definition?.getPreviewChordInsertStyle?.()));
 	}
-	for (const line of String(draftText ?? "").split("\n")) collectLineChords(line, "annotation", chords);
+	collect(draftText, draftStyle === "quoted" ? "quoted" : "annotation");
 	return Array.from(new Set(chords)).slice(0, Math.max(0, limit));
 }
 //#endregion
@@ -4374,7 +5784,7 @@ function describeStructure(structure, declaredPartNames) {
 		error: parsed.error?.message ?? null,
 		steps,
 		undeclaredParts: declared ? Array.from(new Set(steps.filter((step) => !declared.has(step.partName)).map((step) => step.partName))) : [],
-		unusedSections: declared ? Array.from(declared).filter((partName) => !playedParts.has(partName)) : []
+		unusedSections: declared ? Array.from(declared).filter((partName) => !playedParts.has(partName) && getStructureCode(parseFenceHeader(partName)?.header)) : []
 	};
 }
 function listSongSections(text) {
@@ -4435,6 +5845,7 @@ function getSongInfo(text) {
 			link: String(attachment.link ?? "")
 		})),
 		strummingPatterns: config["Strumming Patterns"] ?? [],
+		scoreNotation: config["Score Notation"] ?? [],
 		warnings
 	};
 	const optionalFields = {
@@ -4448,7 +5859,8 @@ function getSongInfo(text) {
 		genre: config.Genre,
 		style: config.Style,
 		year: config.Year,
-		melody: config.Melody
+		melody: config.Melody,
+		version: config.Version === void 0 ? "" : String(config.Version)
 	};
 	Object.entries(optionalFields).forEach(([field, value]) => {
 		if (value) info[field] = value;
@@ -4557,6 +5969,7 @@ var SUPPORTED_PLAIN_TEXT_CONFIG_FIELDS = /* @__PURE__ */ new Set([
 	"Keywords",
 	"Year",
 	"Melody",
+	"Version",
 	"Attachments"
 ]);
 var STRUCTURE_CODE_BY_HEADER = new Map(STRUCTURE_TOKEN_DEFINITIONS.map(({ header, code }) => [header, code]));
@@ -4770,6 +6183,7 @@ function parseHeaderBlock(headerLines, { preferSecondaryText = true, allowZwspSe
 		Melody: "",
 		Style: "",
 		Theme: "",
+		Version: "",
 		Year: ""
 	};
 	const descriptionLines = [];
@@ -4885,6 +6299,7 @@ function parseHeaderBlock(headerLines, { preferSecondaryText = true, allowZwspSe
 		subtitle,
 		theme: plainTextConfig.Theme,
 		title,
+		version: plainTextConfig.Version,
 		year: plainTextConfig.Year
 	};
 }
@@ -5074,6 +6489,7 @@ function parseOpenLyricPlainText(rawText) {
 	const keywords = sanitizeConfigValue(header.keywords, allowZwspSeparators);
 	const year = sanitizeConfigValue(header.year, allowZwspSeparators);
 	const melody = sanitizeConfigValue(header.melody, allowZwspSeparators);
+	const version = sanitizeConfigValue(header.version, allowZwspSeparators);
 	const attachmentLines = (header.attachmentLines || []).map((line) => sanitizeConfigValue(line, allowZwspSeparators)).filter(Boolean);
 	const strummingLines = normalizeStrummingConfigLines(header.strummingLines, allowZwspSeparators);
 	const structureValue = structureTokens.join("") || "D1";
@@ -5098,6 +6514,7 @@ function parseOpenLyricPlainText(rawText) {
 	if (keywords) configLines.push(`- Keywords: ${keywords}`);
 	if (year) configLines.push(`- Year: ${year}`);
 	if (melody) configLines.push(`- Melody: ${melody}`);
+	if (version) configLines.push(`- Version: ${version}`);
 	if (attachmentLines.length) {
 		configLines.push("- Attachments:");
 		attachmentLines.forEach((line) => {
@@ -5145,39 +6562,6 @@ var OPEN_LYRIC_POWERPOINT_DEFAULT_TYPOGRAPHY = Object.freeze({
 });
 //#endregion
 //#region src/plugins/OpenLyric/preview/controller/section-naming.ts
-/**
-* Creating, naming and removing sections from the rendered preview.
-*
-* Three affordances, one mechanism. "Add Lyric" — the control `OLConfig` renders
-* in the gap under the Config card — opens a picker for the section type and
-* its number, and writes a new ```` ```ol:Verse 3 ```` fence after the last
-* fence in the document. The tag beside a section card's title opens the same
-* picker over that section's existing name, and rewrites its header line.
-*
-* Both are text edits through `replaceDocumentLineRange`, never DOM mutations
-* the preview keeps, so the panels, the text panel and the undo stack stay in
-* step — the rule `section-editing.ts` and `config-text-editing.ts` already
-* follow.
-*
-* The section-type list comes from `OLFenceRegistry`, so a fence added to the
-* language appears in the picker without an edit here, and a name the picker
-* can produce is always a name the parser accepts: the reader picks a header
-* and a number rather than typing notation, and a name already declared is
-* refused before the write rather than left as an invisible "Duplicate ol
-* part" marker.
-*
-* A rename — and a delete — carries the song's running order with it: every
-* `- Structure:` step naming the part is rewritten or removed in the *same*
-* document edit, so neither can silently leave `V1` pointing at a part that no
-* longer exists. That orphan is a real diagnostic ("Structure references
-* undeclared ol part", `document/validation.ts`) and one a preview-only reader
-* cannot see, which is why carrying the running order is not optional here.
-* Deleting is the one destructive gesture in the preview, so it asks first, and
-* the question names how many running-order steps go with the section.
-*
-* Markdown panel only. The lyric/presentation panel shares these delegated
-* listeners, so every lookup here is scoped to `refs.preview`.
-*/
 /** `  ```ol:Verse 1  ` → the ```` ```ol: ```` prefix and the header info. */
 var FENCE_HEADER_LINE_RE = /^(\s*```ol:)([^\r\n]*?)[ \t]*$/;
 /** `- Structure:   IV1CO` → prefix, field name, separator, value. */
@@ -5221,12 +6605,31 @@ function getNextFreeSectionIndexText(declaredPartNames, header, option) {
 	return String(index);
 }
 /**
+* The one document edit that changes several lines: their whole range, with
+* every line between them written back unchanged.
+*
+* One range rather than several writes is the whole point — one user action
+* stays one undo step, and the song can never be left half-changed.
+*/
+function buildLineRangeEdit(lines, changes) {
+	const startLineNumber = Math.min(...changes.keys());
+	const endLineNumber = Math.max(...changes.keys());
+	const nextLines = [];
+	for (let lineNumber = startLineNumber; lineNumber <= endLineNumber; lineNumber += 1) nextLines.push(...changes.get(lineNumber) ?? [lines[lineNumber - 1]]);
+	return {
+		startLineNumber,
+		endLineNumber,
+		nextLines
+	};
+}
+/**
 * The document edit that adds an empty section.
 *
 * It lands after the last fence in the document rather than at the click's own
 * position: a song grows at the end, and inserting under `Config` would build
-* every song backwards. Returns `null` when the name is not one the parser
-* accepts, so a picker that somehow produced nonsense writes nothing.
+* every song backwards. A new score is listed in `Score Notation` too, or the
+* lyric view would not show it. Returns `null` when the name is not one the
+* parser accepts, so a picker that somehow produced nonsense writes nothing.
 */
 function buildSectionInsertion(markdown, partName) {
 	const parsedHeader = parseFenceHeader(String(partName ?? "").trim());
@@ -5239,6 +6642,15 @@ function buildSectionInsertion(markdown, partName) {
 	const anchorLine = lines[anchorLineNumber - 1] ?? "";
 	const nextLines = [`\`\`\`ol:${parsedHeader.partName}`, "```"];
 	if (anchorLine.trim()) nextLines.unshift("");
+	const scoreNotation = buildScoreNotationChange(markdown, "", parsedHeader.partName);
+	if (scoreNotation) {
+		const edit = buildLineRangeEdit(lines, /* @__PURE__ */ new Map([[anchorLineNumber, [anchorLine]], [scoreNotation.lineNumber, scoreNotation.nextLines]]));
+		return {
+			...edit,
+			nextLines: [...edit.nextLines, ...nextLines],
+			partName: parsedHeader.partName
+		};
+	}
 	return {
 		startLineNumber: anchorLineNumber + 1,
 		endLineNumber: anchorLineNumber,
@@ -5265,18 +6677,18 @@ function buildRenamedFenceHeaderLine(sourceLine, expectedPartName, nextPartName)
 	return `${headerMatch[1]}${nextHeader.partName}`;
 }
 /**
-* Where the `Config` fence declares `- Structure:`, if it declares it on one
-* line. A value continued onto a second line is left alone rather than
+* Where the `Config` fence declares `fieldName`, if it declares it on one line.
+* A value continued onto a second line is left alone rather than
 * half-rewritten.
 */
-function findConfigStructureFieldLine(markdown) {
+function findConfigFieldLine(markdown, fieldName) {
 	const configFence = parseOpenLyricFences(markdown).find((fence) => fence.parsedHeader?.header === "Config");
 	if (!configFence) return null;
 	const lines = splitLines$1(markdown);
 	for (let lineNumber = configFence.startLineNumber + 1; lineNumber < configFence.endLineNumber; lineNumber += 1) {
 		const fieldMatch = String(lines[lineNumber - 1] ?? "").match(CONFIG_FIELD_LINE_RE$1);
 		if (!fieldMatch) continue;
-		if (normalizeConfigFieldName(fieldMatch[2].trim()) !== "Structure") continue;
+		if (normalizeConfigFieldName(fieldMatch[2].trim()) !== fieldName) continue;
 		const followingLine = String(lines[lineNumber] ?? "");
 		if (lineNumber + 1 < configFence.endLineNumber && followingLine.trim() && !CONFIG_FIELD_LINE_RE$1.test(followingLine)) return null;
 		return {
@@ -5288,15 +6700,67 @@ function findConfigStructureFieldLine(markdown) {
 	}
 	return null;
 }
+function findConfigStructureFieldLine(markdown) {
+	return findConfigFieldLine(markdown, "Structure");
+}
+/**
+* The line that a field new to the `Config` goes in front of: the first field
+* that comes after it in the canonical order, or the end of the fence. `null`
+* when the field is there already, or there is no `Config`.
+*/
+function findNewConfigFieldLineNumber(markdown, fieldName) {
+	const configFence = parseOpenLyricFences(markdown).find((fence) => fence.parsedHeader?.header === "Config");
+	if (!configFence) return null;
+	const lines = splitLines$1(markdown);
+	const fieldOrder = CONFIG_FIELD_NAMES$1.indexOf(fieldName);
+	let nextLineNumber = configFence.endLineNumber;
+	for (let lineNumber = configFence.endLineNumber - 1; lineNumber > configFence.startLineNumber; lineNumber -= 1) {
+		const fieldMatch = lines[lineNumber - 1].match(CONFIG_FIELD_LINE_RE$1);
+		const order = fieldMatch ? CONFIG_FIELD_NAMES$1.indexOf(normalizeConfigFieldName(fieldMatch[2].trim())) : -1;
+		if (order === fieldOrder) return null;
+		if (order > fieldOrder) nextLineNumber = lineNumber;
+	}
+	return nextLineNumber;
+}
+/**
+* What to change in the `Config` for `Score Notation` to still list the right
+* scores once the section called `partName` is called `nextPartName`, or `null`
+* when that is nothing. `partName` is `''` for a section that is new,
+* `nextPartName` for one that is deleted.
+*
+* The field goes with the last score it lists, as an empty one is an error, and
+* comes with the first score of a song. A song that has scores and no field
+* hides them, so it hides another one too.
+*/
+function buildScoreNotationChange(markdown, partName, nextPartName) {
+	const field = findConfigFieldLine(markdown, SCORE_NOTATION_FIELD);
+	const score = isScoreName(nextPartName) ? nextPartName : "";
+	if (!field) {
+		const lineNumber = Boolean(score) && !Array.from(collectDeclaredSectionPartNames(markdown)).some(isScoreName) ? findNewConfigFieldLineNumber(markdown, SCORE_NOTATION_FIELD) : null;
+		return lineNumber === null ? null : {
+			lineNumber,
+			nextLines: [`- ${SCORE_NOTATION_FIELD}: ${score}`, splitLines$1(markdown)[lineNumber - 1]]
+		};
+	}
+	const listed = parseScoreNotation(field.valueText);
+	const changed = isScoreName(partName) ? listed.map((listedName) => listedName === partName ? score : listedName) : [...listed, score];
+	const next = Array.from(new Set(changed)).filter(Boolean);
+	if (next.join() === listed.join()) return null;
+	return {
+		lineNumber: field.lineNumber,
+		nextLines: next.length ? [`${field.prefix}${field.separator || " "}${next.join(", ")}`] : []
+	};
+}
 /**
 * The `- Structure:` line with every step naming `partName` re-coded to
 * `nextPartName`, and how many steps that was.
 *
 * Each step keeps whatever followed its code in the source — a repeat suffix
-* such as `x2` — so renaming a part never quietly drops a repeat. A value the
-* structure parser cannot read, or a part with no structure code of its own, is
-* left untouched (`null`): a rename must not be the thing that rewrites a
-* `Structure` the reader has not fixed yet.
+* such as `x2` — so renaming a part never quietly drops a repeat. A part that
+* becomes sheet music has no structure code to be called by, so its steps go.
+* A value the structure parser cannot read is left untouched (`null`): a rename
+* must not be the thing that rewrites a `Structure` the reader has not fixed
+* yet.
 */
 function buildRenamedStructureLine(sourceLine, partName, nextPartName) {
 	const fieldMatch = String(sourceLine ?? "").match(CONFIG_FIELD_LINE_RE$1);
@@ -5304,7 +6768,13 @@ function buildRenamedStructureLine(sourceLine, partName, nextPartName) {
 	if (normalizeConfigFieldName(fieldMatch[2].trim()) !== "Structure") return null;
 	const nextHeader = parseFenceHeader(String(nextPartName ?? "").trim());
 	const nextDefinition = nextHeader ? STRUCTURE_DEFINITIONS_BY_HEADER.get(nextHeader.header) : null;
-	if (!nextDefinition) return null;
+	if (!nextDefinition) {
+		const removal = nextHeader && nextHeader.header !== "Config" ? buildRemovedStructureLine(sourceLine, partName) : null;
+		return removal && {
+			changedCount: removal.removedStepCount,
+			line: removal.line
+		};
+	}
 	const parsedStructure = parseStructureValue(fieldMatch[4].replace(/\s+$/, ""));
 	if (parsedStructure.error) return null;
 	const nextToken = `${nextDefinition.code}${nextDefinition.allowsNumbering ? nextHeader.indexText || "" : ""}`;
@@ -5329,11 +6799,7 @@ function buildRenamedStructureLine(sourceLine, partName, nextPartName) {
 }
 /**
 * The one document edit a rename is: the fence's opening line, plus the
-* `- Structure:` line when it names the part, and every line between them
-* written back unchanged.
-*
-* One range rather than two writes is the whole point — one user action stays
-* one undo step, and the document can never be left half-renamed.
+* `- Structure:` and `- Score Notation:` lines when they name the part.
 */
 function buildSectionRenameEdit(markdown, headerLineNumber, partName, nextPartName) {
 	const lines = splitLines$1(markdown);
@@ -5343,22 +6809,13 @@ function buildSectionRenameEdit(markdown, headerLineNumber, partName, nextPartNa
 	if (nextHeaderLine === null) return null;
 	const structureField = findConfigStructureFieldLine(markdown);
 	const structureRewrite = structureField && structureField.lineNumber !== headerLineNumber ? buildRenamedStructureLine(lines[structureField.lineNumber - 1], partName, nextPartName) : null;
-	if (!structureField || !structureRewrite) return {
-		startLineNumber: headerLineNumber,
-		endLineNumber: headerLineNumber,
-		nextLines: [nextHeaderLine],
-		structureStepCount: 0
-	};
-	const startLineNumber = Math.min(headerLineNumber, structureField.lineNumber);
-	const endLineNumber = Math.max(headerLineNumber, structureField.lineNumber);
-	const nextLines = lines.slice(startLineNumber - 1, endLineNumber);
-	nextLines[headerLineNumber - startLineNumber] = nextHeaderLine;
-	nextLines[structureField.lineNumber - startLineNumber] = structureRewrite.line;
+	const scoreNotation = buildScoreNotationChange(markdown, partName, nextPartName);
+	const changes = /* @__PURE__ */ new Map([[headerLineNumber, [nextHeaderLine]]]);
+	if (structureField && structureRewrite) changes.set(structureField.lineNumber, [structureRewrite.line]);
+	if (scoreNotation) changes.set(scoreNotation.lineNumber, scoreNotation.nextLines);
 	return {
-		startLineNumber,
-		endLineNumber,
-		nextLines,
-		structureStepCount: structureRewrite.changedCount
+		...buildLineRangeEdit(lines, changes),
+		structureStepCount: structureRewrite?.changedCount ?? 0
 	};
 }
 /** A step's repeat count as a number — `Cx2` is 2, a bare `C` is 1. */
@@ -5418,12 +6875,8 @@ function buildRemovedStructureLine(sourceLine, partName) {
 }
 /**
 * The one document edit a delete is: the fence's whole source range, one blank
-* line beside it, and the `- Structure:` line when it names the part — with
-* every line between them written back unchanged.
-*
-* One range rather than two writes, for the same reason the rename uses one:
-* one user action stays one undo step, and the song can never be left with a
-* running order pointing at a section that is gone.
+* line beside it, and the `- Structure:` and `- Score Notation:` lines when
+* they name the part.
 *
 * Refuses (`null`) when the range no longer opens and closes this fence, so a
 * control left behind by stale markup deletes nothing.
@@ -5441,24 +6894,14 @@ function buildSectionDeleteEdit(markdown, fenceStartLineNumber, fenceEndLineNumb
 	else if (fenceEnd < lines.length && !lines[fenceEnd].trim()) removeEnd = fenceEnd + 1;
 	const structureField = findConfigStructureFieldLine(markdown);
 	const structureRewrite = structureField && (structureField.lineNumber < removeStart || structureField.lineNumber > removeEnd) ? buildRemovedStructureLine(lines[structureField.lineNumber - 1], partName) : null;
-	if (!structureField || !structureRewrite) return {
-		startLineNumber: removeStart,
-		endLineNumber: removeEnd,
-		nextLines: [],
-		structureStepCount: 0
-	};
-	const startLineNumber = Math.min(removeStart, structureField.lineNumber);
-	const endLineNumber = Math.max(removeEnd, structureField.lineNumber);
-	const nextLines = [];
-	for (let lineNumber = startLineNumber; lineNumber <= endLineNumber; lineNumber += 1) {
-		if (lineNumber >= removeStart && lineNumber <= removeEnd) continue;
-		nextLines.push(lineNumber === structureField.lineNumber ? structureRewrite.line : lines[lineNumber - 1]);
-	}
+	const scoreNotation = buildScoreNotationChange(markdown, partName, "");
+	const changes = /* @__PURE__ */ new Map();
+	for (let lineNumber = removeStart; lineNumber <= removeEnd; lineNumber += 1) changes.set(lineNumber, []);
+	if (structureField && structureRewrite) changes.set(structureField.lineNumber, [structureRewrite.line]);
+	if (scoreNotation) changes.set(scoreNotation.lineNumber, scoreNotation.nextLines);
 	return {
-		startLineNumber,
-		endLineNumber,
-		nextLines,
-		structureStepCount: structureRewrite.removedStepCount
+		...buildLineRangeEdit(lines, changes),
+		structureStepCount: structureRewrite?.removedStepCount ?? 0
 	};
 }
 //#endregion
@@ -5509,6 +6952,11 @@ function deriveStructure(sections) {
 	});
 	return steps.map(({ token, count }) => count > 1 ? `${token}x${count}` : token).join("");
 }
+/** Every score among `sections`, once each, the way `Score Notation` has them. */
+function deriveScoreNotation(sections) {
+	const partNames = sections.map(({ header, index }) => formatDeclaredPartName(header, String(index ?? "")));
+	return Array.from(new Set(partNames.filter(isScoreName)));
+}
 function normalizeTempo(tempo) {
 	if (tempo === void 0 || tempo === null || tempo === "") return;
 	const text = String(tempo).trim();
@@ -5546,8 +6994,10 @@ function createSong(input) {
 			Keywords: input.keywords,
 			Year: input.year === void 0 || input.year === null ? void 0 : String(input.year).trim(),
 			Melody: input.melody,
+			Version: input.version === void 0 || input.version === null ? void 0 : String(input.version).trim(),
 			Attachments: input.attachments,
-			"Strumming Patterns": input.strummingPatterns?.map((pattern) => typeof pattern === "string" ? { pattern } : pattern)
+			"Strumming Patterns": input.strummingPatterns?.map((pattern) => typeof pattern === "string" ? { pattern } : pattern),
+			"Score Notation": input.scoreNotation ?? deriveScoreNotation(sections)
 		},
 		sections
 	};
@@ -5634,15 +7084,7 @@ function setConfigField(text, field, value) {
 		field: name,
 		action: "unchanged"
 	});
-	const fieldOrder = CONFIG_FIELD_NAMES$1.indexOf(name);
-	let insertBefore = configFence.endLineNumber;
-	for (let lineNumber = bodyStart; lineNumber <= bodyEnd; lineNumber += 1) {
-		const match = lines[lineNumber - 1].match(CONFIG_ENTRY_RE);
-		if (match && CONFIG_FIELD_NAMES$1.indexOf(normalizeConfigFieldName(match[1])) > fieldOrder) {
-			insertBefore = lineNumber;
-			break;
-		}
-	}
+	const insertBefore = findNewConfigFieldLineNumber(source, name) ?? configFence.endLineNumber;
 	return withValidation(replaceTextLineRange(source, insertBefore, insertBefore - 1, nextLines) ?? source, {
 		field: name,
 		action: "added"
@@ -6017,7 +7459,153 @@ function registerOpenLyricPrompts(server, files) {
 }
 //#endregion
 //#region .claude/open-lyric/schema.md?raw
-var schema_default = "# Open Lyric — notation schema\r\n\r\nThe complete grammar of the Open Lyric song notation: the fenced sections a\r\ndocument may contain, the `Config` metadata fence, the inline chord/bar/directive\r\nsyntax, the compact `Structure` codes, and every diagnostic the validator emits.\r\n\r\nEverything here is what the parser and validator actually enforce. Patterns are\r\nwritten as JavaScript regular-expression sources.\r\n\r\n---\r\n\r\n## 1. Document shape\r\n\r\nAn Open Lyric document is a **Markdown file**. Anything outside an `ol:` fence is\r\nordinary Markdown and is not validated as notation.\r\n\r\nEach song section is a fenced block whose info string starts with `ol:`:\r\n\r\n````text\r\n```ol:Verse 1\r\nMorning breaks with mercy on the water\r\n```\r\n````\r\n\r\n| Rule            | Value                                                             |\r\n| --------------- | ----------------------------------------------------------------- |\r\n| Fence open      | `^\\s*```ol:(.*)$` — the capture is the header, plus optional index |\r\n| Fence close     | `^\\s*```\\s*$`                                                     |\r\n| Header, plain   | `^<Header>$`                                                      |\r\n| Header, indexed | `^<Header>(?:\\s+([1-9]\\d*))?$` (only where numbering is allowed)   |\r\n| Comment line    | `^\\s*//` — valid in every fence                                   |\r\n\r\n- Header spelling is **case-sensitive and exact**. `ol:config` is rejected; use\r\n  `ol:Config`.\r\n- **Part name** is the fence's identity: the header, plus `\" \" + index` when\r\n  numbered (`Verse 2`). `Structure` and the duplicate check both work on part\r\n  names.\r\n- Each part name may be declared **once** per document.\r\n- `ol:Config` is **required**. Every other section is optional.\r\n- Comment lines are ignored by validation and shown in the preview (muted)\r\n  unless comments are turned off. `Config` comments always stay hidden — they\r\n  surface as strumming-pattern labels instead.\r\n\r\n---\r\n\r\n## 2. Sections\r\n\r\n| Header         | Kind         | Numbered | Structure code | Body rule     |\r\n| -------------- | ------------ | -------- | -------------- | ------------- |\r\n| `Config`       | config       | no       | —              | config        |\r\n| `Intro`        | intro        | no       | `I`            | mixed         |\r\n| `Verse`        | lyric        | yes      | `V`            | lyric         |\r\n| `Pre-Chorus`   | lyric        | yes      | `P`            | lyric         |\r\n| `Chorus`       | lyric        | yes      | `C`            | lyric         |\r\n| `Post-Chorus`  | lyric        | yes      | `X`            | lyric         |\r\n| `Final-Chorus` | lyric        | no       | `F`            | lyric         |\r\n| `Bridge`       | lyric        | yes      | `B`            | lyric         |\r\n| `Refrain`      | lyric        | yes      | `R`            | lyric         |\r\n| `Tag`          | lyric        | yes      | `T`            | lyric         |\r\n| `Note`         | lyric        | yes      | `N`            | lyric         |\r\n| `Instrumental` | instrumental | yes      | `IS`           | progression   |\r\n| `Interlude`    | instrumental | yes      | `L`            | progression   |\r\n| `Turnaround`   | turnaround   | yes      | `TU`           | mixed         |\r\n| `Outro`        | outro        | no       | `O`            | mixed         |\r\n| `Breakdown`    | freeText     | yes      | `D`            | free text     |\r\n| `Vamp`         | freeText     | no       | `A`            | free text     |\r\n| `Solo`         | freeText     | yes      | `S`            | free text     |\r\n\r\n### Body rules\r\n\r\n**`lyric`** — free lyric text. Only two things are checked: every `[` must open a\r\nvalid chord annotation and close on the same line, and a bare `]` is an error.\r\nLeading and interior `|` bar markers are allowed for bar-aligned lyrics. A\r\nrendered preview shows each one in the chord row, above the syllable it leads —\r\nwith its chord when one follows (`|[G]`, `||[G]`, `| [G]`), alone when none\r\ndoes (`ទោស​|សោះ`), so a line of bars and no chords still gets a chord row. The\r\nplain-text render lifts only a bar written directly against a chord and keeps\r\nthe others in the lyric line. An indented line under a lyric line reads as its\r\n**translation line**.\r\n\r\n**`progression`** (`Instrumental`, `Interlude`) — the whole body is joined into\r\none chord progression. It may open with a single `{c: …}` cue directive;\r\neverything after that must be bar tokens, chord symbols and `(Nx)` repeat\r\nsuffixes. No lyric text.\r\n\r\n**`mixed`** (`Intro`, `Outro`, `Turnaround`) — each line is classified on its own.\r\nA line reads as a **progression** when it contains a `|` *and* at least one\r\nwhole-token chord symbol, or when it starts with `{p:` / `{c:`. Every other line\r\nreads as a **lyric** line. This is what lets a sung intro sit under the\r\nprogression that sets it up.\r\n\r\n> Caution: a lyric line that uses `|` separators *and* contains a standalone\r\n> chord-looking word (`| Hello | D |`) is classified as a progression, and its\r\n> words are then flagged as invalid tokens. Attach chords as `[D]` annotations\r\n> instead.\r\n\r\n**`free text`** (`Breakdown`, `Vamp`, `Solo`) — not validated. Spoken cues,\r\nad-lib directions, arrangement notes: anything.\r\n\r\n---\r\n\r\n## 3. Inline notation\r\n\r\n### Chord symbol\r\n\r\n```text\r\n[A-G](?:#|b)?(?:(?:maj|min|m|dim|aug)(?:2|4|5|6|7|9|11|13)?|sus(?:2|4)?|(?:add|no|omit)(?:2|4|5|6|7|9|11|13)|(?:2|4|5|6|7|9|11|13))?(?:\\/[A-G](?:#|b)?)?\r\n```\r\n\r\n- **Root** — `A`–`G`, with an optional `#` or `b`.\r\n- **Decoration** — at most **one** of: a quality (`maj`, `min`, `m`, `dim`, `aug`)\r\n  with an optional extension; `sus` / `sus2` / `sus4`; `add`/`no`/`omit` +\r\n  extension; or a bare extension.\r\n- **Extensions** — `2 4 5 6 7 9 11 13`.\r\n- **Slash bass** — optional `/<root>`, e.g. `D/F#`.\r\n\r\nValid: `C` `Am` `Bm7` `Em7` `Cadd9` `Gsus4` `Cmaj7` `D/F#` `F#m` `Bb` `Ebm` `A/C#`\r\n\r\nInvalid: `C7sus4` (two decorations) · `Cm7b5` (no altered fifth) · `H` (root must\r\nbe `A`–`G`) · `Gadd` (`add`/`no`/`omit` need an extension)\r\n\r\n### Chord annotation\r\n\r\n`^\\[<chordSymbol>\\]$` — placed inline, immediately before the syllable the chord\r\nlands on:\r\n\r\n```text\r\n[D]You turn the darkest night to [A/C#]morning\r\n```\r\n\r\n### Bar tokens\r\n\r\n`||:` `|:` `:||` `:|` `|`\r\n\r\n### Repeat suffix\r\n\r\n`^\\([1-9]\\d*x\\)` — `(2x)`, `(4x)`, `(12x)`.\r\n\r\nRejected: `(02x)` `( 2x)` `(2x )` `(x2)` `(2X)`.\r\n\r\nProgression lines only (`Instrumental`, `Interlude`, and progression lines inside\r\n`Intro`/`Outro`/`Turnaround`). Inside a `Structure` value the compact form `x2` is\r\nused instead — note the reversed order.\r\n\r\n### Directives\r\n\r\nA directive must be the **first token** of its line (mixed sections) or of the\r\nbody (`Instrumental` / `Interlude`).\r\n\r\n| Directive          | Pattern                            | Example             | Allowed in                                                     |\r\n| ------------------ | ---------------------------------- | ------------------- | -------------------------------------------------------------- |\r\n| Strumming pattern  | `^\\{p:\\s*#[1-9]\\d*\\s*\\}`           | `{p: #2}`           | `Intro`, `Outro`, `Turnaround`                                  |\r\n| Arrangement cue    | `^\\{c:\\s*[A-Za-z0-9 +\\-\\/#]+\\s*\\}` | `{c: Piano + Pads }` | `Intro`, `Outro`, `Turnaround`, `Instrumental`, `Interlude`     |\r\n\r\n`{p: #N}` selects the Nth pattern from the `Config` `Strumming Patterns` list\r\n(1-based, in listed order). `{c: …}` accepts letters, digits, space, `+`, `-`,\r\n`/` and `#` only.\r\n\r\n### Markdown inside fences\r\n\r\n`**bold**`, `*italic*` and `<font color=\"#0f766e\">colored</font>` render inside\r\nfence bodies and do not interfere with chord alignment.\r\n\r\n### Translation lines\r\n\r\nAn indented line directly under a lyric line renders paired with it, and may omit\r\nchord annotations:\r\n\r\n```text\r\n|[Bm7]Holy are You Lord |[G]Faithful are You Lord\r\n	Holy are You Lord  Faithful are You Lord\r\n```\r\n\r\n---\r\n\r\n## 4. The `Config` fence\r\n\r\nField lines take the form `- Field: value`. Indented continuation lines are\r\nallowed **only** under `Description`, `Attachments` and `Strumming Patterns`.\r\n\r\n| Field                | Required | Notes                                                     |\r\n| -------------------- | -------- | --------------------------------------------------------- |\r\n| `Title`              | **yes**  |                                                           |\r\n| `Subtitle`           | no       |                                                           |\r\n| `Description`        | no       | multiline                                                 |\r\n| `Artist`             | no       |                                                           |\r\n| `Copyright`          | no       |                                                           |\r\n| `Locales`            | no       | comma-separated, from the closed tag set                  |\r\n| `Key`                | no       | enum                                                      |\r\n| `Tempo`              | no       | `^[1-9]\\d*bpm$` — no space, e.g. `68bpm`                  |\r\n| `Time`               | no       | enum                                                      |\r\n| `Theme`              | no       |                                                           |\r\n| `Structure`          | **yes**  | see §5                                                    |\r\n| `Genre`              | no       |                                                           |\r\n| `Style`              | no       |                                                           |\r\n| `Keywords`           | no       | comma-separated free text                                 |\r\n| `Year`               | no       | `^[1-9]\\d{3}$` — four digits, e.g. `2024`                 |\r\n| `Melody`             | no       | free text — the tune the lyrics are sung to               |\r\n| `Attachments`        | no       | multiline, one URL per line                               |\r\n| `Strumming Patterns` | no       | multiline; alias `Strumming Pattern` is accepted          |\r\n\r\n**`Key`** — `C Db D Eb E F F# Gb G Ab A Bb B Am Bbm Bm Cm C#m Dm D#m Ebm Em Fm F#m Gm G#m`\r\n\r\n**`Time`** — `4/4 2/2 2/4 3/4 3/8 6/8 9/8 12/8`\r\n\r\n**`Locales`** — comma-separated tags from a **closed set** (the Windows LCID tag\r\nlist, 229 entries: `en-US`, `km-KH`, `fr-FR`, `zh-CN`, …), written as listed:\r\n`en-us` is an error whose message names the listed `en-US`, and whose quick\r\nfix writes it (§6). Duplicates and\r\nempty entries are errors too. The complete list is enumerated in the grammar\r\nJSON of §8, under `config.locales.values`.\r\n\r\n**`Keywords`** — free-text search terms on one line, separated by commas:\r\n`- Keywords: grace, morning, worship`. Any script is fine; nothing is checked\r\nbeyond the value being present. The song object (§8.2) carries them as a list.\r\n\r\n**`Year`** — the year the song was written or released, as four ASCII digits\r\n(`2024`). A two-digit year, a range (`2023-2024`) or other-script digits are\r\nreported.\r\n\r\n**`Melody`** — the tune the lyrics are sung to, typically the name of an\r\nexisting melody (`- Melody: Amazing Grace`). Free text, like `Genre`.\r\n\r\n**`Attachments`** — one per line, either a bare URL or a Markdown link:\r\n\r\n```text\r\n- Attachments: https://example.com/audio/demo.mp3\r\n	[Piano Chart](file:///C:/Charts/song.pdf)\r\n```\r\n\r\nPattern: `^(?:(?:[A-Za-z][A-Za-z0-9+.-]*:\\/\\/\\S[^\\r\\n]*)|\\[[^\\]\\r\\n]+\\]\\((?:[A-Za-z][A-Za-z0-9+.-]*:\\/\\/\\S[^\\r\\n)]*)\\))$`.\r\nDetected types: `youtube`, `audio`, `video`, `pdf`, `image`, `other`.\r\n\r\n**`Strumming Patterns`** — one pattern per indented line. Step characters:\r\n`d D v V u U ^ x X 1 * + - _ . 0`; separators `|`, space and tab. A `//` comment\r\nline above a pattern becomes its label in the preview. Patterns are numbered from\r\n1 in listed order and referenced by `{p: #N}`.\r\n\r\n```text\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n```\r\n\r\n---\r\n\r\n## 5. `Structure`\r\n\r\nThe performance order of the song, written as one compact token string —\r\nno whitespace, no separators.\r\n\r\n```text\r\n- Structure: IV1x2CV1V2CO\r\n```\r\n\r\n| Code | Section        | Numbered | Code | Section      | Numbered |\r\n| ---- | -------------- | -------- | ---- | ------------ | -------- |\r\n| `I`  | Intro          | no       | `IS` | Instrumental | yes      |\r\n| `V`  | Verse          | yes      | `L`  | Interlude    | yes      |\r\n| `P`  | Pre-Chorus     | yes      | `D`  | Breakdown    | yes      |\r\n| `C`  | Chorus         | yes      | `R`  | Refrain      | yes      |\r\n| `X`  | Post-Chorus    | yes      | `T`  | Tag          | yes      |\r\n| `F`  | Final-Chorus   | no       | `TU` | Turnaround   | yes      |\r\n| `B`  | Bridge         | yes      | `A`  | Vamp         | no       |\r\n| `N`  | Note           | yes      | `S`  | Solo         | yes      |\r\n| `O`  | Outro          | no       |      |              |          |\r\n\r\n- Codes are matched **longest-first**, so `IS` reads as Instrumental, never as\r\n  Intro + Solo.\r\n- **Index** — `[1-9]\\d*` immediately after the code (`V1`), and only for a\r\n  section that allows numbering.\r\n- **Repeat** — `x[1-9]\\d*` after the code and index (`V1x2` = play Verse 1\r\n  twice).\r\n- Every token must name a part the document actually **declares as a fence**.\r\n- The same part may not appear **twice in a row** — raise the previous token's\r\n  repeat count instead (`Cx2`, not `CC`).\r\n- A declared section the Structure never names is valid, with no diagnostic.\r\n  The preview leaves it out of the song, with one exception: a `Note`.\r\n\r\n### Notes in the Structure, or after it\r\n\r\nA `Note` fence can be shown in two places:\r\n\r\n- **In the flow.** Name it in the Structure (`IV1CN1V2CO`). It is a step of\r\n  the song like any section: it renders in that place with its flow index, and\r\n  it takes that place in the plain text and in a slide deck.\r\n- **After the song.** Leave it out of the Structure. The preview then lists it\r\n  below the song's sections, in the order the notes are written, with no flow\r\n  index. It follows the song in the plain text too, and in a slide deck it can\r\n  close the deck. The preview's **Show song notes** setting (on by default)\r\n  and the render option `hideNotes` leave such notes out.\r\n\r\nA note named in the Structure never also appears after the song, so it\r\nshows once either way.\r\n\r\n---\r\n\r\n## 6. Diagnostics\r\n\r\nEvery message the validator can emit, and what triggers it.\r\n\r\nA diagnostic that names its fix also carries it as data: `fix: { title,\r\ntext }`, meaning *put `text` in place of the diagnostic's range*. The\r\neditor and VS Code offer it as a preferred quick fix (the light bulb,\r\n`Ctrl+.` / `Cmd+.`), withdrawn once the text under it changes; while two or\r\nmore apply, the light bulb also offers **Fix all N Open Lyric problems**, and\r\na `source.fixAll` request (Fix All, a save action) gets that edit as\r\n`source.fixAll.openLyric`. The MCP's `validate_song` returns the fix with each\r\ndiagnostic, and its `apply_fixes` applies them all. These carry one:\r\n\r\n| Diagnostic | Range | `text` | `title` |\r\n| --- | --- | --- | --- |\r\n| `Unsupported ol part. Did you mean ol:<Header>?` | the header after `ol:` | `<Header>` | `Change to ol:<Header>` |\r\n| `Use ol:Config. Lowercase ol:config is not supported.` | `config` | `Config` | `Change to ol:Config` |\r\n| `Unsupported config field. Did you mean <Field>?` | the field name | `<Field>` — `title` → `Title`, `Strucure` → `Structure` | `Change to <Field>` |\r\n| `Invalid chord annotation. Try [<chord>].` | the bracketed token | `[<chord>]` | `Change to [<chord>]` |\r\n| `Invalid <section> token \"<token>\". Try <chord>.` | the token | `<chord>` | `Change to <chord>` |\r\n| `Repeat suffix must use exact format (2x).` | the parenthesised token | `(<n>x)` — `(2 X)` → `(2x)` | `Change to (<n>x)` |\r\n| `Key must be one of: …` | from the field's `:` to the end of the line | `: <key>` — `g` → `G`, `f♯m` → `F#m`, `E♭` → `Eb` | `Change to <key>` |\r\n| `Time must be one of: …` | from the field's `:` to the end of the line | `: <time>` — `4 / 4` → `4/4` | `Change to <time>` |\r\n| `Tempo must be a whole number of beats per minute then bpm, such as 76bpm.` | from the field's `:` to the end of the line | `: <n>bpm` — `70 bpm`, `70`, `70BPM` → `70bpm` | `Change to <n>bpm` |\r\n| `Unsupported locale. Use <tag> instead of <typed>.` | the tag | `<tag>` — `km-kh` → `km-KH` | `Change to <tag>` |\r\n\r\nA repeat whose count is itself wrong (`(0x)`, `(02x)`) gets no fix, and\r\nneither does a value with more than one reading: a Key ending in a capital\r\n`M` (`GM` may mean G major or G minor), a Key or Time outside its list\r\nhowever it is spelled, a Tempo of `0bpm` or with a fraction, a two-digit\r\nYear, a tag outside the locale list.\r\n\r\n### Fences\r\n\r\n| Message                                                                                                                   | Cause                                                  |\r\n| ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |\r\n| `Use ol:Config. Lowercase ol:config is not supported.`                                                                     | The header spelled in lowercase.                       |\r\n| `Config fences cannot be numbered or suffixed.`                                                                            | `ol:Config 1` or similar.                              |\r\n| `<Header> fences cannot be numbered.`                                                                                      | An index on Intro, Outro, Vamp, Final-Chorus or Config. |\r\n| `Section indexes must start at 1.`                                                                                         | A zero or zero-padded index, e.g. `ol:Verse 01`.       |\r\n| `Unsupported ol part. Use Config, Intro, Instrumental, Interlude, Turnaround, lyric sections, Breakdown, Vamp, or Solo.`    | An unknown fence header.                               |\r\n| `Unsupported ol part. Did you mean ol:<Header>?`                                                                           | An unknown header close to a known one: a letter or two off (one for a header of four letters or fewer), or a difference of case, spaces or hyphens only — `ol:Vers 2` → `ol:Verse 2`, `ol:pre chorus 1` → `ol:Pre-Chorus 1`. |\r\n| `Duplicate ol part. <partName> is already declared on line N.`                                                             | The same part name declared twice.                     |\r\n| `Unclosed ol fence.`                                                                                                       | A missing closing ``` line.                            |\r\n| `Missing required ol part. Add ol:Config.`                                                                                 | No Config fence in the document.                       |\r\n\r\n### Config\r\n\r\n| Message                                                                                                                                        | Cause                                                  |\r\n| ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |\r\n| `Invalid config entry. Use - Field: value.`                                                                                                     | A `-` line with no `Field:`, such as `- Genre`.        |\r\n| `Unsupported config field. Use …`                                                                                                               | A `- Field: value` entry whose field is not one of §4's and not close to one, such as `- Colour: red`. The message lists them all. |\r\n| `Unsupported config field. Did you mean <Field>?`                                                                                               | An unknown field close to a known one: a letter or two off (one for a name of four letters or fewer), or a difference of case, spaces or hyphens only — `- title:` → `Title`, `- Strucure:` → `Structure`, `- Kye:` → `Key`. Never a field the Config already declares (above or below) or one an earlier misspelt name was pointed at, so applying every fix never makes a duplicate; with no other close field, the message lists every field instead. A misspelt `Title` or `Structure` also leaves `Missing required config fields: …` until it is fixed. |\r\n| `Config continuation lines must follow a Description, Attachments, or Strumming Patterns entry.`                                                 | A line that is not a `- Field:` entry, indented or not, after a single-line field. |\r\n| `Duplicate config field. <Field> is already declared on line N.`                                                                                | A Config field written twice.                          |\r\n| `<Field> must provide a value on the same line.`                                                                                                | A single-line field left empty, value on the next line. |\r\n| `<Field> must be one of: …`                                                                                                                     | A `Key` or `Time` value outside its enum.              |\r\n| `Tempo must be a whole number of beats per minute then bpm, such as 76bpm.`                                                                     | `70 bpm`, `70`, or `0bpm`.                             |\r\n| `Year must be a four-digit year, such as 2024.`                                                                                                 | `24`, `2023-2024`, or other-script digits.             |\r\n| `Missing required config fields: …`                                                                                                             | `Title` or `Structure` is absent.            |\r\n| `Locales must be a comma-separated list of locales with no empty entry.`                                                                        | A trailing comma or an empty slot.                     |\r\n| `Duplicate locale. <tag> is already listed.`                                                                                                    | The same locale tag listed twice.                      |\r\n| `Unsupported locale. Use <tag> instead of <typed>.`                                                                                             | A listed tag in another case, such as `en-us`.         |\r\n| `Unsupported locale. <typed> is not a supported locale such as en-US or km-KH.`                                                                 | A tag outside the closed set.                          |\r\n| `Attachments must use a protocol-based URL such as http://, https://, file:///, ftp://, ftps://, or a Markdown link whose target is such a URL. Spaces inside the URL are allowed.` | An `Attachments` value that is neither a `scheme://` URL nor a Markdown link to one, such as `demo.mp3`. |\r\n| `Attachments continuation lines must start with spaces or tabs and contain a protocol-based URL such as http://, https://, file:///, ftp://, ftps://, or a Markdown link that points to one. Spaces inside the URL are allowed.` | A line under `Attachments` that is not indented, or holds no such URL. |\r\n| `Strumming Patterns must use only d, D, v, V, u, U, ^, x, X, 1, *, +, -, _, ., 0, bar separators (\\|), and spaces or tabs.`                      | Any other character inside a pattern.                  |\r\n| `Strumming Patterns continuation lines must start with spaces or tabs and use only d, D, v, V, u, U, ^, x, X, 1, *, +, -, _, ., 0, bar separators (\\|), and spaces or tabs.` | A line under `Strumming Patterns` that is not indented, or holds any other character. |\r\n\r\n### Structure\r\n\r\n| Message                                                                                              | Cause                                     |\r\n| ---------------------------------------------------------------------------------------------------- | ----------------------------------------- |\r\n| `Structure must use compact codes like IV1x2CV1V2CO.`                                                 | Whitespace inside the value.              |\r\n| `Unknown structure code. Use …`                                                                       | A letter that is not a structure code.    |\r\n| `<Header> cannot be numbered in Structure.`                                                           | An index on an unnumbered section's code. |\r\n| `Repeat suffix must use compact format x2.`                                                           | `x` written without a count.              |\r\n| `Repeat counts must start at 1.`                                                                      | `x0` or `x02`.                            |\r\n| `Structure cannot place <part> twice in a row. Increase the previous token's repeat count instead.`    | `CC` instead of `Cx2`.                    |\r\n| `Structure references undeclared ol part. <part> is not declared.`                                    | A token with no matching fence. Every such token is marked, each at its own place. |\r\n\r\n### Section bodies\r\n\r\n| Message                                                             | Cause                                                                          |\r\n| ------------------------------------------------------------------- | ------------------------------------------------------------------------------ |\r\n| `Unclosed chord annotation.`                                         | A `[` with no `]` on the same line.                                            |\r\n| `Invalid chord annotation.`                                          | A bracketed token that is not a chord symbol and is not close to one, such as `[Hmm]`. |\r\n| `Invalid chord annotation. Try [<chord>].`                           | A bracketed token close to a chord symbol; the suggestion is that chord.       |\r\n| `Unexpected closing bracket in lyric line.`                          | A `]` with no opening `[`.                                                     |\r\n| `Invalid <section> token \"<token>\". Try <chord>.`                    | A progression word that is nearly a chord: bracketed (`[G]` → `G`), lowercase (`em` → `Em`), or German B (`Hm` → `Bm`). |\r\n| `Invalid <section> token \"<token>\". Use chords, \\| bars and (2x) repeats.` | Any other word in a progression that is neither a chord, a bar token, nor a repeat. |\r\n| `Invalid <section> directive. Expected {c: Piano + Pads }.`          | A malformed `{ … }` opening an Instrumental / Interlude body.                  |\r\n| `Invalid <section> directive. Expected {p: #3} or {c: Piano + Pads }.` | A malformed directive on a mixed-section progression line.                    |\r\n| `Repeat suffix must use exact format (2x).`                          | A repeat-looking token such as `(2 x)` or `(2X)`.                              |\r\n| `Unclosed repeat suffix.`                                            | A `(` with no `)` in a progression.                                            |\r\n\r\n---\r\n\r\n## 7. Complete example\r\n\r\n````text\r\n```ol:Config\r\n- Title: Quiet River at Dawn\r\n- Subtitle: A Soft 4/4 Prayer\r\n- Description:\r\n	A gentle worship draft for acoustic teams.\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Locales: en-US\r\n- Key: G\r\n- Tempo: 68bpm\r\n- Time: 4/4\r\n- Theme: Quiet trust\r\n- Structure: IV1PCXV2CO\r\n- Genre: Worship\r\n- Style: Acoustic\r\n- Keywords: trust, morning, worship\r\n- Year: 2026\r\n- Melody: Original tune\r\n- Attachments: https://example.com/audio/quiet-river-demo.mp3\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n```\r\n\r\n```ol:Intro\r\n// Count the band in on bar 2\r\n{p: #1} | G | D/F# | Em7 | Cadd9 | (2x)\r\n```\r\n\r\n```ol:Verse 1\r\nMorning breaks with mercy on the water\r\nEvery breath reminds me You are near\r\n```\r\n\r\n```ol:Pre-Chorus\r\n[Em7]When the waters rise, [D]You remain\r\n[Cadd9]Steady as the promise [D]of Your name\r\n```\r\n\r\n```ol:Chorus\r\n|[G]Carry me gently, carry me kindly\r\n|[D/F#]Hold me in peace when the night feels long\r\n```\r\n\r\n```ol:Post-Chorus\r\n|[Em7]River of peace, keep carrying me\r\n```\r\n\r\n```ol:Verse 2\r\nEvery hidden worry meets Your silence\r\n```\r\n\r\n```ol:Outro\r\nStill You are near, still You are near\r\n```\r\n````\r\n\r\n---\r\n\r\n## 8. Machine-readable schema\r\n\r\nTwo JSON documents. The **grammar** describes the notation itself — every fence,\r\npattern, enum and diagnostic, as data. The **song schema** is a strict JSON\r\nSchema (draft 2020-12) for a song held as a structured object, for generating or\r\nvalidating a song before serializing it to notation.\r\n\r\n### 8.1 Grammar\r\n\r\n````json\r\n{\r\n  \"name\": \"open-lyric-notation\",\r\n  \"title\": \"Open Lyric notation grammar\",\r\n  \"summary\": \"Every fence, pattern, enum and diagnostic of the Open Lyric notation, as data. Regex values are JavaScript regular-expression sources.\",\r\n  \"document\": {\r\n    \"fileForm\": \"A Markdown document. Anything outside an ol: fence is ordinary Markdown and is not validated as notation.\",\r\n    \"fenceOpen\": {\r\n      \"pattern\": \"^\\\\s*```ol:(.*)$\",\r\n      \"note\": \"The capture is the fence info: a header, optionally followed by a space and a 1-based index.\"\r\n    },\r\n    \"fenceClose\": { \"pattern\": \"^\\\\s*```\\\\s*$\" },\r\n    \"headerInfo\": {\r\n      \"unnumbered\": \"^<Header>$\",\r\n      \"numbered\": \"^<Header>(?:\\\\s+([1-9]\\\\d*))?$\",\r\n      \"note\": \"Header spelling is case-sensitive and exact. ol:config is rejected; use ol:Config.\"\r\n    },\r\n    \"partName\": \"The fence identity used by Structure and by duplicate checks: the header, plus ' ' + index when numbered (e.g. 'Verse 2').\",\r\n    \"commentLine\": {\r\n      \"pattern\": \"^\\\\s*//\",\r\n      \"note\": \"Valid inside every fence. Ignored by validation; shown in the preview unless comments are turned off. Config comments always stay hidden.\"\r\n    },\r\n    \"required\": [\"Config\"],\r\n    \"duplicates\": \"Each part name may be declared once per document.\"\r\n  },\r\n  \"fences\": [\r\n    { \"header\": \"Config\", \"className\": \"OLConfig\", \"kind\": \"config\", \"allowsNumbering\": false, \"required\": true, \"structureCode\": null, \"bodyRule\": \"config\" },\r\n    { \"header\": \"Intro\", \"className\": \"OLIntro\", \"kind\": \"intro\", \"allowsNumbering\": false, \"required\": false, \"structureCode\": \"I\", \"bodyRule\": \"mixed\" },\r\n    { \"header\": \"Final-Chorus\", \"className\": \"OLFinalChorus\", \"kind\": \"lyric\", \"allowsNumbering\": false, \"required\": false, \"structureCode\": \"F\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Pre-Chorus\", \"className\": \"OLPreChorus\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"P\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Post-Chorus\", \"className\": \"OLPostChorus\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"X\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Refrain\", \"className\": \"OLRefrain\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"R\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Bridge\", \"className\": \"OLBridge\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"B\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Chorus\", \"className\": \"OLChorus\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"C\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Verse\", \"className\": \"OLVerse\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"V\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Note\", \"className\": \"OLNote\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"N\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Tag\", \"className\": \"OLTag\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"T\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Turnaround\", \"className\": \"OLTurnaround\", \"kind\": \"turnaround\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"TU\", \"bodyRule\": \"mixed\" },\r\n    { \"header\": \"Outro\", \"className\": \"OLOutro\", \"kind\": \"outro\", \"allowsNumbering\": false, \"required\": false, \"structureCode\": \"O\", \"bodyRule\": \"mixed\" },\r\n    { \"header\": \"Instrumental\", \"className\": \"OLInstrumental\", \"kind\": \"instrumental\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"IS\", \"bodyRule\": \"progression\" },\r\n    { \"header\": \"Interlude\", \"className\": \"OLInterlude\", \"kind\": \"instrumental\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"L\", \"bodyRule\": \"progression\" },\r\n    { \"header\": \"Breakdown\", \"className\": \"OLBreakdown\", \"kind\": \"freeText\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"D\", \"bodyRule\": \"freeText\" },\r\n    { \"header\": \"Vamp\", \"className\": \"OLVamp\", \"kind\": \"freeText\", \"allowsNumbering\": false, \"required\": false, \"structureCode\": \"A\", \"bodyRule\": \"freeText\" },\r\n    { \"header\": \"Solo\", \"className\": \"OLSolo\", \"kind\": \"freeText\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"S\", \"bodyRule\": \"freeText\" }\r\n  ],\r\n  \"bodyRules\": {\r\n    \"config\": {\r\n      \"appliesTo\": [\"Config\"],\r\n      \"description\": \"Field lines of the form '- Field: value'. Indented continuation lines are allowed only under Description, Attachments and Strumming Patterns.\",\r\n      \"entryPattern\": \"^\\\\s*-\\\\s*(<known field>)\\\\s*:(.*)$\"\r\n    },\r\n    \"lyric\": {\r\n      \"appliesTo\": [\"Verse\", \"Chorus\", \"Pre-Chorus\", \"Post-Chorus\", \"Bridge\", \"Refrain\", \"Tag\", \"Note\", \"Final-Chorus\"],\r\n      \"description\": \"Free lyric text. Only two checks: every '[' must open a valid chord annotation and close on the same line, and a bare ']' is an error. Leading and interior '|' bar markers are allowed. An indented line under a lyric line reads as its translation line.\"\r\n    },\r\n    \"progression\": {\r\n      \"appliesTo\": [\"Instrumental\", \"Interlude\"],\r\n      \"description\": \"The whole body is joined into one chord progression. It may open with a single {c: ...} cue; everything after that must be bar tokens, chord symbols and (Nx) repeat suffixes. No lyric text.\"\r\n    },\r\n    \"mixed\": {\r\n      \"appliesTo\": [\"Intro\", \"Outro\", \"Turnaround\"],\r\n      \"description\": \"Each line is classified on its own. A line reads as a progression when it contains a '|' AND at least one whole-token chord symbol, or when it starts with '{p:' or '{c:'; every other line reads as a lyric line.\",\r\n      \"caution\": \"A lyric line that uses '|' separators and also contains a standalone chord-looking word (e.g. '| Hello | D |') is classified as a progression and its words are flagged as invalid tokens. Attach chords as [D] annotations instead.\"\r\n    },\r\n    \"freeText\": {\r\n      \"appliesTo\": [\"Breakdown\", \"Vamp\", \"Solo\"],\r\n      \"description\": \"Not validated. Spoken cues, ad-lib directions, arrangement notes.\"\r\n    }\r\n  },\r\n  \"inline\": {\r\n    \"chordSymbol\": {\r\n      \"source\": \"[A-G](?:#|b)?(?:(?:maj|min|m|dim|aug)(?:2|4|5|6|7|9|11|13)?|sus(?:2|4)?|(?:add|no|omit)(?:2|4|5|6|7|9|11|13)|(?:2|4|5|6|7|9|11|13))?(?:\\\\/[A-G](?:#|b)?)?\",\r\n      \"parts\": {\r\n        \"root\": \"[A-G] with an optional # or b.\",\r\n        \"decoration\": \"At most ONE of: a quality (maj, min, m, dim, aug) with an optional extension; sus / sus2 / sus4; add|no|omit + extension; or a bare extension.\",\r\n        \"extensions\": [\"2\", \"4\", \"5\", \"6\", \"7\", \"9\", \"11\", \"13\"],\r\n        \"slashBass\": \"Optional /<root>, e.g. D/F#.\"\r\n      },\r\n      \"valid\": [\"C\", \"Am\", \"Bm7\", \"Em7\", \"Cadd9\", \"Gsus4\", \"Cmaj7\", \"D/F#\", \"F#m\", \"Bb\", \"Ebm\", \"A/C#\"],\r\n      \"invalid\": [\r\n        \"C7sus4 - only one decoration group is allowed\",\r\n        \"Cm7b5 - no altered-fifth suffix\",\r\n        \"H - the root must be A-G\",\r\n        \"Gadd - add/no/omit require an extension\"\r\n      ]\r\n    },\r\n    \"chordAnnotation\": {\r\n      \"pattern\": \"^\\\\[<chordSymbol>\\\\]$\",\r\n      \"usage\": \"Inline in a lyric line, immediately before the syllable the chord lands on.\"\r\n    },\r\n    \"barTokens\": [\"||:\", \"|:\", \":||\", \":|\", \"|\"],\r\n    \"repeatSuffix\": {\r\n      \"pattern\": \"^\\\\([1-9]\\\\d*x\\\\)\",\r\n      \"examples\": [\"(2x)\", \"(4x)\", \"(12x)\"],\r\n      \"rejected\": [\"(02x)\", \"( 2x)\", \"(2x )\", \"(x2)\", \"(2X)\"],\r\n      \"scope\": \"Progression lines only. Inside a Structure value the compact form x2 is used instead.\"\r\n    },\r\n    \"directives\": {\r\n      \"strummingPattern\": {\r\n        \"pattern\": \"^\\\\{p:\\\\s*#[1-9]\\\\d*\\\\s*\\\\}\",\r\n        \"example\": \"{p: #2}\",\r\n        \"meaning\": \"Play this section with the Nth pattern from the Config Strumming Patterns list (1-based, in listed order).\",\r\n        \"allowedIn\": [\"Intro\", \"Outro\", \"Turnaround\"]\r\n      },\r\n      \"cue\": {\r\n        \"pattern\": \"^\\\\{c:\\\\s*[A-Za-z0-9 +\\\\-\\\\/#]+\\\\s*\\\\}\",\r\n        \"example\": \"{c: Piano + Pads }\",\r\n        \"meaning\": \"An arrangement cue for the section.\",\r\n        \"allowedIn\": [\"Intro\", \"Outro\", \"Turnaround\", \"Instrumental\", \"Interlude\"],\r\n        \"characterSet\": \"Letters, digits, space, +, -, / and # only.\"\r\n      },\r\n      \"position\": \"A directive must be the first token of its line (mixed sections) or of the body (Instrumental / Interlude).\"\r\n    },\r\n    \"markdown\": {\r\n      \"supported\": [\"**bold**\", \"*italic*\", \"<font color=\\\"#0f766e\\\">colored</font>\"],\r\n      \"note\": \"Inline Markdown renders inside fence bodies and does not interfere with chord alignment.\"\r\n    },\r\n    \"translationLine\": {\r\n      \"form\": \"An indented line directly under a lyric line.\",\r\n      \"note\": \"Renders paired with the line above it, and may omit chord annotations.\"\r\n    }\r\n  },\r\n  \"config\": {\r\n    \"fields\": [\"Title\", \"Subtitle\", \"Description\", \"Artist\", \"Copyright\", \"Locales\", \"Key\", \"Tempo\", \"Time\", \"Theme\", \"Structure\", \"Genre\", \"Style\", \"Keywords\", \"Year\", \"Melody\", \"Attachments\", \"Strumming Patterns\"],\r\n    \"required\": [\"Title\", \"Structure\"],\r\n    \"multiline\": [\"Description\", \"Attachments\", \"Strumming Patterns\"],\r\n    \"aliases\": { \"Strumming Pattern\": \"Strumming Patterns\" },\r\n    \"enums\": {\r\n      \"Key\": [\"C\", \"Db\", \"D\", \"Eb\", \"E\", \"F\", \"F#\", \"Gb\", \"G\", \"Ab\", \"A\", \"Bb\", \"B\", \"Am\", \"Bbm\", \"Bm\", \"Cm\", \"C#m\", \"Dm\", \"D#m\", \"Ebm\", \"Em\", \"Fm\", \"F#m\", \"Gm\", \"G#m\"],\r\n      \"Time\": [\"4/4\", \"2/2\", \"2/4\", \"3/4\", \"3/8\", \"6/8\", \"9/8\", \"12/8\"]\r\n    },\r\n    \"patterns\": { \"Tempo\": \"^[1-9]\\\\d*bpm$\", \"Year\": \"^[1-9]\\\\d{3}$\" },\r\n    \"locales\": {\r\n      \"separator\": \",\",\r\n      \"caseInsensitiveMatch\": false,\r\n      \"duplicatesRejected\": true,\r\n      \"note\": \"A closed value set - the Windows LCID tag list, written as listed. A tag outside it is an error, and so is a listed tag in another case (en-us for en-US): its message names the listed form.\",\r\n      \"values\": [\r\n        \"arc\", \"af-ZA\", \"am-ET\", \"ar-AE\", \"ar-BH\", \"ar-DZ\", \"ar-EG\", \"ar-IQ\",\r\n        \"ar-JO\", \"ar-KW\", \"ar-LB\", \"ar-LY\", \"ar-MA\", \"arn-CL\", \"ar-OM\", \"ar-QA\",\r\n        \"ar-SA\", \"ar-SD\", \"ar-SY\", \"ar-TN\", \"ar-YE\", \"as-IN\", \"az-az\", \"az-Cyrl-AZ\",\r\n        \"az-Latn-AZ\", \"ba-RU\", \"be-BY\", \"bg-BG\", \"bn-BD\", \"bn-IN\", \"bo-CN\", \"br-FR\",\r\n        \"bs-Cyrl-BA\", \"bs-Latn-BA\", \"ca-ES\", \"co-FR\", \"cs-CZ\", \"cy-GB\", \"da-DK\", \"de-AT\",\r\n        \"de-CH\", \"de-DE\", \"de-LI\", \"de-LU\", \"dsb-DE\", \"dv-MV\", \"el-CY\", \"el-GR\",\r\n        \"en-029\", \"en-AU\", \"en-BZ\", \"en-CA\", \"en-cb\", \"en-GB\", \"en-IE\", \"en-IN\",\r\n        \"en-JM\", \"en-MT\", \"en-MY\", \"en-NZ\", \"en-PH\", \"en-SG\", \"en-TT\", \"en-US\",\r\n        \"en-ZA\", \"en-ZW\", \"es-AR\", \"es-BO\", \"es-CL\", \"es-CO\", \"es-CR\", \"es-DO\",\r\n        \"es-EC\", \"es-ES\", \"es-GT\", \"es-HN\", \"es-MX\", \"es-NI\", \"es-PA\", \"es-PE\",\r\n        \"es-PR\", \"es-PY\", \"es-SV\", \"es-US\", \"es-UY\", \"es-VE\", \"et-EE\", \"eu-ES\",\r\n        \"fa-IR\", \"fi-FI\", \"fil-PH\", \"fo-FO\", \"fr-BE\", \"fr-CA\", \"fr-CH\", \"fr-FR\",\r\n        \"fr-LU\", \"fr-MC\", \"fy-NL\", \"ga-IE\", \"gd-GB\", \"gd-ie\", \"gl-ES\", \"gsw-FR\",\r\n        \"gu-IN\", \"ha-Latn-NG\", \"he-IL\", \"hi-IN\", \"hr-BA\", \"hr-HR\", \"hsb-DE\", \"hu-HU\",\r\n        \"hy-AM\", \"id-ID\", \"ig-NG\", \"ii-CN\", \"in-ID\", \"is-IS\", \"it-CH\", \"it-IT\",\r\n        \"iu-Cans-CA\", \"iu-Latn-CA\", \"iw-IL\", \"ja-JP\", \"ka-GE\", \"kk-KZ\", \"kl-GL\", \"km-KH\",\r\n        \"kn-IN\", \"kok-IN\", \"ko-KR\", \"ky-KG\", \"lb-LU\", \"lo-LA\", \"lt-LT\", \"lv-LV\",\r\n        \"mi-NZ\", \"mk-MK\", \"ml-IN\", \"mn-MN\", \"mn-Mong-CN\", \"moh-CA\", \"mr-IN\", \"ms-BN\",\r\n        \"ms-MY\", \"mt-MT\", \"nb-NO\", \"ne-NP\", \"nl-BE\", \"nl-NL\", \"nn-NO\", \"no-no\",\r\n        \"nso-ZA\", \"oc-FR\", \"or-IN\", \"pa-IN\", \"pl-PL\", \"prs-AF\", \"ps-AF\", \"pt-BR\",\r\n        \"pt-PT\", \"qut-GT\", \"quz-BO\", \"quz-EC\", \"quz-PE\", \"rm-CH\", \"ro-mo\", \"ro-RO\",\r\n        \"ru-mo\", \"ru-RU\", \"rw-RW\", \"sah-RU\", \"sa-IN\", \"se-FI\", \"se-NO\", \"se-SE\",\r\n        \"si-LK\", \"sk-SK\", \"sl-SI\", \"sma-NO\", \"sma-SE\", \"smj-NO\", \"smj-SE\", \"smn-FI\",\r\n        \"sms-FI\", \"sq-AL\", \"sr-BA\", \"sr-CS\", \"sr-Cyrl-BA\", \"sr-Cyrl-CS\", \"sr-Cyrl-ME\", \"sr-Cyrl-RS\",\r\n        \"sr-Latn-BA\", \"sr-Latn-CS\", \"sr-Latn-ME\", \"sr-Latn-RS\", \"sr-ME\", \"sr-RS\", \"sr-sp\", \"sv-FI\",\r\n        \"sv-SE\", \"sw-KE\", \"syr-SY\", \"ta-IN\", \"te-IN\", \"tg-Cyrl-TJ\", \"th-TH\", \"tk-TM\",\r\n        \"tlh-QS\", \"tn-ZA\", \"tr-TR\", \"tt-RU\", \"tzm-Latn-DZ\", \"ug-CN\", \"uk-UA\", \"ur-PK\",\r\n        \"uz-Cyrl-UZ\", \"uz-Latn-UZ\", \"uz-uz\", \"vi-VN\", \"wo-SN\", \"xh-ZA\", \"yo-NG\", \"zh-CN\",\r\n        \"zh-HK\", \"zh-MO\", \"zh-SG\", \"zh-TW\", \"zu-ZA\"\r\n      ]\r\n    },\r\n    \"attachments\": {\r\n      \"valueForms\": [\"<scheme>://<url>\", \"[label](<scheme>://<url>)\"],\r\n      \"pattern\": \"^(?:(?:[A-Za-z][A-Za-z0-9+.-]*:\\\\/\\\\/\\\\S[^\\\\r\\\\n]*)|\\\\[[^\\\\]\\\\r\\\\n]+\\\\]\\\\((?:[A-Za-z][A-Za-z0-9+.-]*:\\\\/\\\\/\\\\S[^\\\\r\\\\n)]*)\\\\))$\",\r\n      \"detectedTypes\": [\"youtube\", \"audio\", \"video\", \"pdf\", \"image\", \"other\"],\r\n      \"note\": \"One attachment per line; further attachments go on indented continuation lines.\"\r\n    },\r\n    \"strummingPatterns\": {\r\n      \"stepCharacters\": [\"d\", \"D\", \"v\", \"V\", \"u\", \"U\", \"^\", \"x\", \"X\", \"1\", \"*\", \"+\", \"-\", \"_\", \".\", \"0\"],\r\n      \"separators\": [\"|\", \" \", \"\\t\"],\r\n      \"example\": \"d--u-- | d-u---\",\r\n      \"note\": \"One pattern per indented line under the field. A // comment line above a pattern becomes its label in the preview. Patterns are numbered from 1 in listed order and referenced by {p: #N}.\"\r\n    }\r\n  },\r\n  \"structure\": {\r\n    \"purpose\": \"The Config Structure field is the performance order of the song, written as one compact token string.\",\r\n    \"syntaxExample\": \"IV1x2CV1V2CO\",\r\n    \"codes\": [\r\n      { \"code\": \"I\", \"header\": \"Intro\", \"allowsNumbering\": false },\r\n      { \"code\": \"V\", \"header\": \"Verse\", \"allowsNumbering\": true },\r\n      { \"code\": \"N\", \"header\": \"Note\", \"allowsNumbering\": true },\r\n      { \"code\": \"P\", \"header\": \"Pre-Chorus\", \"allowsNumbering\": true },\r\n      { \"code\": \"C\", \"header\": \"Chorus\", \"allowsNumbering\": true },\r\n      { \"code\": \"X\", \"header\": \"Post-Chorus\", \"allowsNumbering\": true },\r\n      { \"code\": \"F\", \"header\": \"Final-Chorus\", \"allowsNumbering\": false },\r\n      { \"code\": \"B\", \"header\": \"Bridge\", \"allowsNumbering\": true },\r\n      { \"code\": \"IS\", \"header\": \"Instrumental\", \"allowsNumbering\": true },\r\n      { \"code\": \"L\", \"header\": \"Interlude\", \"allowsNumbering\": true },\r\n      { \"code\": \"D\", \"header\": \"Breakdown\", \"allowsNumbering\": true },\r\n      { \"code\": \"R\", \"header\": \"Refrain\", \"allowsNumbering\": true },\r\n      { \"code\": \"T\", \"header\": \"Tag\", \"allowsNumbering\": true },\r\n      { \"code\": \"TU\", \"header\": \"Turnaround\", \"allowsNumbering\": true },\r\n      { \"code\": \"A\", \"header\": \"Vamp\", \"allowsNumbering\": false },\r\n      { \"code\": \"S\", \"header\": \"Solo\", \"allowsNumbering\": true },\r\n      { \"code\": \"O\", \"header\": \"Outro\", \"allowsNumbering\": false }\r\n    ],\r\n    \"matching\": \"Codes are matched longest-first, so IS reads as Instrumental, never Intro + Solo.\",\r\n    \"index\": { \"pattern\": \"[1-9]\\\\d*\", \"note\": \"Written immediately after the code (V1), and only for a section that allows numbering.\" },\r\n    \"repeat\": { \"pattern\": \"x[1-9]\\\\d*\", \"note\": \"Written after the code and index (V1x2 = play Verse 1 twice). The order is the reverse of the (2x) used in a progression body.\" },\r\n    \"rules\": [\r\n      \"No whitespace or separators anywhere in the value.\",\r\n      \"Every token must name a part the document actually declares as a fence.\",\r\n      \"The same part may not appear twice in a row; raise the previous token's repeat count instead.\"\r\n    ]\r\n  },\r\n  \"diagnostics\": [\r\n    { \"message\": \"Use ol:Config. Lowercase ol:config is not supported.\", \"cause\": \"The header spelled in lowercase.\", \"fix\": \"Config\" },\r\n    { \"message\": \"Config fences cannot be numbered or suffixed.\", \"cause\": \"ol:Config 1 or similar.\" },\r\n    { \"message\": \"<Header> fences cannot be numbered.\", \"cause\": \"An index on Intro, Outro, Vamp, Final-Chorus or Config.\" },\r\n    { \"message\": \"Section indexes must start at 1.\", \"cause\": \"A zero or zero-padded index, e.g. ol:Verse 01.\" },\r\n    { \"message\": \"Unsupported ol part. Use Config, Intro, Instrumental, Interlude, Turnaround, lyric sections, Breakdown, Vamp, or Solo.\", \"cause\": \"An unknown fence header.\" },\r\n    { \"message\": \"Unsupported ol part. Did you mean ol:<Header>?\", \"cause\": \"An unknown header close to a known one (a letter or two off, or only case, spaces or hyphens apart).\", \"fix\": \"<Header>\" },\r\n    { \"message\": \"Duplicate ol part. <partName> is already declared on line N.\", \"cause\": \"The same part name declared twice.\" },\r\n    { \"message\": \"Unclosed ol fence.\", \"cause\": \"A missing closing fence line.\" },\r\n    { \"message\": \"Missing required ol part. Add ol:Config.\", \"cause\": \"No Config fence in the document.\" },\r\n    { \"message\": \"Invalid config entry. Use - Field: value.\", \"cause\": \"A '-' line with no 'Field:', such as '- Genre'.\" },\r\n    { \"message\": \"Unsupported config field. Use ...\", \"cause\": \"A '- Field: value' entry whose field is not a Config field nor close to one, such as '- Colour: red'. The message lists them all.\" },\r\n    { \"message\": \"Unsupported config field. Did you mean <Field>?\", \"cause\": \"An unknown field close to a known one (a letter or two off, or only case, spaces or hyphens apart), such as '- title:' or '- Strucure:'. Never a field the Config already declares, nor one an earlier misspelt name was pointed at.\", \"fix\": \"<Field>\" },\r\n    { \"message\": \"Config continuation lines must follow a Description, Attachments, or Strumming Patterns entry.\", \"cause\": \"A line that is not a '- Field:' entry, indented or not, after a single-line field.\" },\r\n    { \"message\": \"Duplicate config field. <Field> is already declared on line N.\", \"cause\": \"A Config field written twice.\" },\r\n    { \"message\": \"<Field> must provide a value on the same line.\", \"cause\": \"A single-line field left empty with its value on the next line.\" },\r\n    { \"message\": \"<Field> must be one of: ...\", \"cause\": \"A Key or Time value outside its enum.\", \"fix\": \": <value>, when only case, spaces or a sharp/flat sign set it apart from one (not a Key ending in a capital M)\" },\r\n    { \"message\": \"Tempo must be a whole number of beats per minute then bpm, such as 76bpm.\", \"cause\": \"Tempo written as '70 bpm', '70', or '0bpm'.\", \"fix\": \": <n>bpm, unless the count is 0 or has a fraction\" },\r\n    { \"message\": \"Year must be a four-digit year, such as 2024.\", \"cause\": \"Year written as '24', '2023-2024', or with other-script digits.\" },\r\n    { \"message\": \"Missing required config fields: ...\", \"cause\": \"Title or Structure is absent from Config.\" },\r\n    { \"message\": \"Locales must be a comma-separated list of locales with no empty entry.\", \"cause\": \"A trailing comma or an empty slot.\" },\r\n    { \"message\": \"Duplicate locale. <tag> is already listed.\", \"cause\": \"The same locale tag listed twice.\" },\r\n    { \"message\": \"Unsupported locale. Use <tag> instead of <typed>.\", \"cause\": \"A listed tag in another case, such as en-us.\", \"fix\": \"<tag>\" },\r\n    { \"message\": \"Unsupported locale. <typed> is not a supported locale such as en-US or km-KH.\", \"cause\": \"A tag outside the closed set.\" },\r\n    { \"message\": \"Attachments must use a protocol-based URL such as http://, https://, file:///, ftp://, ftps://, or a Markdown link whose target is such a URL. Spaces inside the URL are allowed.\", \"cause\": \"An Attachments value that is neither a scheme:// URL nor a Markdown link to one, such as demo.mp3.\" },\r\n    { \"message\": \"Attachments continuation lines must start with spaces or tabs and contain a protocol-based URL such as http://, https://, file:///, ftp://, ftps://, or a Markdown link that points to one. Spaces inside the URL are allowed.\", \"cause\": \"A line under Attachments that is not indented, or holds no such URL.\" },\r\n    { \"message\": \"Strumming Patterns must use only d, D, v, V, u, U, ^, x, X, 1, *, +, -, _, ., 0, bar separators (|), and spaces or tabs.\", \"cause\": \"Any other character inside a pattern.\" },\r\n    { \"message\": \"Strumming Patterns continuation lines must start with spaces or tabs and use only d, D, v, V, u, U, ^, x, X, 1, *, +, -, _, ., 0, bar separators (|), and spaces or tabs.\", \"cause\": \"A line under Strumming Patterns that is not indented, or holds any other character.\" },\r\n    { \"message\": \"Structure must use compact codes like IV1x2CV1V2CO.\", \"cause\": \"Whitespace inside the Structure value.\" },\r\n    { \"message\": \"Unknown structure code. Use ...\", \"cause\": \"A letter that is not a structure code.\" },\r\n    { \"message\": \"<Header> cannot be numbered in Structure.\", \"cause\": \"An index on a code whose section is unnumbered.\" },\r\n    { \"message\": \"Repeat suffix must use compact format x2.\", \"cause\": \"'x' written without a count in Structure.\" },\r\n    { \"message\": \"Repeat counts must start at 1.\", \"cause\": \"x0 or x02 in Structure.\" },\r\n    { \"message\": \"Structure cannot place <part> twice in a row. Increase the previous token's repeat count instead.\", \"cause\": \"CC instead of Cx2.\" },\r\n    { \"message\": \"Structure references undeclared ol part. <part> is not declared.\", \"cause\": \"A Structure token with no matching fence; every such token is marked.\" },\r\n    { \"message\": \"Unclosed chord annotation.\", \"cause\": \"A '[' with no ']' on the same line.\" },\r\n    { \"message\": \"Invalid chord annotation.\", \"cause\": \"A bracketed token that is not a chord symbol and is not close to one, such as [Hmm].\" },\r\n    { \"message\": \"Invalid chord annotation. Try [<chord>].\", \"cause\": \"A bracketed token close to a chord symbol; the suggestion is that chord.\", \"fix\": \"[<chord>]\" },\r\n    { \"message\": \"Unexpected closing bracket in lyric line.\", \"cause\": \"A ']' with no opening '['.\" },\r\n    { \"message\": \"Invalid <section> token \\\"<token>\\\". Try <chord>.\", \"cause\": \"A progression word that is nearly a chord: bracketed ([G]), lowercase (em) or German B (Hm).\", \"fix\": \"<chord>\" },\r\n    { \"message\": \"Invalid <section> token \\\"<token>\\\". Use chords, | bars and (2x) repeats.\", \"cause\": \"Any other word in a progression that is neither a chord, a bar token, nor a repeat suffix.\" },\r\n    { \"message\": \"Invalid <section> directive. Expected {c: Piano + Pads }.\", \"cause\": \"A malformed directive opening an Instrumental / Interlude body.\" },\r\n    { \"message\": \"Invalid <section> directive. Expected {p: #3} or {c: Piano + Pads }.\", \"cause\": \"A malformed directive on a mixed-section progression line.\" },\r\n    { \"message\": \"Repeat suffix must use exact format (2x).\", \"cause\": \"A repeat-looking token such as (2 x) or (2X).\", \"fix\": \"(<n>x), unless the count is wrong\" },\r\n    { \"message\": \"Unclosed repeat suffix.\", \"cause\": \"A '(' with no ')' in a progression.\" }\r\n  ]\r\n}\r\n````\r\n\r\n### 8.2 Song schema (JSON Schema draft 2020-12)\r\n\r\nA song as a structured object — `config` plus ordered `sections`. Validate\r\nagainst this before serializing to notation, and every rule of §1–§5 that a\r\nschema can carry is enforced for you.\r\n\r\n```json\r\n{\r\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\r\n  \"$id\": \"https://open-lyric.org/schema/song.schema.json\",\r\n  \"title\": \"Open Lyric song\",\r\n  \"description\": \"A song as a structured object, serializable to Open Lyric notation.\",\r\n  \"type\": \"object\",\r\n  \"required\": [\"config\", \"sections\"],\r\n  \"additionalProperties\": false,\r\n  \"properties\": {\r\n    \"config\": { \"$ref\": \"#/$defs/config\" },\r\n    \"sections\": {\r\n      \"type\": \"array\",\r\n      \"minItems\": 1,\r\n      \"items\": { \"$ref\": \"#/$defs/section\" },\r\n      \"description\": \"The fences of the document, in written order. Part names must be unique.\"\r\n    }\r\n  },\r\n  \"$defs\": {\r\n    \"chordSymbol\": {\r\n      \"type\": \"string\",\r\n      \"pattern\": \"^[A-G](?:#|b)?(?:(?:maj|min|m|dim|aug)(?:2|4|5|6|7|9|11|13)?|sus(?:2|4)?|(?:add|no|omit)(?:2|4|5|6|7|9|11|13)|(?:2|4|5|6|7|9|11|13))?(?:\\\\/[A-G](?:#|b)?)?$\",\r\n      \"examples\": [\"C\", \"Am\", \"Bm7\", \"Cadd9\", \"Gsus4\", \"Cmaj7\", \"D/F#\"]\r\n    },\r\n    \"sectionHeader\": {\r\n      \"type\": \"string\",\r\n      \"enum\": [\r\n        \"Intro\", \"Verse\", \"Pre-Chorus\", \"Chorus\", \"Post-Chorus\", \"Final-Chorus\",\r\n        \"Bridge\", \"Refrain\", \"Tag\", \"Note\", \"Instrumental\", \"Interlude\",\r\n        \"Turnaround\", \"Outro\", \"Breakdown\", \"Vamp\", \"Solo\"\r\n      ]\r\n    },\r\n    \"unnumberedHeader\": {\r\n      \"type\": \"string\",\r\n      \"enum\": [\"Intro\", \"Outro\", \"Vamp\", \"Final-Chorus\"]\r\n    },\r\n    \"localeTag\": {\r\n      \"type\": \"string\",\r\n      \"description\": \"One tag of the closed locale set enumerated in the grammar of section 8.1 under config.locales.values.\",\r\n      \"pattern\": \"^[A-Za-z]{2,4}(?:-[A-Za-z0-9]{2,8}){0,2}$\",\r\n      \"examples\": [\"en-US\", \"km-KH\", \"fr-FR\", \"zh-CN\"]\r\n    },\r\n    \"config\": {\r\n      \"type\": \"object\",\r\n      \"description\": \"The ol:Config fence.\",\r\n      \"required\": [\"Title\", \"Structure\"],\r\n      \"additionalProperties\": false,\r\n      \"properties\": {\r\n        \"Title\": { \"type\": \"string\", \"minLength\": 1 },\r\n        \"Subtitle\": { \"type\": \"string\" },\r\n        \"Description\": {\r\n          \"type\": \"array\",\r\n          \"items\": { \"type\": \"string\" },\r\n          \"description\": \"One entry per line; lines after the first are written indented.\"\r\n        },\r\n        \"Artist\": { \"type\": \"string\", \"minLength\": 1 },\r\n        \"Copyright\": { \"type\": \"string\", \"minLength\": 1 },\r\n        \"Locales\": {\r\n          \"type\": \"array\",\r\n          \"items\": { \"$ref\": \"#/$defs/localeTag\" },\r\n          \"uniqueItems\": true,\r\n          \"description\": \"Serialized as one comma-separated line.\"\r\n        },\r\n        \"Key\": {\r\n          \"type\": \"string\",\r\n          \"enum\": [\r\n            \"C\", \"Db\", \"D\", \"Eb\", \"E\", \"F\", \"F#\", \"Gb\", \"G\", \"Ab\", \"A\", \"Bb\", \"B\",\r\n            \"Am\", \"Bbm\", \"Bm\", \"Cm\", \"C#m\", \"Dm\", \"D#m\", \"Ebm\", \"Em\", \"Fm\", \"F#m\",\r\n            \"Gm\", \"G#m\"\r\n          ]\r\n        },\r\n        \"Tempo\": { \"type\": \"string\", \"pattern\": \"^[1-9]\\\\d*bpm$\", \"examples\": [\"68bpm\", \"120bpm\"] },\r\n        \"Time\": { \"type\": \"string\", \"enum\": [\"4/4\", \"2/2\", \"2/4\", \"3/4\", \"3/8\", \"6/8\", \"9/8\", \"12/8\"] },\r\n        \"Theme\": { \"type\": \"string\" },\r\n        \"Structure\": {\r\n          \"type\": \"string\",\r\n          \"pattern\": \"^(?:(?:IS|TU|[IVNPCXFBLDRTASO])(?:[1-9]\\\\d*)?(?:x[1-9]\\\\d*)?)+$\",\r\n          \"description\": \"Compact performance order. Codes are matched longest-first. Beyond this pattern: every token must name a declared section, no token may repeat the previous one, and only a numbered section may carry an index.\",\r\n          \"examples\": [\"IV1x2CV1V2CO\", \"IV1PCXV2CO\"]\r\n        },\r\n        \"Genre\": { \"type\": \"string\" },\r\n        \"Style\": { \"type\": \"string\" },\r\n        \"Keywords\": {\r\n          \"type\": \"array\",\r\n          \"items\": { \"type\": \"string\", \"pattern\": \"^[^,]+$\" },\r\n          \"description\": \"Serialized as one comma-separated line.\"\r\n        },\r\n        \"Year\": { \"type\": \"string\", \"pattern\": \"^[1-9]\\\\d{3}$\", \"examples\": [\"2024\"] },\r\n        \"Melody\": { \"type\": \"string\", \"description\": \"The tune the lyrics are sung to.\" },\r\n        \"Attachments\": {\r\n          \"type\": \"array\",\r\n          \"items\": {\r\n            \"type\": \"string\",\r\n            \"pattern\": \"^(?:(?:[A-Za-z][A-Za-z0-9+.-]*:\\\\/\\\\/\\\\S[^\\\\r\\\\n]*)|\\\\[[^\\\\]\\\\r\\\\n]+\\\\]\\\\((?:[A-Za-z][A-Za-z0-9+.-]*:\\\\/\\\\/\\\\S[^\\\\r\\\\n)]*)\\\\))$\"\r\n          },\r\n          \"description\": \"A bare URL or a Markdown link, one per line.\"\r\n        },\r\n        \"Strumming Patterns\": {\r\n          \"type\": \"array\",\r\n          \"description\": \"One pattern per line, in reference order: {p: #1} is the first entry.\",\r\n          \"items\": {\r\n            \"type\": \"object\",\r\n            \"required\": [\"pattern\"],\r\n            \"additionalProperties\": false,\r\n            \"properties\": {\r\n              \"label\": { \"type\": \"string\", \"description\": \"Written above the pattern as a // comment line.\" },\r\n              \"pattern\": {\r\n                \"type\": \"string\",\r\n                \"pattern\": \"^[dDvVuU^xX1*+_.0\\\\-| \\t]+$\",\r\n                \"examples\": [\"d--u-- | d-u---\"]\r\n              }\r\n            }\r\n          }\r\n        }\r\n      }\r\n    },\r\n    \"section\": {\r\n      \"type\": \"object\",\r\n      \"required\": [\"header\", \"lines\"],\r\n      \"additionalProperties\": false,\r\n      \"properties\": {\r\n        \"header\": { \"$ref\": \"#/$defs/sectionHeader\" },\r\n        \"index\": {\r\n          \"type\": \"integer\",\r\n          \"minimum\": 1,\r\n          \"description\": \"Appended to the header to form the part name ('Verse 2'). Only for a section that allows numbering.\"\r\n        },\r\n        \"lines\": {\r\n          \"type\": \"array\",\r\n          \"items\": { \"type\": \"string\" },\r\n          \"description\": \"The fence body, one entry per line. A '//' line is a comment. An indented line under a lyric line is its translation.\"\r\n        }\r\n      },\r\n      \"allOf\": [\r\n        {\r\n          \"if\": { \"properties\": { \"header\": { \"$ref\": \"#/$defs/unnumberedHeader\" } }, \"required\": [\"header\"] },\r\n          \"then\": { \"not\": { \"required\": [\"index\"] } }\r\n        }\r\n      ]\r\n    }\r\n  }\r\n}\r\n```\r\n\r\n### 8.3 Rules a schema cannot carry\r\n\r\nValidate these yourself; they are cross-references, not shapes.\r\n\r\n1. Part names are unique across `sections`.\r\n2. Every `Structure` token names a section the document declares.\r\n3. No `Structure` token repeats the one before it — raise its repeat count.\r\n4. Only a numbered section may carry an index, in `Structure` as in a header.\r\n5. Body lines must satisfy the section's body rule (§2): lyric, progression,\r\n   mixed, or free text.\r\n6. `{p: #N}` must point at an existing `Strumming Patterns` entry.\r\n";
+var schema_default = "# Open Lyric — notation schema\r\n\r\nThe complete grammar of the Open Lyric song notation: the fenced sections a\r\ndocument may contain, the `Config` metadata fence, the inline chord/bar/directive\r\nsyntax, sheet music, the compact `Structure` codes, and every diagnostic the\r\nvalidator emits.\r\n\r\nEverything here is what the parser and validator actually enforce. Patterns are\r\nwritten as JavaScript regular-expression sources.\r\n\r\n---\r\n\r\n## 1. Document shape\r\n\r\nAn Open Lyric document is a **Markdown file**. Anything outside an `ol:` fence is\r\nordinary Markdown and is not validated as notation.\r\n\r\nEach song section is a fenced block whose info string starts with `ol:`:\r\n\r\n````text\r\n```ol:Verse 1\r\nMorning breaks with mercy on the water\r\n```\r\n````\r\n\r\n| Rule            | Value                                                             |\r\n| --------------- | ----------------------------------------------------------------- |\r\n| Fence open      | `^\\s*```ol:(.*)$` — the capture is the header, plus optional index |\r\n| Fence close     | `^\\s*```\\s*$`                                                     |\r\n| Header, plain   | `^<Header>$`                                                      |\r\n| Header, indexed | `^<Header>(?:\\s+([1-9]\\d*))?$` (only where numbering is allowed)   |\r\n| Comment line    | `^\\s*//` — valid in every fence                                   |\r\n\r\n- Header spelling is **case-sensitive and exact**. `ol:config` is rejected; use\r\n  `ol:Config`.\r\n- **Part name** is the fence's identity: the header, plus `\" \" + index` when\r\n  numbered (`Verse 2`). `Structure` and the duplicate check both work on part\r\n  names.\r\n- Each part name may be declared **once** per document.\r\n- `ol:Config` is **required**. Every other section is optional.\r\n- Comment lines are ignored by validation and shown in the preview (muted)\r\n  unless comments are turned off. `Config` comments always stay hidden — they\r\n  surface as strumming-pattern labels instead.\r\n\r\n---\r\n\r\n## 2. Sections\r\n\r\n| Header         | Kind         | Numbered | Structure code | Body rule     |\r\n| -------------- | ------------ | -------- | -------------- | ------------- |\r\n| `Config`       | config       | no       | —              | config        |\r\n| `Intro`        | intro        | no       | `I`            | mixed         |\r\n| `Verse`        | lyric        | yes      | `V`            | lyric         |\r\n| `Pre-Chorus`   | lyric        | yes      | `P`            | lyric         |\r\n| `Chorus`       | lyric        | yes      | `C`            | lyric         |\r\n| `Post-Chorus`  | lyric        | yes      | `X`            | lyric         |\r\n| `Final-Chorus` | lyric        | no       | `F`            | lyric         |\r\n| `Bridge`       | lyric        | yes      | `B`            | lyric         |\r\n| `Refrain`      | lyric        | yes      | `R`            | lyric         |\r\n| `Tag`          | lyric        | yes      | `T`            | lyric         |\r\n| `Note`         | lyric        | yes      | `N`            | lyric         |\r\n| `Instrumental` | instrumental | yes      | `IS`           | progression   |\r\n| `Interlude`    | instrumental | yes      | `L`            | progression   |\r\n| `Turnaround`   | turnaround   | yes      | `TU`           | mixed         |\r\n| `Outro`        | outro        | no       | `O`            | mixed         |\r\n| `Breakdown`    | freeText     | yes      | `D`            | free text     |\r\n| `Vamp`         | freeText     | no       | `A`            | free text     |\r\n| `Solo`         | freeText     | yes      | `S`            | free text     |\r\n| `Score`        | score        | yes      | —              | score         |\r\n\r\n### Body rules\r\n\r\n**`lyric`** — free lyric text. Only two things are checked: every `[` must open a\r\nvalid chord annotation and close on the same line, and a bare `]` is an error.\r\nLeading and interior `|` bar markers are allowed for bar-aligned lyrics. A\r\nrendered preview shows each one in the chord row, above the syllable it leads —\r\nwith its chord when one follows (`|[G]`, `||[G]`, `| [G]`), alone when none\r\ndoes (`ទោស​|សោះ`), so a line of bars and no chords still gets a chord row. The\r\nplain-text render lifts only a bar written directly against a chord and keeps\r\nthe others in the lyric line. An indented line under a lyric line reads as its\r\n**translation line**.\r\n\r\n**`progression`** (`Instrumental`, `Interlude`) — the whole body is joined into\r\none chord progression. It may open with a single `{c: …}` cue directive;\r\neverything after that must be bar tokens, chord symbols and `(Nx)` repeat\r\nsuffixes. No lyric text.\r\n\r\n**`mixed`** (`Intro`, `Outro`, `Turnaround`) — each line is classified on its own.\r\nA line reads as a **progression** when it contains a `|` *and* at least one\r\nwhole-token chord symbol, or when it starts with `{p:` / `{c:`. Every other line\r\nreads as a **lyric** line. This is what lets a sung intro sit under the\r\nprogression that sets it up.\r\n\r\n> Caution: a lyric line that uses `|` separators *and* contains a standalone\r\n> chord-looking word (`| Hello | D |`) is classified as a progression, and its\r\n> words are then flagged as invalid tokens. Attach chords as `[D]` annotations\r\n> instead.\r\n\r\n**`free text`** (`Breakdown`, `Vamp`, `Solo`) — not validated. Spoken cues,\r\nad-lib directions, arrangement notes: anything.\r\n\r\n**`score`** (`Score`) — sheet music in ABC notation, described under\r\n[Sheet music](#sheet-music). None of §3 applies here: `[G]` is a note struck\r\nalone, and the chord symbol over a note is written `\"G\"`.\r\n\r\n### Sheet music\r\n\r\nA `Score` holds one tune — the whole song or a part of it — in\r\n[ABC notation](https://abcnotation.com/wiki/abc:standard:v2.1). Two scores are\r\ntwo arrangements, such as the melody and the piano part. The two hands of one\r\npiano part are two voices of one score.\r\n\r\n````text\r\n```ol:Score 1\r\n// The melody, with chords and words\r\nL:1/8\r\n\"C\"(G>A)G E3 | (G>A)G E3 | \"G\"d2 d B3 | \"C\"c2 c G3 |\r\nw: Si-_lent night, ho-_ly night, all is calm, all is bright.\r\n```\r\n\r\n```ol:Score 2\r\n// For piano: two voices on two staves, joined by a brace\r\n%%score {RH | LH}\r\nL:1/8\r\nV:RH clef=treble\r\nV:LH clef=bass\r\n[V:RH] \"C\"(G>A)G E3 | \"G\"d2 d B3 | \"C\"!fermata!c6 |]\r\n[V:LH] C,E,G, CG,E, | G,,B,,D, G,D,B,, | [C,G,]6 |]\r\n```\r\n````\r\n\r\n- **List it in the `Config`.** The lyric preview shows the scores that\r\n  `- Score Notation: Score 1, Score 2` names, and no other (§4).\r\n- **The `Config` fills in the rest.** A score that has no `K:`, `M:` or `Q:`\r\n  line of its own has the song's `Key`, `Time` and `Tempo`. A tempo counts the\r\n  lower number of the time: `70bpm` in `6/8` is 70 eighth notes a minute.\r\n- **`L:` is how long a plain `C` lasts.** Without it that is `1/8`, or `1/16`\r\n  in a time shorter than `3/4`.\r\n- **No `X:` line is needed**, and an empty line does not end the tune.\r\n- A comment starts with `//` at the start of a line, or with `%` anywhere.\r\n\r\n| Written                         | Means                                                                 |\r\n| ------------------------------- | --------------------------------------------------------------------- |\r\n| `C D E F G A B c d e f g a b`    | Notes. `C` is middle C, `c` the C above; each `,` is an octave down, each `'` one up |\r\n| `^F` `_B` `=c`                   | Sharp, flat, natural, to the end of the bar; `^^` and `__` are double   |\r\n| `C2` `C/2` `C3/2`                | Two, a half, one and a half times `L:`                                 |\r\n| `z2` `Z` `x`                     | A rest, a rest of a whole bar, a rest that is not drawn                |\r\n| `[CEG]2`                         | Notes struck together                                                 |\r\n| `\"Am7\"C`                         | A chord symbol over the next note                                     |\r\n| `\"^softly\"C` `\"_low\"C`           | Text above or below the next note                                     |\r\n| `\\|` `\\|\\|` `\\|]` `\\|:` `:\\|` `::`  | Bar lines: single, double, final, and repeat signs                      |\r\n| `\\|1 … :\\|2 …`                   | First and second ending                                               |\r\n| `C2-C` `(CDE)`                   | A tie, a slur                                                         |\r\n| `(3CDE`                          | A tuplet: three notes in the time of two                              |\r\n| `C>D` `C<D`                      | Dotted: the first note longer, or the second                          |\r\n| `{ga}C`                          | Grace notes                                                           |\r\n| `!fermata!C` `.C`                | A decoration on the next note; `score.decorations` in §8.1 lists them   |\r\n| `K:` `M:` `L:` `Q:`              | Key, time, note length, tempo: on a line of their own or as `[K:G]` within the music |\r\n| `%%score {RH \\| LH}`            | The staves: a name is a voice, `{ }` a brace, `[ ]` a bracket, `( )` voices on one staff |\r\n| `V:RH clef=bass` `[V:RH]`        | A voice and its clef; the music after it belongs to that voice         |\r\n| `T:`                             | A title over the staves                                               |\r\n| `w:`                             | Words under the line of music above                                   |\r\n\r\nIn a `w:` line every word goes to the next note. `-` splits a word over two\r\nnotes, `_` holds it for one more note, `*` leaves a note without a word, `~`\r\nkeeps two words on one note, and `|` moves on to the next bar. A zero-width\r\nspace (U+200B) goes to the next note as a space does, so Khmer words with their\r\nbreaks marked need nothing else.\r\n\r\nThe validator checks three things (§6):\r\n\r\n- **Every line is notation.**\r\n- **Every bar fills its time signature.** Only these may be shorter: the first\r\n  bar (a pickup), the last bar of a score that has a pickup or ends in a repeat\r\n  sign, a bar next to a repeat sign or a double bar line, and a last bar that\r\n  has no bar line yet. `M:none` sets no length.\r\n- **Every word has a note to sit under.** A note may go without a word.\r\n\r\n---\r\n\r\n## 3. Inline notation\r\n\r\n### Chord symbol\r\n\r\n```text\r\n[A-G](?:#|b)?(?:(?:maj|min|m|dim|aug)(?:2|4|5|6|7|9|11|13)?|sus(?:2|4)?|(?:add|no|omit)(?:2|4|5|6|7|9|11|13)|(?:2|4|5|6|7|9|11|13))?(?:\\/[A-G](?:#|b)?)?\r\n```\r\n\r\n- **Root** — `A`–`G`, with an optional `#` or `b`.\r\n- **Decoration** — at most **one** of: a quality (`maj`, `min`, `m`, `dim`, `aug`)\r\n  with an optional extension; `sus` / `sus2` / `sus4`; `add`/`no`/`omit` +\r\n  extension; or a bare extension.\r\n- **Extensions** — `2 4 5 6 7 9 11 13`.\r\n- **Slash bass** — optional `/<root>`, e.g. `D/F#`.\r\n\r\nValid: `C` `Am` `Bm7` `Em7` `Cadd9` `Gsus4` `Cmaj7` `D/F#` `F#m` `Bb` `Ebm` `A/C#`\r\n\r\nInvalid: `C7sus4` (two decorations) · `Cm7b5` (no altered fifth) · `H` (root must\r\nbe `A`–`G`) · `Gadd` (`add`/`no`/`omit` need an extension)\r\n\r\n### Chord annotation\r\n\r\n`^\\[<chordSymbol>\\]$` — placed inline, immediately before the syllable the chord\r\nlands on:\r\n\r\n```text\r\n[D]You turn the darkest night to [A/C#]morning\r\n```\r\n\r\n### Bar tokens\r\n\r\n`||:` `|:` `:||` `:|` `|`\r\n\r\n### Repeat suffix\r\n\r\n`^\\([1-9]\\d*x\\)` — `(2x)`, `(4x)`, `(12x)`.\r\n\r\nRejected: `(02x)` `( 2x)` `(2x )` `(x2)` `(2X)`.\r\n\r\nProgression lines only (`Instrumental`, `Interlude`, and progression lines inside\r\n`Intro`/`Outro`/`Turnaround`). Inside a `Structure` value the compact form `x2` is\r\nused instead — note the reversed order.\r\n\r\n### Directives\r\n\r\nA directive must be the **first token** of its line (mixed sections) or of the\r\nbody (`Instrumental` / `Interlude`).\r\n\r\n| Directive          | Pattern                            | Example             | Allowed in                                                     |\r\n| ------------------ | ---------------------------------- | ------------------- | -------------------------------------------------------------- |\r\n| Strumming pattern  | `^\\{p:\\s*#[1-9]\\d*\\s*\\}`           | `{p: #2}`           | `Intro`, `Outro`, `Turnaround`                                  |\r\n| Arrangement cue    | `^\\{c:\\s*[A-Za-z0-9 +\\-\\/#]+\\s*\\}` | `{c: Piano + Pads }` | `Intro`, `Outro`, `Turnaround`, `Instrumental`, `Interlude`     |\r\n\r\n`{p: #N}` selects the Nth pattern from the `Config` `Strumming Patterns` list\r\n(1-based, in listed order). `{c: …}` accepts letters, digits, space, `+`, `-`,\r\n`/` and `#` only.\r\n\r\n### Markdown inside fences\r\n\r\n`**bold**`, `*italic*` and `<font color=\"#0f766e\">colored</font>` render inside\r\nfence bodies and do not interfere with chord alignment.\r\n\r\n### Translation lines\r\n\r\nAn indented line directly under a lyric line renders paired with it, and may omit\r\nchord annotations:\r\n\r\n```text\r\n|[Bm7]Holy are You Lord |[G]Faithful are You Lord\r\n	Holy are You Lord  Faithful are You Lord\r\n```\r\n\r\n---\r\n\r\n## 4. The `Config` fence\r\n\r\nField lines take the form `- Field: value`. Indented continuation lines are\r\nallowed **only** under `Description`, `Attachments` and `Strumming Patterns`.\r\n\r\n| Field                | Required | Notes                                                     |\r\n| -------------------- | -------- | --------------------------------------------------------- |\r\n| `Title`              | **yes**  |                                                           |\r\n| `Subtitle`           | no       |                                                           |\r\n| `Description`        | no       | multiline                                                 |\r\n| `Artist`             | no       |                                                           |\r\n| `Copyright`          | no       |                                                           |\r\n| `Locales`            | no       | comma-separated, from the closed tag set                  |\r\n| `Key`                | no       | enum                                                      |\r\n| `Tempo`              | no       | `^[1-9]\\d*bpm$` — no space, e.g. `68bpm`                  |\r\n| `Time`               | no       | enum                                                      |\r\n| `Theme`              | no       |                                                           |\r\n| `Structure`          | **yes**  | see §5                                                    |\r\n| `Score Notation`     | no       | comma-separated `Score` sections, e.g. `Score 1, Score 2` |\r\n| `Genre`              | no       |                                                           |\r\n| `Style`              | no       |                                                           |\r\n| `Keywords`           | no       | comma-separated free text                                 |\r\n| `Year`               | no       | `^[1-9]\\d{3}$` — four digits, e.g. `2024`                 |\r\n| `Melody`             | no       | free text — the tune the lyrics are sung to               |\r\n| `Version`            | no       | a number or dotted numbers, e.g. `1` or `2.3.4`           |\r\n| `Attachments`        | no       | multiline, one URL per line                               |\r\n| `Strumming Patterns` | no       | multiline; alias `Strumming Pattern` is accepted          |\r\n\r\n**`Key`** — `C Db D Eb E F F# Gb G Ab A Bb B Am Bbm Bm Cm C#m Dm D#m Ebm Em Fm F#m Gm G#m`\r\n\r\n**`Time`** — `4/4 2/2 2/4 3/4 3/8 6/8 9/8 12/8`\r\n\r\n**`Locales`** — comma-separated tags from a **closed set** (the Windows LCID tag\r\nlist, 229 entries: `en-US`, `km-KH`, `fr-FR`, `zh-CN`, …), written as listed:\r\n`en-us` is an error whose message names the listed `en-US`, and whose quick\r\nfix writes it (§6). Duplicates and\r\nempty entries are errors too. The complete list is enumerated in the grammar\r\nJSON of §8, under `config.locales.values`.\r\n\r\n**`Score Notation`** — the sheet music the song shows, as part names separated\r\nby commas: `- Score Notation: Score 1, Score 2`. The lyric preview, the plain\r\ntext and the pictures of a slide deck show those scores, in that order, and no\r\nother: without the field they show none. Each entry must be a `Score` section\r\nthe document declares, listed once. It is no part of the running order:\r\n`Structure` never names a score (§5).\r\n\r\n**`Keywords`** — free-text search terms on one line, separated by commas:\r\n`- Keywords: grace, morning, worship`. Any script is fine; nothing is checked\r\nbeyond the value being present. The song object (§8.2) carries them as a list.\r\n\r\n**`Year`** — the year the song was written or released, as four ASCII digits\r\n(`2024`). A two-digit year, a range (`2023-2024`) or other-script digits are\r\nreported.\r\n\r\n**`Melody`** — the tune the lyrics are sung to, typically the name of an\r\nexisting melody (`- Melody: Amazing Grace`). Free text, like `Genre`.\r\n\r\n**`Version`** — the version of this song document: a whole number (`1`) or\r\nnumbers joined by dots (`2.3.4`), any count of them. Pattern:\r\n`^(?:0|[1-9]\\d*)(?:\\.(?:0|[1-9]\\d*))*$`.\r\nASCII digits only, with no leading zero (`1.02`), no `v` prefix and no suffix\r\n(`1.0-beta`). It is read as text, so `1.10` and `1.1` are different versions.\r\n\r\n**`Attachments`** — one per line, either a bare URL or a Markdown link:\r\n\r\n```text\r\n- Attachments: https://example.com/audio/demo.mp3\r\n	[Piano Chart](file:///C:/Charts/song.pdf)\r\n```\r\n\r\nPattern: `^(?:(?:[A-Za-z][A-Za-z0-9+.-]*:\\/\\/\\S[^\\r\\n]*)|\\[[^\\]\\r\\n]+\\]\\((?:[A-Za-z][A-Za-z0-9+.-]*:\\/\\/\\S[^\\r\\n)]*)\\))$`.\r\nDetected types: `youtube`, `audio`, `video`, `pdf`, `image`, `other`.\r\n\r\n**`Strumming Patterns`** — one pattern per indented line. Step characters:\r\n`d D v V u U ^ x X 1 * + - _ . 0`; separators `|`, space and tab. A `//` comment\r\nline above a pattern becomes its label in the preview. Patterns are numbered from\r\n1 in listed order and referenced by `{p: #N}`.\r\n\r\n```text\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n```\r\n\r\n---\r\n\r\n## 5. `Structure`\r\n\r\nThe performance order of the song, written as one compact token string —\r\nno whitespace, no separators.\r\n\r\n```text\r\n- Structure: IV1x2CV1V2CO\r\n```\r\n\r\n| Code | Section        | Numbered | Code | Section      | Numbered |\r\n| ---- | -------------- | -------- | ---- | ------------ | -------- |\r\n| `I`  | Intro          | no       | `IS` | Instrumental | yes      |\r\n| `V`  | Verse          | yes      | `L`  | Interlude    | yes      |\r\n| `P`  | Pre-Chorus     | yes      | `D`  | Breakdown    | yes      |\r\n| `C`  | Chorus         | yes      | `R`  | Refrain      | yes      |\r\n| `X`  | Post-Chorus    | yes      | `T`  | Tag          | yes      |\r\n| `F`  | Final-Chorus   | no       | `TU` | Turnaround   | yes      |\r\n| `B`  | Bridge         | yes      | `A`  | Vamp         | no       |\r\n| `N`  | Note           | yes      | `S`  | Solo         | yes      |\r\n| `O`  | Outro          | no       |      |              |          |\r\n\r\n- Codes are matched **longest-first**, so `IS` reads as Instrumental, never as\r\n  Intro + Solo.\r\n- **Index** — `[1-9]\\d*` immediately after the code (`V1`), and only for a\r\n  section that allows numbering.\r\n- **Repeat** — `x[1-9]\\d*` after the code and index (`V1x2` = play Verse 1\r\n  twice).\r\n- Every token must name a part the document actually **declares as a fence**.\r\n- The same part may not appear **twice in a row** — raise the previous token's\r\n  repeat count instead (`Cx2`, not `CC`).\r\n- A declared section the Structure never names is valid, with no diagnostic.\r\n  The preview leaves it out of the song, with one exception: a `Note`.\r\n\r\n### Notes in the Structure, or after it\r\n\r\nA `Note` fence can be shown in two places:\r\n\r\n- **In the flow.** Name it in the Structure (`IV1CN1V2CO`). It is a step of\r\n  the song like any section: it renders in that place with its flow index, and\r\n  it takes that place in the plain text and in a slide deck.\r\n- **After the song.** Leave it out of the Structure. The preview then lists it\r\n  below the song's sections, in the order the notes are written, with no flow\r\n  index. It follows the song in the plain text too, and in a slide deck it can\r\n  close the deck. The preview's **Show song notes** setting (on by default)\r\n  and the render option `hideNotes` leave such notes out.\r\n\r\nA note named in the Structure never also appears after the song, so it\r\nshows once either way.\r\n\r\n### Sheet music is never in the Structure\r\n\r\nA `Score` has no code: sheet music is the song written out, not a step of it,\r\nand `Score` in the value is an error. The `Config` field `Score Notation` (§4)\r\nsays which scores the song shows, and in which order.\r\n\r\n- **The lyric preview** has them between the song's header and its first\r\n  section, each folded behind its title until the reader opens it. Prints,\r\n  images and HTML exports show them open.\r\n- **The plain text and a slide deck of pictures** have them last, after the\r\n  song and its notes. A deck of text boxes has no sheet music.\r\n- **The markdown preview** shows each score where it is written, whatever\r\n  `Score Notation` says.\r\n\r\nThe preview's **Show sheet music** setting (on by default) and the render option\r\n`hideScores` leave them out.\r\n\r\n---\r\n\r\n## 6. Diagnostics\r\n\r\nEvery message the validator can emit, and what triggers it.\r\n\r\nA diagnostic that names its fix also carries it as data: `fix: { title,\r\ntext }`, meaning *put `text` in place of the diagnostic's range*. The\r\neditor and VS Code offer it as a preferred quick fix (the light bulb,\r\n`Ctrl+.` / `Cmd+.`), withdrawn once the text under it changes; while two or\r\nmore apply, the light bulb also offers **Fix all N Open Lyric problems**, and\r\na `source.fixAll` request (Fix All, a save action) gets that edit as\r\n`source.fixAll.openLyric`. The MCP's `validate_song` returns the fix with each\r\ndiagnostic, and its `apply_fixes` applies them all. These carry one:\r\n\r\n| Diagnostic | Range | `text` | `title` |\r\n| --- | --- | --- | --- |\r\n| `Unsupported ol part. Did you mean ol:<Header>?` | the header after `ol:` | `<Header>` | `Change to ol:<Header>` |\r\n| `Use ol:Config. Lowercase ol:config is not supported.` | `config` | `Config` | `Change to ol:Config` |\r\n| `Unsupported config field. Did you mean <Field>?` | the field name | `<Field>` — `title` → `Title`, `Strucure` → `Structure` | `Change to <Field>` |\r\n| `Invalid chord annotation. Try [<chord>].` | the bracketed token | `[<chord>]` | `Change to [<chord>]` |\r\n| `Invalid <section> token \"<token>\". Try <chord>.` | the token | `<chord>` | `Change to <chord>` |\r\n| `Repeat suffix must use exact format (2x).` | the parenthesised token | `(<n>x)` — `(2 X)` → `(2x)` | `Change to (<n>x)` |\r\n| `Key must be one of: …` | from the field's `:` to the end of the line | `: <key>` — `g` → `G`, `f♯m` → `F#m`, `E♭` → `Eb` | `Change to <key>` |\r\n| `Time must be one of: …` | from the field's `:` to the end of the line | `: <time>` — `4 / 4` → `4/4` | `Change to <time>` |\r\n| `Tempo must be a whole number of beats per minute then bpm, such as 76bpm.` | from the field's `:` to the end of the line | `: <n>bpm` — `70 bpm`, `70`, `70BPM` → `70bpm` | `Change to <n>bpm` |\r\n| `Version must be a number or dotted numbers, such as 1 or 2.3.4.` | from the field's `:` to the end of the line | `: <version>` — `v1.2` → `1.2` | `Change to <version>` |\r\n| `Unsupported locale. Use <tag> instead of <typed>.` | the tag | `<tag>` — `km-kh` → `km-KH` | `Change to <tag>` |\r\n| `Score Notation can only list Score sections. Did you mean <score>?` | the entry | `<score>` — `score1` → `Score 1` | `Change to <score>` |\r\n| `One note cannot last <length>. Tie shorter ones together, such as <notes>.` | the note | `<notes>` — `C5` → `C4-C` | `Change to <notes>` |\r\n| `One rest cannot last <length>. Write shorter ones, such as <rests>.` | the rest | `<rests>` — `z5` → `z4z` | `Change to <rests>` |\r\n| `Invisible character U+<code> in a line of music. Remove it.` | the characters | empty | `Remove it` |\r\n\r\nA repeat whose count is itself wrong (`(0x)`, `(02x)`) gets no fix, and\r\nneither does a value with more than one reading: a Key ending in a capital\r\n`M` (`GM` may mean G major or G minor), a Key or Time outside its list\r\nhowever it is spelled, a Tempo of `0bpm` or with a fraction, a two-digit\r\nYear, a Version that is not dotted numbers once a leading `v` is dropped, a\r\ntag outside the locale list.\r\n\r\n### Fences\r\n\r\n| Message                                                                                                                   | Cause                                                  |\r\n| ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |\r\n| `Use ol:Config. Lowercase ol:config is not supported.`                                                                     | The header spelled in lowercase.                       |\r\n| `Config fences cannot be numbered or suffixed.`                                                                            | `ol:Config 1` or similar.                              |\r\n| `<Header> fences cannot be numbered.`                                                                                      | An index on Intro, Outro, Vamp, Final-Chorus or Config. |\r\n| `Section indexes must start at 1.`                                                                                         | A zero or zero-padded index, e.g. `ol:Verse 01`.       |\r\n| `Unsupported ol part. Use Config, Intro, Instrumental, Interlude, Turnaround, lyric sections, Breakdown, Vamp, Solo, or Score.` | An unknown fence header.                               |\r\n| `Unsupported ol part. Did you mean ol:<Header>?`                                                                           | An unknown header close to a known one: a letter or two off (one for a header of four letters or fewer), or a difference of case, spaces or hyphens only — `ol:Vers 2` → `ol:Verse 2`, `ol:pre chorus 1` → `ol:Pre-Chorus 1`. |\r\n| `Duplicate ol part. <partName> is already declared on line N.`                                                             | The same part name declared twice.                     |\r\n| `Unclosed ol fence.`                                                                                                       | A missing closing ``` line.                            |\r\n| `Missing required ol part. Add ol:Config.`                                                                                 | No Config fence in the document.                       |\r\n\r\n### Config\r\n\r\n| Message                                                                                                                                        | Cause                                                  |\r\n| ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |\r\n| `Invalid config entry. Use - Field: value.`                                                                                                     | A `-` line with no `Field:`, such as `- Genre`.        |\r\n| `Unsupported config field. Use …`                                                                                                               | A `- Field: value` entry whose field is not one of §4's and not close to one, such as `- Colour: red`. The message lists them all. |\r\n| `Unsupported config field. Did you mean <Field>?`                                                                                               | An unknown field close to a known one: a letter or two off (one for a name of four letters or fewer), or a difference of case, spaces or hyphens only — `- title:` → `Title`, `- Strucure:` → `Structure`, `- Kye:` → `Key`. Never a field the Config already declares (above or below) or one an earlier misspelt name was pointed at, so applying every fix never makes a duplicate; with no other close field, the message lists every field instead. A misspelt `Title` or `Structure` also leaves `Missing required config fields: …` until it is fixed. |\r\n| `Config continuation lines must follow a Description, Attachments, or Strumming Patterns entry.`                                                 | A line that is not a `- Field:` entry, indented or not, after a single-line field. |\r\n| `Duplicate config field. <Field> is already declared on line N.`                                                                                | A Config field written twice.                          |\r\n| `<Field> must provide a value on the same line.`                                                                                                | A single-line field left empty, value on the next line. |\r\n| `<Field> must be one of: …`                                                                                                                     | A `Key` or `Time` value outside its enum.              |\r\n| `Tempo must be a whole number of beats per minute then bpm, such as 76bpm.`                                                                     | `70 bpm`, `70`, or `0bpm`.                             |\r\n| `Year must be a four-digit year, such as 2024.`                                                                                                 | `24`, `2023-2024`, or other-script digits.             |\r\n| `Version must be a number or dotted numbers, such as 1 or 2.3.4.` | `v1.2`, `1.`, `1.02`, or `1.0-beta`. |\r\n| `Missing required config fields: …`                                                                                                             | `Title` or `Structure` is absent.            |\r\n| `Locales must be a comma-separated list of locales with no empty entry.`                                                                        | A trailing comma or an empty slot.                     |\r\n| `Duplicate locale. <tag> is already listed.`                                                                                                    | The same locale tag listed twice.                      |\r\n| `Unsupported locale. Use <tag> instead of <typed>.`                                                                                             | A listed tag in another case, such as `en-us`.         |\r\n| `Unsupported locale. <typed> is not a supported locale such as en-US or km-KH.`                                                                 | A tag outside the closed set.                          |\r\n| `Score Notation must be a comma-separated list of scores with no empty entry.`                                                                  | A trailing comma or an empty slot.                     |\r\n| `Score Notation references undeclared ol part. <score> is not declared.`                                                                        | A score with no matching fence. Every such entry is marked, each at its own place. |\r\n| `Score Notation can only list Score sections. Did you mean <score>?`                                                                            | An entry close to a score of the song that the list does not have yet, such as `score1`. |\r\n| `Score Notation can only list Score sections, such as Score 1.`                                                                                 | Any other entry, a section that is no score (`Chorus`) included. |\r\n| `Duplicate score. <score> is already listed.`                                                                                                   | The same score listed twice.                           |\r\n| `Attachments must use a protocol-based URL such as http://, https://, file:///, ftp://, ftps://, or a Markdown link whose target is such a URL. Spaces inside the URL are allowed.` | An `Attachments` value that is neither a `scheme://` URL nor a Markdown link to one, such as `demo.mp3`. |\r\n| `Attachments continuation lines must start with spaces or tabs and contain a protocol-based URL such as http://, https://, file:///, ftp://, ftps://, or a Markdown link that points to one. Spaces inside the URL are allowed.` | A line under `Attachments` that is not indented, or holds no such URL. |\r\n| `Strumming Patterns must use only d, D, v, V, u, U, ^, x, X, 1, *, +, -, _, ., 0, bar separators (\\|), and spaces or tabs.`                      | Any other character inside a pattern.                  |\r\n| `Strumming Patterns continuation lines must start with spaces or tabs and use only d, D, v, V, u, U, ^, x, X, 1, *, +, -, _, ., 0, bar separators (\\|), and spaces or tabs.` | A line under `Strumming Patterns` that is not indented, or holds any other character. |\r\n\r\n### Structure\r\n\r\n| Message                                                                                              | Cause                                     |\r\n| ---------------------------------------------------------------------------------------------------- | ----------------------------------------- |\r\n| `Structure must use compact codes like IV1x2CV1V2CO.`                                                 | Whitespace inside the value.              |\r\n| `Unknown structure code. Use …`                                                                       | A letter that is not a structure code.    |\r\n| `<Header> cannot be numbered in Structure.`                                                           | An index on an unnumbered section's code. |\r\n| `Repeat suffix must use compact format x2.`                                                           | `x` written without a count.              |\r\n| `Repeat counts must start at 1.`                                                                      | `x0` or `x02`.                            |\r\n| `Structure cannot place <part> twice in a row. Increase the previous token's repeat count instead.`    | `CC` instead of `Cx2`.                    |\r\n| `Structure references undeclared ol part. <part> is not declared.`                                    | A token with no matching fence. Every such token is marked, each at its own place. |\r\n| `Score cannot be used in Structure. Sheet music is not a step of the song.`                          | `Score` or `Score 1` in the value.        |\r\n\r\n### Section bodies\r\n\r\n| Message                                                             | Cause                                                                          |\r\n| ------------------------------------------------------------------- | ------------------------------------------------------------------------------ |\r\n| `Unclosed chord annotation.`                                         | A `[` with no `]` on the same line.                                            |\r\n| `Invalid chord annotation.`                                          | A bracketed token that is not a chord symbol and is not close to one, such as `[Hmm]`. |\r\n| `Invalid chord annotation. Try [<chord>].`                           | A bracketed token close to a chord symbol; the suggestion is that chord.       |\r\n| `Unexpected closing bracket in lyric line.`                          | A `]` with no opening `[`.                                                     |\r\n| `Invalid <section> token \"<token>\". Try <chord>.`                    | A progression word that is nearly a chord: bracketed (`[G]` → `G`), lowercase (`em` → `Em`), or German B (`Hm` → `Bm`). |\r\n| `Invalid <section> token \"<token>\". Use chords, \\| bars and (2x) repeats.` | Any other word in a progression that is neither a chord, a bar token, nor a repeat. |\r\n| `Invalid <section> directive. Expected {c: Piano + Pads }.`          | A malformed `{ … }` opening an Instrumental / Interlude body.                  |\r\n| `Invalid <section> directive. Expected {p: #3} or {c: Piano + Pads }.` | A malformed directive on a mixed-section progression line.                    |\r\n| `Repeat suffix must use exact format (2x).`                          | A repeat-looking token such as `(2 x)` or `(2X)`.                              |\r\n| `Unclosed repeat suffix.`                                            | A `(` with no `)` in a progression.                                            |\r\n\r\n### Sheet music\r\n\r\n| Message | Cause |\r\n| ------- | ----- |\r\n| `This line is not music. Start a line of words with w:.` | A line of words without its `w:`. |\r\n| `\"<text>\" is not a note. Chord symbols go in quotes, such as \"Am\"; a line of words starts with w:.` | Letters that are no notation in a line of music, such as a bare `Dm7`. |\r\n| `A chord symbol needs a closing quote, such as \"Am\".` | A `\"` with no partner on its line. |\r\n| `A length goes right after its note, such as G2.` | A number or `/` on its own, as in `G 2`. |\r\n| `This <bracket> closes nothing.` | A `]` or `}` with nothing open. |\r\n| `Unknown character \"<character>\" in a line of music.` | Any other character ABC has no use for. |\r\n| `Invisible character U+<code> in a line of music. Remove it.` | A zero-width character among the notes. It is fine in a `w:` line. |\r\n| `Unknown decoration \"<name>\".` | A `!name!` that is not one of §8.1's `score.decorations`. |\r\n| `Notes struck together need a closing bracket, such as [CEG].` | A `[` with no `]`. |\r\n| `Grace notes need a closing brace, such as {ga}.` | A `{` with no `}`. |\r\n| `Only notes can stand between { and }.` | Anything else among the grace notes. |\r\n| `Write a tuplet as (3, (3:2 or (3:2:4.` | A tuplet with a number missing, such as `(3:`. |\r\n| `A tuplet cannot start inside another one.` | A `(3` before the last one has its notes. |\r\n| `A slur ends right after a note, such as (AB).` | A `)` with no note in front of it. |\r\n| `A tie goes right after a note, such as A2-A.` | A `-` with no note in front of it. |\r\n| `<sign> goes between two notes, such as A<sign>B.` | A `>` or `<` with no note in front of it. |\r\n| `No note follows <mark>, so it is not drawn.` | A chord symbol, text or decoration at the end of a line. |\r\n| `No note follows these grace notes, so they are not drawn.` | Grace notes at the end of a line. |\r\n| `<field> cannot come between <mark> and its note. Move it in front.` | A field after a chord symbol, as in `\"Am\"[K:G]A`. |\r\n| `[<letter>:] cannot stand inside a line of music. Give it a line of its own.` | A field that needs its own line, such as `[w:la]`. |\r\n| `<letter>: lines are not supported in a score.` | An `E:`, `m:` or `+:` line. |\r\n| `K: must be a key, such as G, F#m or D dorian.` | A `K:` value that names no key or clef. |\r\n| `M: must be a time signature, such as 6/8, C or none.` | An `M:` value that is no time signature. |\r\n| `L: must be a note length, such as 1/8.` | An `L:` value that is no fraction. |\r\n| `Q: must be a tempo, such as 1/4=90.` | A `Q:` value that is no tempo. |\r\n| `V: must name a voice, such as V:1 or V:RH.` | An empty `V:`. |\r\n| `Voice <name> is not in %%score. Use <names>, or add it there.` | A voice the `%%score` line leaves out, so it would not be drawn. |\r\n| `A score holds one tune. Put the next one in an ol:Score of its own.` | A second `X:` line, or one below the music. |\r\n| `One note cannot last <length>. Tie shorter ones together, such as <notes>.` | A length no single note has, such as `C5` in eighths. |\r\n| `One note cannot last <length>. Tie shorter ones together.` | The same beside a `>` or `<`, or for notes struck together that have lengths of their own. |\r\n| `One rest cannot last <length>. Write shorter ones, such as <rests>.` | A length no single rest has. |\r\n| `One rest cannot last <length>. Write shorter ones.` | The same beside a `>` or `<`. |\r\n| `One <kind> cannot last <length>. Write a tuplet, such as (3CDE.` | A note or rest of a length only a tuplet gives, such as `C/3`. |\r\n| `This bar is <length> too long for <time> time.` | Notes that last longer than the time signature allows. |\r\n| `This bar is <length> too short for <time> time.` | Notes that do not fill the bar, where a bar has to be full (§2). |\r\n| `This syllable has no note above it.` | One syllable more than the line above has notes. |\r\n| `These <n> syllables have no notes above them.` | Several syllables more than the line above has notes. |\r\n| `Words need a line of music above them.` | A `w:` line before any music. |\r\n\r\n---\r\n\r\n## 7. Complete example\r\n\r\n````text\r\n```ol:Config\r\n- Title: Quiet River at Dawn\r\n- Subtitle: A Soft 4/4 Prayer\r\n- Description:\r\n	A gentle worship draft for acoustic teams.\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Locales: en-US\r\n- Key: G\r\n- Tempo: 68bpm\r\n- Time: 4/4\r\n- Theme: Quiet trust\r\n- Structure: IV1PCXV2CO\r\n- Score Notation: Score 1\r\n- Genre: Worship\r\n- Style: Acoustic\r\n- Keywords: trust, morning, worship\r\n- Year: 2026\r\n- Melody: Original tune\r\n- Version: 1.0\r\n- Attachments: https://example.com/audio/quiet-river-demo.mp3\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n```\r\n\r\n```ol:Intro\r\n// Count the band in on bar 2\r\n{p: #1} | G | D/F# | Em7 | Cadd9 | (2x)\r\n```\r\n\r\n```ol:Verse 1\r\nMorning breaks with mercy on the water\r\nEvery breath reminds me You are near\r\n```\r\n\r\n```ol:Pre-Chorus\r\n[Em7]When the waters rise, [D]You remain\r\n[Cadd9]Steady as the promise [D]of Your name\r\n```\r\n\r\n```ol:Chorus\r\n|[G]Carry me gently, carry me kindly\r\n|[D/F#]Hold me in peace when the night feels long\r\n```\r\n\r\n```ol:Post-Chorus\r\n|[Em7]River of peace, keep carrying me\r\n```\r\n\r\n```ol:Verse 2\r\nEvery hidden worry meets Your silence\r\n```\r\n\r\n```ol:Outro\r\nStill You are near, still You are near\r\n```\r\n\r\n```ol:Score 1\r\n// The chorus\r\nL:1/8\r\n\"G\"B2 AG B3 G | B2 AG d3 B | \"D/F#\"A2 GF A2 Bc | d2 A2 A4 |]\r\nw: Car-ry me gent-ly, car-ry me kind-ly. Hold me in peace when the night feels long.\r\n```\r\n````\r\n\r\n---\r\n\r\n## 8. Machine-readable schema\r\n\r\nTwo JSON documents. The **grammar** describes the notation itself — every fence,\r\npattern, enum and diagnostic, as data. The **song schema** is a strict JSON\r\nSchema (draft 2020-12) for a song held as a structured object, for generating or\r\nvalidating a song before serializing it to notation.\r\n\r\n### 8.1 Grammar\r\n\r\n````json\r\n{\r\n  \"name\": \"open-lyric-notation\",\r\n  \"title\": \"Open Lyric notation grammar\",\r\n  \"summary\": \"Every fence, pattern, enum and diagnostic of the Open Lyric notation, as data. Regex values are JavaScript regular-expression sources.\",\r\n  \"document\": {\r\n    \"fileForm\": \"A Markdown document. Anything outside an ol: fence is ordinary Markdown and is not validated as notation.\",\r\n    \"fenceOpen\": {\r\n      \"pattern\": \"^\\\\s*```ol:(.*)$\",\r\n      \"note\": \"The capture is the fence info: a header, optionally followed by a space and a 1-based index.\"\r\n    },\r\n    \"fenceClose\": { \"pattern\": \"^\\\\s*```\\\\s*$\" },\r\n    \"headerInfo\": {\r\n      \"unnumbered\": \"^<Header>$\",\r\n      \"numbered\": \"^<Header>(?:\\\\s+([1-9]\\\\d*))?$\",\r\n      \"note\": \"Header spelling is case-sensitive and exact. ol:config is rejected; use ol:Config.\"\r\n    },\r\n    \"partName\": \"The fence identity used by Structure and by duplicate checks: the header, plus ' ' + index when numbered (e.g. 'Verse 2').\",\r\n    \"commentLine\": {\r\n      \"pattern\": \"^\\\\s*//\",\r\n      \"note\": \"Valid inside every fence. Ignored by validation; shown in the preview unless comments are turned off. Config comments always stay hidden.\"\r\n    },\r\n    \"required\": [\"Config\"],\r\n    \"duplicates\": \"Each part name may be declared once per document.\"\r\n  },\r\n  \"fences\": [\r\n    { \"header\": \"Config\", \"className\": \"OLConfig\", \"kind\": \"config\", \"allowsNumbering\": false, \"required\": true, \"structureCode\": null, \"bodyRule\": \"config\" },\r\n    { \"header\": \"Intro\", \"className\": \"OLIntro\", \"kind\": \"intro\", \"allowsNumbering\": false, \"required\": false, \"structureCode\": \"I\", \"bodyRule\": \"mixed\" },\r\n    { \"header\": \"Final-Chorus\", \"className\": \"OLFinalChorus\", \"kind\": \"lyric\", \"allowsNumbering\": false, \"required\": false, \"structureCode\": \"F\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Pre-Chorus\", \"className\": \"OLPreChorus\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"P\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Post-Chorus\", \"className\": \"OLPostChorus\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"X\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Refrain\", \"className\": \"OLRefrain\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"R\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Bridge\", \"className\": \"OLBridge\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"B\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Chorus\", \"className\": \"OLChorus\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"C\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Verse\", \"className\": \"OLVerse\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"V\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Note\", \"className\": \"OLNote\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"N\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Tag\", \"className\": \"OLTag\", \"kind\": \"lyric\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"T\", \"bodyRule\": \"lyric\" },\r\n    { \"header\": \"Turnaround\", \"className\": \"OLTurnaround\", \"kind\": \"turnaround\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"TU\", \"bodyRule\": \"mixed\" },\r\n    { \"header\": \"Outro\", \"className\": \"OLOutro\", \"kind\": \"outro\", \"allowsNumbering\": false, \"required\": false, \"structureCode\": \"O\", \"bodyRule\": \"mixed\" },\r\n    { \"header\": \"Instrumental\", \"className\": \"OLInstrumental\", \"kind\": \"instrumental\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"IS\", \"bodyRule\": \"progression\" },\r\n    { \"header\": \"Interlude\", \"className\": \"OLInterlude\", \"kind\": \"instrumental\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"L\", \"bodyRule\": \"progression\" },\r\n    { \"header\": \"Breakdown\", \"className\": \"OLBreakdown\", \"kind\": \"freeText\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"D\", \"bodyRule\": \"freeText\" },\r\n    { \"header\": \"Vamp\", \"className\": \"OLVamp\", \"kind\": \"freeText\", \"allowsNumbering\": false, \"required\": false, \"structureCode\": \"A\", \"bodyRule\": \"freeText\" },\r\n    { \"header\": \"Solo\", \"className\": \"OLSolo\", \"kind\": \"freeText\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": \"S\", \"bodyRule\": \"freeText\" },\r\n    { \"header\": \"Score\", \"className\": \"OLScore\", \"kind\": \"score\", \"allowsNumbering\": true, \"required\": false, \"structureCode\": null, \"bodyRule\": \"score\" }\r\n  ],\r\n  \"bodyRules\": {\r\n    \"config\": {\r\n      \"appliesTo\": [\"Config\"],\r\n      \"description\": \"Field lines of the form '- Field: value'. Indented continuation lines are allowed only under Description, Attachments and Strumming Patterns.\",\r\n      \"entryPattern\": \"^\\\\s*-\\\\s*(<known field>)\\\\s*:(.*)$\"\r\n    },\r\n    \"lyric\": {\r\n      \"appliesTo\": [\"Verse\", \"Chorus\", \"Pre-Chorus\", \"Post-Chorus\", \"Bridge\", \"Refrain\", \"Tag\", \"Note\", \"Final-Chorus\"],\r\n      \"description\": \"Free lyric text. Only two checks: every '[' must open a valid chord annotation and close on the same line, and a bare ']' is an error. Leading and interior '|' bar markers are allowed. An indented line under a lyric line reads as its translation line.\"\r\n    },\r\n    \"progression\": {\r\n      \"appliesTo\": [\"Instrumental\", \"Interlude\"],\r\n      \"description\": \"The whole body is joined into one chord progression. It may open with a single {c: ...} cue; everything after that must be bar tokens, chord symbols and (Nx) repeat suffixes. No lyric text.\"\r\n    },\r\n    \"mixed\": {\r\n      \"appliesTo\": [\"Intro\", \"Outro\", \"Turnaround\"],\r\n      \"description\": \"Each line is classified on its own. A line reads as a progression when it contains a '|' AND at least one whole-token chord symbol, or when it starts with '{p:' or '{c:'; every other line reads as a lyric line.\",\r\n      \"caution\": \"A lyric line that uses '|' separators and also contains a standalone chord-looking word (e.g. '| Hello | D |') is classified as a progression and its words are flagged as invalid tokens. Attach chords as [D] annotations instead.\"\r\n    },\r\n    \"freeText\": {\r\n      \"appliesTo\": [\"Breakdown\", \"Vamp\", \"Solo\"],\r\n      \"description\": \"Not validated. Spoken cues, ad-lib directions, arrangement notes.\"\r\n    },\r\n    \"score\": {\r\n      \"appliesTo\": [\"Score\"],\r\n      \"description\": \"Sheet music: one tune in ABC notation. Key, time and tempo come from the Config unless K:, M: or Q: lines set them. Chord symbols are quoted, as \\\"Am\\\"; [G] is a note. Words go in w: lines. Every bar must fill its time signature, but for a pickup and bars beside a repeat sign, and every word needs a note. Never part of Structure.\"\r\n    }\r\n  },\r\n  \"score\": {\r\n    \"notation\": \"ABC 2.1\",\r\n    \"reference\": \"https://abcnotation.com/wiki/abc:standard:v2.1\",\r\n    \"fromConfig\": { \"K\": \"Key\", \"M\": \"Time\", \"Q\": \"Tempo\" },\r\n    \"defaultNoteLength\": \"L: is 1/8 unless set, or 1/16 in a time shorter than 3/4.\",\r\n    \"tempo\": \"Config Tempo counts the lower number of the time: 70bpm in 6/8 is Q:1/8=70.\",\r\n    \"lineFields\": [\"A\", \"B\", \"C\", \"D\", \"F\", \"G\", \"H\", \"I\", \"K\", \"L\", \"M\", \"N\", \"O\", \"P\", \"Q\", \"R\", \"S\", \"T\", \"U\", \"V\", \"W\", \"X\", \"Z\", \"r\", \"s\", \"w\"],\r\n    \"inlineFields\": [\"I\", \"K\", \"L\", \"M\", \"P\", \"Q\", \"V\", \"r\"],\r\n    \"words\": {\r\n      \"-\": \"splits a word over two notes\",\r\n      \"_\": \"holds the word for one more note\",\r\n      \"*\": \"leaves a note without a word\",\r\n      \"~\": \"keeps two words on one note\",\r\n      \"|\": \"moves on to the next bar\"\r\n    },\r\n    \"decorations\": {\r\n      \"form\": \"!name! before a note\",\r\n      \"shorthand\": [\".\", \"~\", \"u\", \"v\", \"H\", \"J\", \"L\", \"M\", \"O\", \"P\", \"R\", \"S\", \"T\", \"t\"],\r\n      \"names\": [\r\n        \"trill\", \"trillh\", \"lowermordent\", \"uppermordent\", \"mordent\", \"pralltriller\", \"accent\",\r\n        \"fermata\", \"invertedfermata\", \"tenuto\", \"0\", \"1\", \"2\", \"3\", \"4\", \"5\", \"+\", \"wedge\", \"open\",\r\n        \"thumb\", \"snap\", \"turn\", \"roll\", \"breath\", \"shortphrase\", \"mediumphrase\", \"longphrase\",\r\n        \"segno\", \"coda\", \"D.S.\", \"D.C.\", \"fine\", \"beambr1\", \"beambr2\", \"slide\", \"marcato\", \"upbow\",\r\n        \"downbow\", \"/\", \"//\", \"///\", \"////\", \"trem1\", \"trem2\", \"trem3\", \"trem4\", \"turnx\",\r\n        \"invertedturn\", \"invertedturnx\", \"trill(\", \"trill)\", \"arpeggio\", \"xstem\", \"mark\",\r\n        \"umarcato\", \"style=normal\", \"style=harmonic\", \"style=rhythm\", \"style=x\", \"style=triangle\",\r\n        \"D.C.alcoda\", \"D.C.alfine\", \"D.S.alcoda\", \"D.S.alfine\", \"dacapo\", \"dacoda\", \"editorial\",\r\n        \"courtesy\", \"p\", \"pp\", \"f\", \"ff\", \"mf\", \"mp\", \"ppp\", \"pppp\", \"fff\", \"ffff\", \"sfz\",\r\n        \"crescendo(\", \"crescendo)\", \"diminuendo(\", \"diminuendo)\", \"glissando(\", \"glissando)\", \"~(\",\r\n        \"~)\", \"<\", \">\", \"tr\", \"plus\", \"emphasis\", \"^\", \"<(\", \"<)\", \">(\", \">)\"\r\n      ]\r\n    }\r\n  },\r\n  \"inline\": {\r\n    \"chordSymbol\": {\r\n      \"source\": \"[A-G](?:#|b)?(?:(?:maj|min|m|dim|aug)(?:2|4|5|6|7|9|11|13)?|sus(?:2|4)?|(?:add|no|omit)(?:2|4|5|6|7|9|11|13)|(?:2|4|5|6|7|9|11|13))?(?:\\\\/[A-G](?:#|b)?)?\",\r\n      \"parts\": {\r\n        \"root\": \"[A-G] with an optional # or b.\",\r\n        \"decoration\": \"At most ONE of: a quality (maj, min, m, dim, aug) with an optional extension; sus / sus2 / sus4; add|no|omit + extension; or a bare extension.\",\r\n        \"extensions\": [\"2\", \"4\", \"5\", \"6\", \"7\", \"9\", \"11\", \"13\"],\r\n        \"slashBass\": \"Optional /<root>, e.g. D/F#.\"\r\n      },\r\n      \"valid\": [\"C\", \"Am\", \"Bm7\", \"Em7\", \"Cadd9\", \"Gsus4\", \"Cmaj7\", \"D/F#\", \"F#m\", \"Bb\", \"Ebm\", \"A/C#\"],\r\n      \"invalid\": [\r\n        \"C7sus4 - only one decoration group is allowed\",\r\n        \"Cm7b5 - no altered-fifth suffix\",\r\n        \"H - the root must be A-G\",\r\n        \"Gadd - add/no/omit require an extension\"\r\n      ]\r\n    },\r\n    \"chordAnnotation\": {\r\n      \"pattern\": \"^\\\\[<chordSymbol>\\\\]$\",\r\n      \"usage\": \"Inline in a lyric line, immediately before the syllable the chord lands on.\"\r\n    },\r\n    \"barTokens\": [\"||:\", \"|:\", \":||\", \":|\", \"|\"],\r\n    \"repeatSuffix\": {\r\n      \"pattern\": \"^\\\\([1-9]\\\\d*x\\\\)\",\r\n      \"examples\": [\"(2x)\", \"(4x)\", \"(12x)\"],\r\n      \"rejected\": [\"(02x)\", \"( 2x)\", \"(2x )\", \"(x2)\", \"(2X)\"],\r\n      \"scope\": \"Progression lines only. Inside a Structure value the compact form x2 is used instead.\"\r\n    },\r\n    \"directives\": {\r\n      \"strummingPattern\": {\r\n        \"pattern\": \"^\\\\{p:\\\\s*#[1-9]\\\\d*\\\\s*\\\\}\",\r\n        \"example\": \"{p: #2}\",\r\n        \"meaning\": \"Play this section with the Nth pattern from the Config Strumming Patterns list (1-based, in listed order).\",\r\n        \"allowedIn\": [\"Intro\", \"Outro\", \"Turnaround\"]\r\n      },\r\n      \"cue\": {\r\n        \"pattern\": \"^\\\\{c:\\\\s*[A-Za-z0-9 +\\\\-\\\\/#]+\\\\s*\\\\}\",\r\n        \"example\": \"{c: Piano + Pads }\",\r\n        \"meaning\": \"An arrangement cue for the section.\",\r\n        \"allowedIn\": [\"Intro\", \"Outro\", \"Turnaround\", \"Instrumental\", \"Interlude\"],\r\n        \"characterSet\": \"Letters, digits, space, +, -, / and # only.\"\r\n      },\r\n      \"position\": \"A directive must be the first token of its line (mixed sections) or of the body (Instrumental / Interlude).\"\r\n    },\r\n    \"markdown\": {\r\n      \"supported\": [\"**bold**\", \"*italic*\", \"<font color=\\\"#0f766e\\\">colored</font>\"],\r\n      \"note\": \"Inline Markdown renders inside fence bodies and does not interfere with chord alignment.\"\r\n    },\r\n    \"translationLine\": {\r\n      \"form\": \"An indented line directly under a lyric line.\",\r\n      \"note\": \"Renders paired with the line above it, and may omit chord annotations.\"\r\n    }\r\n  },\r\n  \"config\": {\r\n    \"fields\": [\"Title\", \"Subtitle\", \"Description\", \"Artist\", \"Copyright\", \"Locales\", \"Key\", \"Tempo\", \"Time\", \"Theme\", \"Structure\", \"Score Notation\", \"Genre\", \"Style\", \"Keywords\", \"Year\", \"Melody\", \"Version\", \"Attachments\", \"Strumming Patterns\"],\r\n    \"required\": [\"Title\", \"Structure\"],\r\n    \"multiline\": [\"Description\", \"Attachments\", \"Strumming Patterns\"],\r\n    \"aliases\": { \"Strumming Pattern\": \"Strumming Patterns\" },\r\n    \"enums\": {\r\n      \"Key\": [\"C\", \"Db\", \"D\", \"Eb\", \"E\", \"F\", \"F#\", \"Gb\", \"G\", \"Ab\", \"A\", \"Bb\", \"B\", \"Am\", \"Bbm\", \"Bm\", \"Cm\", \"C#m\", \"Dm\", \"D#m\", \"Ebm\", \"Em\", \"Fm\", \"F#m\", \"Gm\", \"G#m\"],\r\n      \"Time\": [\"4/4\", \"2/2\", \"2/4\", \"3/4\", \"3/8\", \"6/8\", \"9/8\", \"12/8\"]\r\n    },\r\n    \"patterns\": { \"Tempo\": \"^[1-9]\\\\d*bpm$\", \"Year\": \"^[1-9]\\\\d{3}$\", \"Version\": \"^(?:0|[1-9]\\\\d*)(?:\\\\.(?:0|[1-9]\\\\d*))*$\" },\r\n    \"locales\": {\r\n      \"separator\": \",\",\r\n      \"caseInsensitiveMatch\": false,\r\n      \"duplicatesRejected\": true,\r\n      \"note\": \"A closed value set - the Windows LCID tag list, written as listed. A tag outside it is an error, and so is a listed tag in another case (en-us for en-US): its message names the listed form.\",\r\n      \"values\": [\r\n        \"arc\", \"af-ZA\", \"am-ET\", \"ar-AE\", \"ar-BH\", \"ar-DZ\", \"ar-EG\", \"ar-IQ\",\r\n        \"ar-JO\", \"ar-KW\", \"ar-LB\", \"ar-LY\", \"ar-MA\", \"arn-CL\", \"ar-OM\", \"ar-QA\",\r\n        \"ar-SA\", \"ar-SD\", \"ar-SY\", \"ar-TN\", \"ar-YE\", \"as-IN\", \"az-az\", \"az-Cyrl-AZ\",\r\n        \"az-Latn-AZ\", \"ba-RU\", \"be-BY\", \"bg-BG\", \"bn-BD\", \"bn-IN\", \"bo-CN\", \"br-FR\",\r\n        \"bs-Cyrl-BA\", \"bs-Latn-BA\", \"ca-ES\", \"co-FR\", \"cs-CZ\", \"cy-GB\", \"da-DK\", \"de-AT\",\r\n        \"de-CH\", \"de-DE\", \"de-LI\", \"de-LU\", \"dsb-DE\", \"dv-MV\", \"el-CY\", \"el-GR\",\r\n        \"en-029\", \"en-AU\", \"en-BZ\", \"en-CA\", \"en-cb\", \"en-GB\", \"en-IE\", \"en-IN\",\r\n        \"en-JM\", \"en-MT\", \"en-MY\", \"en-NZ\", \"en-PH\", \"en-SG\", \"en-TT\", \"en-US\",\r\n        \"en-ZA\", \"en-ZW\", \"es-AR\", \"es-BO\", \"es-CL\", \"es-CO\", \"es-CR\", \"es-DO\",\r\n        \"es-EC\", \"es-ES\", \"es-GT\", \"es-HN\", \"es-MX\", \"es-NI\", \"es-PA\", \"es-PE\",\r\n        \"es-PR\", \"es-PY\", \"es-SV\", \"es-US\", \"es-UY\", \"es-VE\", \"et-EE\", \"eu-ES\",\r\n        \"fa-IR\", \"fi-FI\", \"fil-PH\", \"fo-FO\", \"fr-BE\", \"fr-CA\", \"fr-CH\", \"fr-FR\",\r\n        \"fr-LU\", \"fr-MC\", \"fy-NL\", \"ga-IE\", \"gd-GB\", \"gd-ie\", \"gl-ES\", \"gsw-FR\",\r\n        \"gu-IN\", \"ha-Latn-NG\", \"he-IL\", \"hi-IN\", \"hr-BA\", \"hr-HR\", \"hsb-DE\", \"hu-HU\",\r\n        \"hy-AM\", \"id-ID\", \"ig-NG\", \"ii-CN\", \"in-ID\", \"is-IS\", \"it-CH\", \"it-IT\",\r\n        \"iu-Cans-CA\", \"iu-Latn-CA\", \"iw-IL\", \"ja-JP\", \"ka-GE\", \"kk-KZ\", \"kl-GL\", \"km-KH\",\r\n        \"kn-IN\", \"kok-IN\", \"ko-KR\", \"ky-KG\", \"lb-LU\", \"lo-LA\", \"lt-LT\", \"lv-LV\",\r\n        \"mi-NZ\", \"mk-MK\", \"ml-IN\", \"mn-MN\", \"mn-Mong-CN\", \"moh-CA\", \"mr-IN\", \"ms-BN\",\r\n        \"ms-MY\", \"mt-MT\", \"nb-NO\", \"ne-NP\", \"nl-BE\", \"nl-NL\", \"nn-NO\", \"no-no\",\r\n        \"nso-ZA\", \"oc-FR\", \"or-IN\", \"pa-IN\", \"pl-PL\", \"prs-AF\", \"ps-AF\", \"pt-BR\",\r\n        \"pt-PT\", \"qut-GT\", \"quz-BO\", \"quz-EC\", \"quz-PE\", \"rm-CH\", \"ro-mo\", \"ro-RO\",\r\n        \"ru-mo\", \"ru-RU\", \"rw-RW\", \"sah-RU\", \"sa-IN\", \"se-FI\", \"se-NO\", \"se-SE\",\r\n        \"si-LK\", \"sk-SK\", \"sl-SI\", \"sma-NO\", \"sma-SE\", \"smj-NO\", \"smj-SE\", \"smn-FI\",\r\n        \"sms-FI\", \"sq-AL\", \"sr-BA\", \"sr-CS\", \"sr-Cyrl-BA\", \"sr-Cyrl-CS\", \"sr-Cyrl-ME\", \"sr-Cyrl-RS\",\r\n        \"sr-Latn-BA\", \"sr-Latn-CS\", \"sr-Latn-ME\", \"sr-Latn-RS\", \"sr-ME\", \"sr-RS\", \"sr-sp\", \"sv-FI\",\r\n        \"sv-SE\", \"sw-KE\", \"syr-SY\", \"ta-IN\", \"te-IN\", \"tg-Cyrl-TJ\", \"th-TH\", \"tk-TM\",\r\n        \"tlh-QS\", \"tn-ZA\", \"tr-TR\", \"tt-RU\", \"tzm-Latn-DZ\", \"ug-CN\", \"uk-UA\", \"ur-PK\",\r\n        \"uz-Cyrl-UZ\", \"uz-Latn-UZ\", \"uz-uz\", \"vi-VN\", \"wo-SN\", \"xh-ZA\", \"yo-NG\", \"zh-CN\",\r\n        \"zh-HK\", \"zh-MO\", \"zh-SG\", \"zh-TW\", \"zu-ZA\"\r\n      ]\r\n    },\r\n    \"scoreNotation\": {\r\n      \"separator\": \",\",\r\n      \"duplicatesRejected\": true,\r\n      \"example\": \"Score 1, Score 2\",\r\n      \"note\": \"The Score sections the song shows, in that order; each must be declared. Without the field it shows none.\"\r\n    },\r\n    \"attachments\": {\r\n      \"valueForms\": [\"<scheme>://<url>\", \"[label](<scheme>://<url>)\"],\r\n      \"pattern\": \"^(?:(?:[A-Za-z][A-Za-z0-9+.-]*:\\\\/\\\\/\\\\S[^\\\\r\\\\n]*)|\\\\[[^\\\\]\\\\r\\\\n]+\\\\]\\\\((?:[A-Za-z][A-Za-z0-9+.-]*:\\\\/\\\\/\\\\S[^\\\\r\\\\n)]*)\\\\))$\",\r\n      \"detectedTypes\": [\"youtube\", \"audio\", \"video\", \"pdf\", \"image\", \"other\"],\r\n      \"note\": \"One attachment per line; further attachments go on indented continuation lines.\"\r\n    },\r\n    \"strummingPatterns\": {\r\n      \"stepCharacters\": [\"d\", \"D\", \"v\", \"V\", \"u\", \"U\", \"^\", \"x\", \"X\", \"1\", \"*\", \"+\", \"-\", \"_\", \".\", \"0\"],\r\n      \"separators\": [\"|\", \" \", \"\\t\"],\r\n      \"example\": \"d--u-- | d-u---\",\r\n      \"note\": \"One pattern per indented line under the field. A // comment line above a pattern becomes its label in the preview. Patterns are numbered from 1 in listed order and referenced by {p: #N}.\"\r\n    }\r\n  },\r\n  \"structure\": {\r\n    \"purpose\": \"The Config Structure field is the performance order of the song, written as one compact token string.\",\r\n    \"syntaxExample\": \"IV1x2CV1V2CO\",\r\n    \"codes\": [\r\n      { \"code\": \"I\", \"header\": \"Intro\", \"allowsNumbering\": false },\r\n      { \"code\": \"V\", \"header\": \"Verse\", \"allowsNumbering\": true },\r\n      { \"code\": \"N\", \"header\": \"Note\", \"allowsNumbering\": true },\r\n      { \"code\": \"P\", \"header\": \"Pre-Chorus\", \"allowsNumbering\": true },\r\n      { \"code\": \"C\", \"header\": \"Chorus\", \"allowsNumbering\": true },\r\n      { \"code\": \"X\", \"header\": \"Post-Chorus\", \"allowsNumbering\": true },\r\n      { \"code\": \"F\", \"header\": \"Final-Chorus\", \"allowsNumbering\": false },\r\n      { \"code\": \"B\", \"header\": \"Bridge\", \"allowsNumbering\": true },\r\n      { \"code\": \"IS\", \"header\": \"Instrumental\", \"allowsNumbering\": true },\r\n      { \"code\": \"L\", \"header\": \"Interlude\", \"allowsNumbering\": true },\r\n      { \"code\": \"D\", \"header\": \"Breakdown\", \"allowsNumbering\": true },\r\n      { \"code\": \"R\", \"header\": \"Refrain\", \"allowsNumbering\": true },\r\n      { \"code\": \"T\", \"header\": \"Tag\", \"allowsNumbering\": true },\r\n      { \"code\": \"TU\", \"header\": \"Turnaround\", \"allowsNumbering\": true },\r\n      { \"code\": \"A\", \"header\": \"Vamp\", \"allowsNumbering\": false },\r\n      { \"code\": \"S\", \"header\": \"Solo\", \"allowsNumbering\": true },\r\n      { \"code\": \"O\", \"header\": \"Outro\", \"allowsNumbering\": false }\r\n    ],\r\n    \"matching\": \"Codes are matched longest-first, so IS reads as Instrumental, never Intro + Solo.\",\r\n    \"index\": { \"pattern\": \"[1-9]\\\\d*\", \"note\": \"Written immediately after the code (V1), and only for a section that allows numbering.\" },\r\n    \"repeat\": { \"pattern\": \"x[1-9]\\\\d*\", \"note\": \"Written after the code and index (V1x2 = play Verse 1 twice). The order is the reverse of the (2x) used in a progression body.\" },\r\n    \"rules\": [\r\n      \"No whitespace or separators anywhere in the value.\",\r\n      \"Every token must name a part the document actually declares as a fence.\",\r\n      \"A Score has no code and can never be named.\",\r\n      \"The same part may not appear twice in a row; raise the previous token's repeat count instead.\"\r\n    ]\r\n  },\r\n  \"diagnostics\": [\r\n    { \"message\": \"Use ol:Config. Lowercase ol:config is not supported.\", \"cause\": \"The header spelled in lowercase.\", \"fix\": \"Config\" },\r\n    { \"message\": \"Config fences cannot be numbered or suffixed.\", \"cause\": \"ol:Config 1 or similar.\" },\r\n    { \"message\": \"<Header> fences cannot be numbered.\", \"cause\": \"An index on Intro, Outro, Vamp, Final-Chorus or Config.\" },\r\n    { \"message\": \"Section indexes must start at 1.\", \"cause\": \"A zero or zero-padded index, e.g. ol:Verse 01.\" },\r\n    { \"message\": \"Unsupported ol part. Use Config, Intro, Instrumental, Interlude, Turnaround, lyric sections, Breakdown, Vamp, Solo, or Score.\", \"cause\": \"An unknown fence header.\" },\r\n    { \"message\": \"Unsupported ol part. Did you mean ol:<Header>?\", \"cause\": \"An unknown header close to a known one (a letter or two off, or only case, spaces or hyphens apart).\", \"fix\": \"<Header>\" },\r\n    { \"message\": \"Duplicate ol part. <partName> is already declared on line N.\", \"cause\": \"The same part name declared twice.\" },\r\n    { \"message\": \"Unclosed ol fence.\", \"cause\": \"A missing closing fence line.\" },\r\n    { \"message\": \"Missing required ol part. Add ol:Config.\", \"cause\": \"No Config fence in the document.\" },\r\n    { \"message\": \"Invalid config entry. Use - Field: value.\", \"cause\": \"A '-' line with no 'Field:', such as '- Genre'.\" },\r\n    { \"message\": \"Unsupported config field. Use ...\", \"cause\": \"A '- Field: value' entry whose field is not a Config field nor close to one, such as '- Colour: red'. The message lists them all.\" },\r\n    { \"message\": \"Unsupported config field. Did you mean <Field>?\", \"cause\": \"An unknown field close to a known one (a letter or two off, or only case, spaces or hyphens apart), such as '- title:' or '- Strucure:'. Never a field the Config already declares, nor one an earlier misspelt name was pointed at.\", \"fix\": \"<Field>\" },\r\n    { \"message\": \"Config continuation lines must follow a Description, Attachments, or Strumming Patterns entry.\", \"cause\": \"A line that is not a '- Field:' entry, indented or not, after a single-line field.\" },\r\n    { \"message\": \"Duplicate config field. <Field> is already declared on line N.\", \"cause\": \"A Config field written twice.\" },\r\n    { \"message\": \"<Field> must provide a value on the same line.\", \"cause\": \"A single-line field left empty with its value on the next line.\" },\r\n    { \"message\": \"<Field> must be one of: ...\", \"cause\": \"A Key or Time value outside its enum.\", \"fix\": \": <value>, when only case, spaces or a sharp/flat sign set it apart from one (not a Key ending in a capital M)\" },\r\n    { \"message\": \"Tempo must be a whole number of beats per minute then bpm, such as 76bpm.\", \"cause\": \"Tempo written as '70 bpm', '70', or '0bpm'.\", \"fix\": \": <n>bpm, unless the count is 0 or has a fraction\" },\r\n    { \"message\": \"Year must be a four-digit year, such as 2024.\", \"cause\": \"Year written as '24', '2023-2024', or with other-script digits.\" },\r\n    { \"message\": \"Version must be a number or dotted numbers, such as 1 or 2.3.4.\", \"cause\": \"Version written as 'v1.2', '1.', '1.02', or '1.0-beta'.\", \"fix\": \": <version>, when only a leading v is wrong\" },\r\n    { \"message\": \"Missing required config fields: ...\", \"cause\": \"Title or Structure is absent from Config.\" },\r\n    { \"message\": \"Locales must be a comma-separated list of locales with no empty entry.\", \"cause\": \"A trailing comma or an empty slot.\" },\r\n    { \"message\": \"Duplicate locale. <tag> is already listed.\", \"cause\": \"The same locale tag listed twice.\" },\r\n    { \"message\": \"Unsupported locale. Use <tag> instead of <typed>.\", \"cause\": \"A listed tag in another case, such as en-us.\", \"fix\": \"<tag>\" },\r\n    { \"message\": \"Unsupported locale. <typed> is not a supported locale such as en-US or km-KH.\", \"cause\": \"A tag outside the closed set.\" },\r\n    { \"message\": \"Score Notation must be a comma-separated list of scores with no empty entry.\", \"cause\": \"A trailing comma or an empty slot.\" },\r\n    { \"message\": \"Score Notation references undeclared ol part. <score> is not declared.\", \"cause\": \"A score with no matching fence; every such entry is marked.\" },\r\n    { \"message\": \"Score Notation can only list Score sections. Did you mean <score>?\", \"cause\": \"An entry close to a score of the song that the list does not have yet, such as score1.\", \"fix\": \"<score>\" },\r\n    { \"message\": \"Score Notation can only list Score sections, such as Score 1.\", \"cause\": \"Any other entry, a section that is no score included.\" },\r\n    { \"message\": \"Duplicate score. <score> is already listed.\", \"cause\": \"The same score listed twice.\" },\r\n    { \"message\": \"Attachments must use a protocol-based URL such as http://, https://, file:///, ftp://, ftps://, or a Markdown link whose target is such a URL. Spaces inside the URL are allowed.\", \"cause\": \"An Attachments value that is neither a scheme:// URL nor a Markdown link to one, such as demo.mp3.\" },\r\n    { \"message\": \"Attachments continuation lines must start with spaces or tabs and contain a protocol-based URL such as http://, https://, file:///, ftp://, ftps://, or a Markdown link that points to one. Spaces inside the URL are allowed.\", \"cause\": \"A line under Attachments that is not indented, or holds no such URL.\" },\r\n    { \"message\": \"Strumming Patterns must use only d, D, v, V, u, U, ^, x, X, 1, *, +, -, _, ., 0, bar separators (|), and spaces or tabs.\", \"cause\": \"Any other character inside a pattern.\" },\r\n    { \"message\": \"Strumming Patterns continuation lines must start with spaces or tabs and use only d, D, v, V, u, U, ^, x, X, 1, *, +, -, _, ., 0, bar separators (|), and spaces or tabs.\", \"cause\": \"A line under Strumming Patterns that is not indented, or holds any other character.\" },\r\n    { \"message\": \"Structure must use compact codes like IV1x2CV1V2CO.\", \"cause\": \"Whitespace inside the Structure value.\" },\r\n    { \"message\": \"Unknown structure code. Use ...\", \"cause\": \"A letter that is not a structure code.\" },\r\n    { \"message\": \"<Header> cannot be numbered in Structure.\", \"cause\": \"An index on a code whose section is unnumbered.\" },\r\n    { \"message\": \"Repeat suffix must use compact format x2.\", \"cause\": \"'x' written without a count in Structure.\" },\r\n    { \"message\": \"Repeat counts must start at 1.\", \"cause\": \"x0 or x02 in Structure.\" },\r\n    { \"message\": \"Structure cannot place <part> twice in a row. Increase the previous token's repeat count instead.\", \"cause\": \"CC instead of Cx2.\" },\r\n    { \"message\": \"Structure references undeclared ol part. <part> is not declared.\", \"cause\": \"A Structure token with no matching fence; every such token is marked.\" },\r\n    { \"message\": \"Score cannot be used in Structure. Sheet music is not a step of the song.\", \"cause\": \"'Score' or 'Score 1' in the Structure value.\" },\r\n    { \"message\": \"Unclosed chord annotation.\", \"cause\": \"A '[' with no ']' on the same line.\" },\r\n    { \"message\": \"Invalid chord annotation.\", \"cause\": \"A bracketed token that is not a chord symbol and is not close to one, such as [Hmm].\" },\r\n    { \"message\": \"Invalid chord annotation. Try [<chord>].\", \"cause\": \"A bracketed token close to a chord symbol; the suggestion is that chord.\", \"fix\": \"[<chord>]\" },\r\n    { \"message\": \"Unexpected closing bracket in lyric line.\", \"cause\": \"A ']' with no opening '['.\" },\r\n    { \"message\": \"Invalid <section> token \\\"<token>\\\". Try <chord>.\", \"cause\": \"A progression word that is nearly a chord: bracketed ([G]), lowercase (em) or German B (Hm).\", \"fix\": \"<chord>\" },\r\n    { \"message\": \"Invalid <section> token \\\"<token>\\\". Use chords, | bars and (2x) repeats.\", \"cause\": \"Any other word in a progression that is neither a chord, a bar token, nor a repeat suffix.\" },\r\n    { \"message\": \"Invalid <section> directive. Expected {c: Piano + Pads }.\", \"cause\": \"A malformed directive opening an Instrumental / Interlude body.\" },\r\n    { \"message\": \"Invalid <section> directive. Expected {p: #3} or {c: Piano + Pads }.\", \"cause\": \"A malformed directive on a mixed-section progression line.\" },\r\n    { \"message\": \"Repeat suffix must use exact format (2x).\", \"cause\": \"A repeat-looking token such as (2 x) or (2X).\", \"fix\": \"(<n>x), unless the count is wrong\" },\r\n    { \"message\": \"Unclosed repeat suffix.\", \"cause\": \"A '(' with no ')' in a progression.\" },\r\n    { \"message\": \"This line is not music. Start a line of words with w:.\", \"cause\": \"A line of words without its 'w:'.\" },\r\n    { \"message\": \"\\\"<text>\\\" is not a note. Chord symbols go in quotes, such as \\\"Am\\\"; a line of words starts with w:.\", \"cause\": \"Letters that are no notation in a line of music, such as a bare Dm7.\" },\r\n    { \"message\": \"A chord symbol needs a closing quote, such as \\\"Am\\\".\", \"cause\": \"A quote with no partner on its line.\" },\r\n    { \"message\": \"A length goes right after its note, such as G2.\", \"cause\": \"A number or slash on its own, as in 'G 2'.\" },\r\n    { \"message\": \"This <bracket> closes nothing.\", \"cause\": \"A ']' or '}' with nothing open.\" },\r\n    { \"message\": \"Unknown character \\\"<character>\\\" in a line of music.\", \"cause\": \"Any other character ABC has no use for.\" },\r\n    { \"message\": \"Invisible character U+<code> in a line of music. Remove it.\", \"cause\": \"A zero-width character among the notes. It is fine in a w: line.\", \"fix\": \"\" },\r\n    { \"message\": \"Unknown decoration \\\"<name>\\\".\", \"cause\": \"A !name! that is not listed under score.decorations.\" },\r\n    { \"message\": \"Notes struck together need a closing bracket, such as [CEG].\", \"cause\": \"A '[' with no ']'.\" },\r\n    { \"message\": \"Grace notes need a closing brace, such as {ga}.\", \"cause\": \"A '{' with no '}'.\" },\r\n    { \"message\": \"Only notes can stand between { and }.\", \"cause\": \"Anything else among the grace notes.\" },\r\n    { \"message\": \"Write a tuplet as (3, (3:2 or (3:2:4.\", \"cause\": \"A tuplet with a number missing, such as '(3:'.\" },\r\n    { \"message\": \"A tuplet cannot start inside another one.\", \"cause\": \"A '(3' before the last one has its notes.\" },\r\n    { \"message\": \"A slur ends right after a note, such as (AB).\", \"cause\": \"A ')' with no note in front of it.\" },\r\n    { \"message\": \"A tie goes right after a note, such as A2-A.\", \"cause\": \"A '-' with no note in front of it.\" },\r\n    { \"message\": \"<sign> goes between two notes, such as A<sign>B.\", \"cause\": \"A '>' or '<' with no note in front of it.\" },\r\n    { \"message\": \"No note follows <mark>, so it is not drawn.\", \"cause\": \"A chord symbol, text or decoration at the end of a line.\" },\r\n    { \"message\": \"No note follows these grace notes, so they are not drawn.\", \"cause\": \"Grace notes at the end of a line.\" },\r\n    { \"message\": \"<field> cannot come between <mark> and its note. Move it in front.\", \"cause\": \"A field after a chord symbol, as in '\\\"Am\\\"[K:G]A'.\" },\r\n    { \"message\": \"[<letter>:] cannot stand inside a line of music. Give it a line of its own.\", \"cause\": \"A field that needs its own line, such as [w:la].\" },\r\n    { \"message\": \"<letter>: lines are not supported in a score.\", \"cause\": \"An E:, m: or +: line.\" },\r\n    { \"message\": \"K: must be a key, such as G, F#m or D dorian.\", \"cause\": \"A K: value that names no key or clef.\" },\r\n    { \"message\": \"M: must be a time signature, such as 6/8, C or none.\", \"cause\": \"An M: value that is no time signature.\" },\r\n    { \"message\": \"L: must be a note length, such as 1/8.\", \"cause\": \"An L: value that is no fraction.\" },\r\n    { \"message\": \"Q: must be a tempo, such as 1/4=90.\", \"cause\": \"A Q: value that is no tempo.\" },\r\n    { \"message\": \"V: must name a voice, such as V:1 or V:RH.\", \"cause\": \"An empty V:.\" },\r\n    { \"message\": \"Voice <name> is not in %%score. Use <names>, or add it there.\", \"cause\": \"A voice the %%score line leaves out, so it would not be drawn.\" },\r\n    { \"message\": \"A score holds one tune. Put the next one in an ol:Score of its own.\", \"cause\": \"A second X: line, or one below the music.\" },\r\n    { \"message\": \"One note cannot last <length>. Tie shorter ones together, such as <notes>.\", \"cause\": \"A length no single note has, such as C5 in eighths.\", \"fix\": \"<notes>\" },\r\n    { \"message\": \"One note cannot last <length>. Tie shorter ones together.\", \"cause\": \"The same beside a '>' or '<', or for notes struck together that have lengths of their own.\" },\r\n    { \"message\": \"One rest cannot last <length>. Write shorter ones, such as <rests>.\", \"cause\": \"A length no single rest has.\", \"fix\": \"<rests>\" },\r\n    { \"message\": \"One rest cannot last <length>. Write shorter ones.\", \"cause\": \"The same beside a '>' or '<'.\" },\r\n    { \"message\": \"One <kind> cannot last <length>. Write a tuplet, such as (3CDE.\", \"cause\": \"A note or rest of a length only a tuplet gives, such as C/3.\" },\r\n    { \"message\": \"This bar is <length> too long for <time> time.\", \"cause\": \"Notes that last longer than the time signature allows.\" },\r\n    { \"message\": \"This bar is <length> too short for <time> time.\", \"cause\": \"Notes that do not fill the bar, where a bar has to be full.\" },\r\n    { \"message\": \"This syllable has no note above it.\", \"cause\": \"One syllable more than the line above has notes.\" },\r\n    { \"message\": \"These <n> syllables have no notes above them.\", \"cause\": \"Several syllables more than the line above has notes.\" },\r\n    { \"message\": \"Words need a line of music above them.\", \"cause\": \"A w: line before any music.\" }\r\n  ]\r\n}\r\n````\r\n\r\n### 8.2 Song schema (JSON Schema draft 2020-12)\r\n\r\nA song as a structured object — `config` plus ordered `sections`. Validate\r\nagainst this before serializing to notation, and every rule of §1–§5 that a\r\nschema can carry is enforced for you.\r\n\r\n```json\r\n{\r\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\r\n  \"$id\": \"https://open-lyric.org/schema/song.schema.json\",\r\n  \"title\": \"Open Lyric song\",\r\n  \"description\": \"A song as a structured object, serializable to Open Lyric notation.\",\r\n  \"type\": \"object\",\r\n  \"required\": [\"config\", \"sections\"],\r\n  \"additionalProperties\": false,\r\n  \"properties\": {\r\n    \"config\": { \"$ref\": \"#/$defs/config\" },\r\n    \"sections\": {\r\n      \"type\": \"array\",\r\n      \"minItems\": 1,\r\n      \"items\": { \"$ref\": \"#/$defs/section\" },\r\n      \"description\": \"The fences of the document, in written order. Part names must be unique.\"\r\n    }\r\n  },\r\n  \"$defs\": {\r\n    \"chordSymbol\": {\r\n      \"type\": \"string\",\r\n      \"pattern\": \"^[A-G](?:#|b)?(?:(?:maj|min|m|dim|aug)(?:2|4|5|6|7|9|11|13)?|sus(?:2|4)?|(?:add|no|omit)(?:2|4|5|6|7|9|11|13)|(?:2|4|5|6|7|9|11|13))?(?:\\\\/[A-G](?:#|b)?)?$\",\r\n      \"examples\": [\"C\", \"Am\", \"Bm7\", \"Cadd9\", \"Gsus4\", \"Cmaj7\", \"D/F#\"]\r\n    },\r\n    \"sectionHeader\": {\r\n      \"type\": \"string\",\r\n      \"enum\": [\r\n        \"Intro\", \"Verse\", \"Pre-Chorus\", \"Chorus\", \"Post-Chorus\", \"Final-Chorus\",\r\n        \"Bridge\", \"Refrain\", \"Tag\", \"Note\", \"Instrumental\", \"Interlude\",\r\n        \"Turnaround\", \"Outro\", \"Breakdown\", \"Vamp\", \"Solo\", \"Score\"\r\n      ]\r\n    },\r\n    \"unnumberedHeader\": {\r\n      \"type\": \"string\",\r\n      \"enum\": [\"Intro\", \"Outro\", \"Vamp\", \"Final-Chorus\"]\r\n    },\r\n    \"localeTag\": {\r\n      \"type\": \"string\",\r\n      \"description\": \"One tag of the closed locale set enumerated in the grammar of section 8.1 under config.locales.values.\",\r\n      \"pattern\": \"^[A-Za-z]{2,4}(?:-[A-Za-z0-9]{2,8}){0,2}$\",\r\n      \"examples\": [\"en-US\", \"km-KH\", \"fr-FR\", \"zh-CN\"]\r\n    },\r\n    \"config\": {\r\n      \"type\": \"object\",\r\n      \"description\": \"The ol:Config fence.\",\r\n      \"required\": [\"Title\", \"Structure\"],\r\n      \"additionalProperties\": false,\r\n      \"properties\": {\r\n        \"Title\": { \"type\": \"string\", \"minLength\": 1 },\r\n        \"Subtitle\": { \"type\": \"string\" },\r\n        \"Description\": {\r\n          \"type\": \"array\",\r\n          \"items\": { \"type\": \"string\" },\r\n          \"description\": \"One entry per line; lines after the first are written indented.\"\r\n        },\r\n        \"Artist\": { \"type\": \"string\", \"minLength\": 1 },\r\n        \"Copyright\": { \"type\": \"string\", \"minLength\": 1 },\r\n        \"Locales\": {\r\n          \"type\": \"array\",\r\n          \"items\": { \"$ref\": \"#/$defs/localeTag\" },\r\n          \"uniqueItems\": true,\r\n          \"description\": \"Serialized as one comma-separated line.\"\r\n        },\r\n        \"Key\": {\r\n          \"type\": \"string\",\r\n          \"enum\": [\r\n            \"C\", \"Db\", \"D\", \"Eb\", \"E\", \"F\", \"F#\", \"Gb\", \"G\", \"Ab\", \"A\", \"Bb\", \"B\",\r\n            \"Am\", \"Bbm\", \"Bm\", \"Cm\", \"C#m\", \"Dm\", \"D#m\", \"Ebm\", \"Em\", \"Fm\", \"F#m\",\r\n            \"Gm\", \"G#m\"\r\n          ]\r\n        },\r\n        \"Tempo\": { \"type\": \"string\", \"pattern\": \"^[1-9]\\\\d*bpm$\", \"examples\": [\"68bpm\", \"120bpm\"] },\r\n        \"Time\": { \"type\": \"string\", \"enum\": [\"4/4\", \"2/2\", \"2/4\", \"3/4\", \"3/8\", \"6/8\", \"9/8\", \"12/8\"] },\r\n        \"Theme\": { \"type\": \"string\" },\r\n        \"Structure\": {\r\n          \"type\": \"string\",\r\n          \"pattern\": \"^(?:(?:IS|TU|[IVNPCXFBLDRTASO])(?:[1-9]\\\\d*)?(?:x[1-9]\\\\d*)?)+$\",\r\n          \"description\": \"Compact performance order. Codes are matched longest-first. Beyond this pattern: every token must name a declared section, no token may repeat the previous one, and only a numbered section may carry an index.\",\r\n          \"examples\": [\"IV1x2CV1V2CO\", \"IV1PCXV2CO\"]\r\n        },\r\n        \"Score Notation\": {\r\n          \"type\": \"array\",\r\n          \"items\": { \"type\": \"string\", \"pattern\": \"^Score(?: [1-9]\\\\d*)?$\" },\r\n          \"uniqueItems\": true,\r\n          \"description\": \"The Score sections the song shows, in that order. Serialized as one comma-separated line.\",\r\n          \"examples\": [[\"Score 1\", \"Score 2\"]]\r\n        },\r\n        \"Genre\": { \"type\": \"string\" },\r\n        \"Style\": { \"type\": \"string\" },\r\n        \"Keywords\": {\r\n          \"type\": \"array\",\r\n          \"items\": { \"type\": \"string\", \"pattern\": \"^[^,]+$\" },\r\n          \"description\": \"Serialized as one comma-separated line.\"\r\n        },\r\n        \"Year\": { \"type\": \"string\", \"pattern\": \"^[1-9]\\\\d{3}$\", \"examples\": [\"2024\"] },\r\n        \"Melody\": { \"type\": \"string\", \"description\": \"The tune the lyrics are sung to.\" },\r\n        \"Version\": {\r\n          \"anyOf\": [\r\n            { \"type\": \"string\", \"pattern\": \"^(?:0|[1-9]\\\\d*)(?:\\\\.(?:0|[1-9]\\\\d*))*$\" },\r\n            { \"type\": \"integer\", \"minimum\": 0 }\r\n          ],\r\n          \"examples\": [\"2.3.4\", 1]\r\n        },\r\n        \"Attachments\": {\r\n          \"type\": \"array\",\r\n          \"items\": {\r\n            \"type\": \"string\",\r\n            \"pattern\": \"^(?:(?:[A-Za-z][A-Za-z0-9+.-]*:\\\\/\\\\/\\\\S[^\\\\r\\\\n]*)|\\\\[[^\\\\]\\\\r\\\\n]+\\\\]\\\\((?:[A-Za-z][A-Za-z0-9+.-]*:\\\\/\\\\/\\\\S[^\\\\r\\\\n)]*)\\\\))$\"\r\n          },\r\n          \"description\": \"A bare URL or a Markdown link, one per line.\"\r\n        },\r\n        \"Strumming Patterns\": {\r\n          \"type\": \"array\",\r\n          \"description\": \"One pattern per line, in reference order: {p: #1} is the first entry.\",\r\n          \"items\": {\r\n            \"type\": \"object\",\r\n            \"required\": [\"pattern\"],\r\n            \"additionalProperties\": false,\r\n            \"properties\": {\r\n              \"label\": { \"type\": \"string\", \"description\": \"Written above the pattern as a // comment line.\" },\r\n              \"pattern\": {\r\n                \"type\": \"string\",\r\n                \"pattern\": \"^[dDvVuU^xX1*+_.0\\\\-| \\t]+$\",\r\n                \"examples\": [\"d--u-- | d-u---\"]\r\n              }\r\n            }\r\n          }\r\n        }\r\n      }\r\n    },\r\n    \"section\": {\r\n      \"type\": \"object\",\r\n      \"required\": [\"header\", \"lines\"],\r\n      \"additionalProperties\": false,\r\n      \"properties\": {\r\n        \"header\": { \"$ref\": \"#/$defs/sectionHeader\" },\r\n        \"index\": {\r\n          \"type\": \"integer\",\r\n          \"minimum\": 1,\r\n          \"description\": \"Appended to the header to form the part name ('Verse 2'). Only for a section that allows numbering.\"\r\n        },\r\n        \"lines\": {\r\n          \"type\": \"array\",\r\n          \"items\": { \"type\": \"string\" },\r\n          \"description\": \"The fence body, one entry per line. A '//' line is a comment. An indented line under a lyric line is its translation. A Score holds ABC notation.\"\r\n        }\r\n      },\r\n      \"allOf\": [\r\n        {\r\n          \"if\": { \"properties\": { \"header\": { \"$ref\": \"#/$defs/unnumberedHeader\" } }, \"required\": [\"header\"] },\r\n          \"then\": { \"not\": { \"required\": [\"index\"] } }\r\n        }\r\n      ]\r\n    }\r\n  }\r\n}\r\n```\r\n\r\n### 8.3 Rules a schema cannot carry\r\n\r\nValidate these yourself; they are cross-references, not shapes.\r\n\r\n1. Part names are unique across `sections`.\r\n2. Every `Structure` token names a section the document declares. A `Score` has\r\n   no code and is never named; `Score Notation` names the scores, and only ones\r\n   the document declares.\r\n3. No `Structure` token repeats the one before it — raise its repeat count.\r\n4. Only a numbered section may carry an index, in `Structure` as in a header.\r\n5. Body lines must satisfy the section's body rule (§2): lyric, progression,\r\n   mixed, free text, or score.\r\n6. `{p: #N}` must point at an existing `Strumming Patterns` entry.\r\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example10-commented-draft.ol.md?raw
+var example10_commented_draft_ol_default = "# Commented Draft Template\n\nUse this example to test draft comments with ignored `//` lines across config, intro, instrumental, lyric, bridge, note, and outro fences.\n\n```ol:Config\n// Draft template with comments in every fence type.\n- Title: Commented Draft Template\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: A\n- Tempo: 82bpm\n- Time: 4/4\n- Structure: IV1IS1CB1N1O\n- Score Notation: Score 1\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u---\n	// Lift on the chorus\n	ddu--- | d-u-u-\n```\n\n```ol:Intro\n// Pad only for the first pass.\n{p: #1 } | A | E/G# | F#m | D |\n```\n\n```ol:Verse 1\n// Draft this lyric later.\n[A]You are near when daylight fades\n[E/G#]You are near when courage shakes\n```\n\n```ol:Instrumental 1\n// Guitar echoes the chorus motif.\n{c: Gtr Solo } | A | E/G# | F#m | D | (2x)\n```\n\n```ol:Chorus\n// Keep the chorus short on purpose.\n|[A]You are here |[E/G#]You are faithful\n|[F#m]You are near |[D]You are kind\n```\n\n```ol:Bridge 1\n// Add a second line later if needed.\n|[D]All my questions |[E]find their rest in You\n```\n\n```ol:Note 1\n// Spoken over the pads before the outro.\nRest here a moment before the last refrain\n```\n\n```ol:Outro\n// Leave this instrumental while arranging.\n{c: Piano + pads } | A | E/G# | F#m | D |\n```\n\n```ol:Note 2\n// A rehearsal note, listed after the song.\nTry the bridge in half-time next rehearsal\nAsk the keys player for a softer pad\n```\n\n```ol:Score 1\n// Only the chorus is written out so far.\nL:1/8\n\"A\"E2 A2 c4 | \"E/G#\"B2 A2 G3 E |\nw: You are here, You are faith-ful,\n// Try the second half an octave lower for a low voice.\n\"F#m\"F2 A2 c4 | \"D\"d2 c2 A4 |] % the bridge is still to come\nw: You are near, You are kind.\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example11-twelve-eight-and-aliases.ol.md?raw
+var example11_twelve_eight_and_aliases_ol_default = "# Twelve-Eight Lanterns\n\nUse this example to test 12/8 time, the singular `Strumming Pattern` alias, and extended chord spellings.\n\n```ol:Config\n- Title: Twelve-Eight Lanterns\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: F#m\n- Tempo: 54bpm\n- Time: 12/8\n- Theme: Night prayer\n- Structure: IV1PCV2CB1FO\n- Score Notation: Score 1\n- Genre: Worship\n- Style: 12/8 Ballad\n- Strumming Pattern: d--u--d--u- | d-u-u-d-u-u\n```\n\n```ol:Intro\n// Count four big beats per bar\n| F#m | Emaj7 | Dadd9 | C#sus4 |\n```\n\n```ol:Verse 1\nLantern light is trembling, but Your promise stays\nMidnight keeps on breathing, but Your mercy stays\n```\n\n```ol:Pre-Chorus\n// Pull back to just keys\n[Dadd9]Even in the shadow, [Emaj7]You are leading me\n[F#m]Even in the silence, [C#sus4]You are speaking peace\n```\n\n```ol:Chorus\n|[F#m]Hold me through the midnight |[Emaj7]keep my heart awake\n|[Dadd9]Hold me through the midnight |[C#sus4]for Your mercy's sake\n```\n\n```ol:Verse 2\nEvery distant answer glows within Your word\nEvery hidden ember wakes when You are heard\n```\n\n```ol:Bridge 1\n|[Dadd9]Light upon light |[Emaj7]grace upon grace\n|[F#m]Song upon song |[C#sus4]face upon face\n```\n\n```ol:Final-Chorus\n// Up a whole step from F#m to G#m\n|[G#m]Hold me through the midnight |[F#maj7]keep my heart awake\n|[Eadd9]Hold me through the midnight |[D#sus4]for Your mercy's sake\n```\n\n```ol:Outro\nLantern light keeps burning while Your presence stays\n```\n\n```ol:Score 1\n// The chorus, four beats of three to a bar\nL:1/8\n\"F#m\"F2 G A2 B c3 A3 | \"Emaj7\"B2 A G2 F G6 |\nw: Hold me through the mid-night, keep my heart a-wake.\n\"Dadd9\"F2 G A2 B d3 c3 | \"C#sus4\"B2 A G2 A F6 |]\nw: Hold me through the mid-night for Your mer-cy's sake.\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example12-markdown-decorations.ol.md?raw
+var example12_markdown_decorations_ol_default = "# Markdown Decoration Demo\n\nUse this example to test inline markdown decoration such as bold, italic, and font color inside Open Lyric fences.\n\n```ol:Config\n- Title: Markdown Decoration Demo\n- Subtitle: Styling text inside Open Lyric fences\n- Description:\n	This draft shows **bold**, *italic*, and <font color=\"#0f766e\">color</font> text\n	inside fenced Open Lyric sections while chords still align with lyrics.\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: D\n- Tempo: 74bpm\n- Time: 4/4\n- Theme: Hope-filled worship\n- Structure: IV1CDO\n- Score Notation: Score 1\n- Genre: Worship\n- Style: Contemporary\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u---\n	// Lift on the chorus\n	ddu--- | d-u-u-\n```\n\n```ol:Intro\n| D | A/C# | Bm7 | G |\n```\n\n```ol:Verse 1\n[D]You turn the **darkest** night to [A/C#]*morning*\n[Bm7]You speak in <font color=\"#0f766e\">mercy</font> over [G]me\n```\n\n```ol:Chorus\n// **Not bold**, *not italic*: a comment shows verbatim\n|[D]Sing a **new** song, let the *whole* heart rise\n|[A/C#]Hold to the <font color=\"#2563eb\">promise</font> lighting up the skies\n|[Bm7]Grace is still unfolding, [G]grace is still alive\n```\n\n```ol:Breakdown\n// Read it, don't sing it\nSpeak this softly:\n**You are near**\n*You are faithful*\n<font color=\"#dc2626\">You never let us go</font>\n```\n\n```ol:Outro\n|[D]Stay with me in the *quiet* [G]light\n```\n\n```ol:Score 1\n// The chorus. Words under the notes have no decoration: there, * skips a note\nL:1/8\n\"D\"A2 AB A2 FG | A3 B A4 |\nw: Sing a new song, let the whole heart rise.\n\"A/C#\"E2 EF G2 E2 | AG FE E4 |\nw: Hold to the prom-ise light-ing up the skies.\n\"Bm7\"BA Bc d2 B2 | \"G\"BA GF D4 |]\nw: Grace is still un-fold-ing, grace is still a-live.\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example13-sung-intro.ol.md?raw
+var example13_sung_intro_ol_default = "# Before the Light\n\nUse this example to test a sung `Intro` — a cue and progression line followed by the lyric that opens the song over it. `Intro` and `Outro` are the two mixed sections: each line is read as a progression or as lyrics on its own, so a hook sung cold can sit under the progression that sets it up.\n\n```ol:Config\n- Title: Before the Light\n- Subtitle: A Sung Intro\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: G\n- Tempo: 68bpm\n- Time: 4/4\n- Theme: Waiting on God\n- Structure: IV1CV2CO\n- Score Notation: Score 1\n- Strumming Patterns:\n	// Soft eighths under the sung intro\n	d--u-- | d-u---\n	// Full strum from the first verse\n	ddu--- | d-u-u-\n```\n\n```ol:Intro\n// The band waits a bar, then the voice comes in alone over the same figure\n{p: #1 } | G | D/F# | Em7 | Cadd9 | (2x)\nStill You are near, still You are near\nStill You are near when the daylight fades\n```\n\n```ol:Verse 1\nMorning breaks with mercy on the water\nEvery breath reminds me You are here\n```\n\n```ol:Chorus\n|[G]Before the light arrives, You are already good\n|[D/F#]Before I find the words, You have already heard\n|[Em7]Before the light arrives, You are already good\n|[Cadd9]Faithful in the waiting, faithful in the dark\n```\n\n```ol:Verse 2\nEvening folds the hours into stillness\nEvery scattered thought returns to rest\n```\n\n```ol:Outro\n{p: #1 } | G | D/F# | Em7 | Cadd9 |\n[G]Still You are near, [Em7]still You are near\n```\n\n```ol:Score 1\n// The sung intro, over the figure the band plays\nL:1/8\nV:Voice clef=treble name=\"Voice\"\nV:Piano clef=bass name=\"Piano\"\n[V:Voice] \"G\"B2 AG B4 | \"D/F#\"A2 GF A4 | \"Em7\"G2 FE G4 | \"Cadd9\"EF GA G4 |]\nw: Still You are near, still You are near, still You are near when the day-light fades.\n[V:Piano] G,,D,G,D, B,D,G,D, | F,,D,A,D, F,D,A,D, | E,,B,,E,B,, G,B,,E,B,, | C,,G,,C,G,, E,G,,D,G,, |]\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example14-sheet-music.ol.md?raw
+var example14_sheet_music_ol_default = "# Silent Night\n\nUse this example to test sheet music — an `ol:Score` section holds the notes as text, in ABC notation, and both previews draw it as staves. The key, the time and the tempo come from the `Config`, so a score does not repeat them, and it follows the song to another key. A score is not a step of the song: it stays out of `Structure`, and `Score Notation` names the ones to show. They are folded under the title of the song; click one to open it.\n\n```ol:Config\n- Title: Silent Night\n- Subtitle: Stille Nacht, heilige Nacht\n- Artist: Franz Xaver Gruber\n- Copyright: Public domain\n- Key: C\n- Tempo: 126bpm\n- Time: 6/8\n- Theme: Christmas\n- Structure: V1V2V3\n- Score Notation: Score 1, Score 2\n```\n\n```ol:Verse 1\n[C]Silent night, holy night,\n[G]All is calm, [C]all is bright.\n[F]Round yon Virgin, [C]Mother and Child,\n[F]Holy Infant so [C]tender and mild,\n[G7]Sleep in heavenly [C]peace,\n[C]Sleep in [G7]heavenly [C]peace.\n```\n\n```ol:Verse 2\n[C]Silent night, holy night,\n[G]Shepherds quake [C]at the sight.\n[F]Glories stream from [C]heaven afar,\n[F]Heavenly hosts sing [C]Alleluia,\n[G7]Christ the Savior is [C]born,\n[C]Christ the [G7]Savior is [C]born.\n```\n\n```ol:Verse 3\n[C]Silent night, holy night,\n[G]Son of God, [C]love's pure light.\n[F]Radiant beams from [C]Thy holy face,\n[F]With the dawn of re[C]deeming grace,\n[G7]Jesus, Lord, at Thy [C]birth,\n[C]Jesus, [G7]Lord, at Thy [C]birth.\n```\n\n```ol:Score 1\n// The tune with its chords, and the first verse under the notes\nL:1/8\n\"C\"(G>A)G E3 | (G>A)G E3 | \"G\"d2 d B3 | \"C\"c2 c G3 |\nw: Si-_lent night, ho-_ly night, all is calm, all is bright.\n\"F\"A2 A (c>B)A | \"C\"G>AG E3 | \"F\"A2 A c>BA | \"C\"G>AG E3 |\nw: Round yon Vir-_gin, Moth-er and Child, ho-ly In-fant so ten-der and mild,\n\"G7\"d2 d f>dB | \"C\"(c3 e3) | \"C\"(cG)E \"G7\"G>FD | \"C\"C6 |]\nw: sleep in heav-en-ly peace,_ sleep_ in heav-en-ly peace.\n```\n\n```ol:Score 2\n// The same tune for piano: two voices on two staves, joined by a brace\n%%score {RH | LH}\nL:1/8\nV:RH clef=treble\nV:LH clef=bass\n[V:RH] !p!\"C\"(G>A)G E3 | (G>A)G E3 | \"G\"d2 d B3 | \"C\"c2 c G3 |\nw: Si-_lent night, ho-_ly night, all is calm, all is bright.\n[V:LH] C,E,G, CG,E, | C,E,G, CG,E, | G,,B,,D, G,D,B,, | C,E,G, CG,E, |\n[V:RH] \"F\"A2 A (c>B)A | \"C\"G>AG E3 | \"F\"A2 A c>BA | \"C\"G>AG E3 |\nw: Round yon Vir-_gin, Moth-er and Child, ho-ly In-fant so ten-der and mild,\n[V:LH] F,,A,,C, F,C,A,, | C,E,G, CG,E, | F,,A,,C, F,C,A,, | C,E,G, CG,E, |\n[V:RH] \"G7\"d2 d f>dB | \"C\"(c3 e3) | \"C\"(cG)E \"G7\"G>FD | \"C\"!fermata!C6 |]\nw: sleep in heav-en-ly peace,_ sleep_ in heav-en-ly peace.\n[V:LH] G,,B,,D, F,D,B,, | C,E,G, CG,E, | C,3 G,,3 | [C,,C,]6 |]\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example2-rich-config.ol.md?raw
+var example2_rich_config_ol_default = "# Quiet River at Dawn\n\nUse this example to test rich config fields, including subtitle, multiline description, attachments, strumming patterns, pre-chorus, and post-chorus.\n\n```ol:Config\n- Title: Quiet River at Dawn\n- Subtitle: A Soft 6/8 Prayer\n- Description:\n	A gentle worship draft for acoustic teams.\n	It demonstrates rich config fields, multiline values,\n	attachments, and strumming patterns inside one song.\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Locales: en-US\n- Key: G\n- Tempo: 68bpm\n- Time: 6/8\n- Theme: Quiet trust\n- Structure: IV1PCXV2PCXCO\n- Score Notation: Score 1\n- Genre: Worship\n- Style: Acoustic 6/8\n- Keywords: morning, trust, acoustic worship\n- Year: 2026\n- Melody: Original tune\n- Version: 1.0\n- Attachments: https://example.com/audio/quiet-river-demo.mp3\n	[Piano Chart](file:///C:/Charts/quiet-river-at-dawn.pdf)\n	vscode://file/C:/OpenLyric/quiet-river-at-dawn.md\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u---\n	// Lift on the chorus\n	ddu--- | d-u-u-\n```\n\n```ol:Intro\n// Count in the band on bar 2\n{p: #2 } | G | D/F# | Em7 | Cadd9 | (2x)\n```\n\n```ol:Verse 1\n// Fingerpicked guitar only\nMorning breaks with mercy on the water\nEvery breath reminds me You are near\n```\n\n```ol:Pre-Chorus\n[Em7]When the waters rise, [D]You remain\n[Cadd9]Steady as the promise [D]of Your name\n```\n\n```ol:Chorus\n|[G]Carry me gently, carry me kindly\n|[D/F#]Hold me in peace when the night feels long\n// Full band lifts here\n|[Em7]Carry me gently, carry me kindly\n|[Cadd9]Teach my weak heart to become a song\n```\n\n```ol:Post-Chorus\n// Sing twice, softer the second time\n|[Em7]River of peace, keep carrying me\n|[Cadd9]River of peace, keep carrying me\n```\n\n```ol:Verse 2\nEvery hidden worry meets Your silence\nEvery scattered thought returns to rest\n```\n\n```ol:Outro\nStill You are near, still You are near\nStill You are near when the daylight fades\n// Ritard on the last line\n```\n\n```ol:Score 1\n// The chorus, two beats of three to a bar\nL:1/8\n\"G\"BAG B2G | BAG d2B | \"D/F#\"AGF ABc | d2A A3 |\nw: Car-ry me gent-ly, car-ry me kind-ly. Hold me in peace when the night feels long.\n\"Em7\"BAG B2G | BAG e2B | \"Cadd9\"cBA GAB | A2G G3 |]\nw: Car-ry me gent-ly, car-ry me kind-ly. Teach my weak heart to be-come a song.\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example3-bilingual-bars.ol.md?raw
+var example3_bilingual_bars_ol_default = "# Bilingual Mercy Response\n\nUse this example to test Unicode lyrics, bilingual translation pairs, bar-aligned lyric lines, and chord annotations in the same file.\n\n```ol:Config\n- Title: Bilingual Mercy Response\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: D\n- Tempo: 72bpm\n- Time: 4/4\n- Structure: IV1CV2B1CO\n- Score Notation: Score 1\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u---\n	// Lift on the chorus\n	ddu--- | d-u-u-\n```\n\n```ol:Intro\n| D | A/C# | Bm7 | G |\n```\n\n```ol:Verse 1\nYour mercy meets us in the morning light\nYour kindness stays with us through every night\n```\n\n```ol:Chorus\n|[D]ព្រះអង្គស្រឡាញ់ខ្ញុំ |[A/C#]ទ្រង់មិនចាកចេញ\n	You have held me close  You never walk away\n|[Bm7]ពេលយប់ងងឹតមក |[G]ពន្លឺទ្រង់នៅតែភ្លឺ\n	When the night is deep  Your light is still with me\n```\n\n```ol:Verse 2\n[D]When my strength is small, [A/C#]Your grace is strong\n[Bm7]When my song is lost, [G]You sing me home\n```\n\n```ol:Bridge 1\n// The translation line can omit chord annotations.\n|[Bm7]Holy are You Lord |[G]Faithful are You Lord\n	Holy are You Lord  Faithful are You Lord\n|[D]Mercy without end |[A/C#]Peace that makes us whole\n	Mercy without end  Peace that makes us whole\n```\n\n```ol:Outro\n|[D]Jesus, keep us near |[A/C#]Jesus, keep us near\n```\n\n```ol:Score 1\n// The chorus, with a line of words for each language\nL:1/8\n\"D\"DEFG A4 | \"A/C#\"G2 FE CD E2 |\nw: ព្រះ-អង្គ ស្រ-ឡាញ់ ខ្ញុំ ទ្រង់ មិន_ ចាក_ ចេញ\nw: You have held me close. You nev-er walk a-way.\n\"Bm7\"FGAB A4 | \"G\"B2 AG FE D2 |]\nw: ពេល យប់ ង-ងឹត មក ព-ន្លឺ ទ្រង់ នៅ តែ ភ្លឺ\nw: When the night is deep, Your light is still with me.\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example4-refrain-and-tags.ol.md?raw
+var example4_refrain_and_tags_ol_default = "# Refrain and Tag Lift\n\nUse this example to test a Refrain section together with multiple numbered Tag sections referenced from the compact structure.\n\n```ol:Config\n- Title: Refrain and Tag Lift\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: G\n- Tempo: 78bpm\n- Time: 4/4\n- Structure: V1CRT1T2T1O\n- Score Notation: Score 1\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u---\n	// Lift on the chorus\n	ddu--- | d-u-u-\n```\n\n```ol:Verse 1\nYou found me in the dust and called me by my name\nYou lifted all my fear and taught my heart to praise\n```\n\n```ol:Chorus\n|[G]You are worthy, forever worthy\n|[D]You are worthy, Jesus our King\n|[Em]You are worthy, forever worthy\n|[C]Let every heart rise up and sing\n```\n\n```ol:Refrain\n// Three times, quieter each pass\n|[G]Holy forever, holy forever\n```\n\n```ol:Tag 1\n|[G]You are enough, You are enough\n```\n\n```ol:Tag 2\n// Leader alone, band stops\n|[Em]More than enough for me\n```\n\n```ol:Outro\n// A cappella\nHoly forever, holy forever\n```\n\n```ol:Score 1\n// The refrain and both tags\nL:1/8\n|: \"G\"\"^Refrain, 3 times\"B2 AG B3 A | d2 BA B3 G :|\nw: Ho-ly for-ev-er, ho-ly for-ev-er.\n\"G\"\"^Tag 1\"d2 cB d4 | d2 cB G4 |\nw: You are e-nough, You are e-nough.\n\"Em\"\"^Tag 2\"B2 AG B2 A2 | !fermata!G8 |]\nw: More than e-nough for me.\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example5-interlude-and-comments.ol.md?raw
+var example5_interlude_and_comments_ol_default = "# Between the Verses\n\nUse this example to test numbered Interlude sections and comment lines inside intro, interlude, and lyric fences.\n\n```ol:Config\n- Title: Between the Verses\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: D\n- Tempo: 84bpm\n- Time: 4/4\n- Structure: IV1CL1V2CL2CO\n- Score Notation: Score 1\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u---\n	// Lift on the chorus\n	ddu--- | d-u-u-\n```\n\n```ol:Intro\n// Start with picked guitar only.\n| D | A/C# | Bm7 | G |\n```\n\n```ol:Verse 1\nWhen the room is quiet, You are still the song\nWhen my words are failing, You keep carrying on\n```\n\n```ol:Chorus\n// The chorus returns after each interlude.\n|[D]You are steady |[A/C#]You are faithful\n|[Bm7]You are stronger |[G]than the storm\n```\n\n```ol:Interlude 1\n// Guitar answers the chorus melody.\n| D | A/C# | Bm7 | G | (2x)\n```\n\n```ol:Verse 2\nEvery waiting moment leans into Your grace\nEvery hidden answer shines upon Your face\n```\n\n```ol:Interlude 2\n// Full band lift before the final chorus.\n{c: Keys + Gtr Solo } | D | A/C# | Bm7 | G | (4x)\n```\n\n```ol:Outro\nYou are steady, You are faithful\n```\n\n```ol:Score 1\n// The chorus, then the guitar's answer in the interlude\nL:1/8\n\"D\"F2 F2 A3 F | \"A/C#\"E2 E2 A3 E | \"Bm7\"F2 F2 B3 F | \"G\"G2 F2 D4 ||\nw: You are stead-y, You are faith-ful, You are strong-er than the storm.\n|: \"D\"\"^Guitar\"A2 FA d2 cd | \"A/C#\"e2 cA E4 | \"Bm7\"d2 BF B2 AB | \"G\"G2 AB d4 :|\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example6-breakdown-and-vamp.ol.md?raw
+var example6_breakdown_and_vamp_ol_default = "# Fire on the Altar\n\nUse this example to test free-text Breakdown and Vamp sections for spoken cues, arrangement notes, and ad-lib directions.\n\n```ol:Config\n- Title: Fire on the Altar\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: E\n- Tempo: 76bpm\n- Time: 4/4\n- Structure: IV1CB1D1ACO\n- Score Notation: Score 1\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u---\n	// Lift on the chorus\n	ddu--- | d-u-u-\n```\n\n```ol:Intro\n| E | B | C#m | A |\n```\n\n```ol:Verse 1\nSet Your fire upon the altar of my heart\nTeach me how to live surrendered from the start\n```\n\n```ol:Chorus\n|[E]Holy flame, come [B]burn in me\n|[C#m]Light the dark and [A]set me free\n```\n\n```ol:Bridge 1\n|[A]Not by power |[B]Not by might\n// Build the toms under the second line\n|[C#m]By Your Spirit |[B]comes new life\n```\n\n```ol:Breakdown 1\n// Half-time feel\nOnly kick, piano, and one vocal line.\nLeader speaks over the final bar: \"You are holy.\"\n```\n\n```ol:Vamp\n// Hold here as long as the room needs\nRepeat | E | B | C#m | A | until the room settles.\nBand watches the leader for the next chorus entrance.\n```\n\n```ol:Outro\n{c: Piano + pads } | E | B | C#m | A |\n```\n\n```ol:Score 1\n// The chorus, over the bass line of the vamp\nL:1/8\nV:Voice clef=treble name=\"Voice\"\nV:Bass clef=bass name=\"Bass\"\n[V:Voice] |: \"E\"B2 G2 E3 F | \"B\"F2 G2 F4 | \"C#m\"G2 F2 E3 E | \"A\"C2 E2 E4 :|\nw: Ho-ly flame, come burn in me. Light the dark and set me free.\n[V:Bass] |: E,,2 E,,B,, E,2 B,,G,, | B,,2 B,,D, F,2 D,B,, | C,2 C,E, G,2 E,C, | A,,2 A,,E, C,2 A,,F,, :|\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example7-solo-variations.ol.md?raw
+var example7_solo_variations_ol_default = "# Lead Line Offering\n\nUse this example to test numbered Solo sections paired with separate Instrumental sections and cue directives.\n\n```ol:Config\n- Title: Lead Line Offering\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: A\n- Tempo: 88bpm\n- Time: 4/4\n- Structure: IV1CIS1S1B1IS2S2CO\n- Score Notation: Score 1\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u---\n	// Lift on the chorus\n	ddu--- | d-u-u-\n```\n\n```ol:Intro\n| A | E/G# | F#m | D |\n```\n\n```ol:Verse 1\nBring the melody that only grace can write\nShape the room with wonder, set our eyes alight\n```\n\n```ol:Chorus\n|[A]Let the song rise up |[E/G#]through every open heart\n|[F#m]Let the song rise up |[D]and never fall apart\n```\n\n```ol:Instrumental 1\n{c: Gtr Solo } | A | E/G# | F#m | D | (2x)\n```\n\n```ol:Solo 1\n// Eight bars, then hand back to the vocal\nGuitar takes the chorus melody with light delay.\nKeep the drums restrained until the final bar.\n```\n\n```ol:Bridge 1\n|[D]Everything we offer |[E]You make beautiful\n|[F#m]Everything we carry |[E]You make new\n```\n\n```ol:Instrumental 2\n{c: Keys + Gtr Solo } | A | E/G# | F#m | D | (4x)\n```\n\n```ol:Solo 2\nKeys answer in octaves.\nDrums open on bar three and push into the chorus.\n// Cue the band with a nod on the last bar\n```\n\n```ol:Outro\n// Stop together on the downbeat\n{c: Full band hit } | A | E/G# | F#m | D |\n```\n\n```ol:Score 1\n// The chorus, then the guitar solo over the same chords\nL:1/8\n\"A\"cB A2 e2 c2 | \"E/G#\"B2 BA GA B2 | \"F#m\"AG F2 c2 A2 | \"D\"F2 FG AB A2 ||\nw: Let the song rise up through ev-ery o-pen heart. Let the song rise up and nev-er fall a-part.\n\"A\"\"^Guitar solo\"c2 (3ABc e2 a2 | \"E/G#\"g2 e2 B2 eg | \"F#m\"f2 ec A2 ce | \"D\"d2 cB A4 |]\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example8-lyric-outro-and-final-chorus.ol.md?raw
+var example8_lyric_outro_and_final_chorus_ol_default = "# Higher Than the Morning\n\nUse this example to test a lyric outro together with a modulated Final-Chorus section.\n\n```ol:Config\n- Title: Higher Than the Morning\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: C\n- Tempo: 74bpm\n- Time: 3/4\n- Structure: IV1CV2B1FO\n- Score Notation: Score 1\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u---\n	// Lift on the chorus\n	ddu--- | d-u-u-\n```\n\n```ol:Intro\n| C | G/B | Am | F |\n```\n\n```ol:Verse 1\nYou meet the sunrise with compassion in Your hands\nYou hold tomorrow with a wisdom that still stands\n```\n\n```ol:Chorus\n|[C]Higher than the morning |[G/B]brighter than the day\n|[Am]You are always with me |[F]showing me the way\n```\n\n```ol:Verse 2\nEvery anxious moment bows before Your peace\nEvery restless question finds its fear released\n```\n\n```ol:Bridge 1\n// Build each repeat\n|[Am]Lift my eyes now |[F]lift my heart now\n|[C]Teach me faith now |[G]make me brave\n```\n\n```ol:Final-Chorus\n// Up a whole step from C to D\n|[D]Higher than the morning |[A/C#]brighter than the day\n|[Bm]You are always with me |[G]showing me the way\n```\n\n```ol:Outro\n// Voices only\nMorning after morning, Your kindness finds my heart\nMorning after morning, Your love becomes my song\n```\n\n```ol:Score 1\n// The chorus, then the final chorus a whole step up\nL:1/8\n\"C\"GA GE cG | \"G/B\"GA GD B2 | \"Am\"AB AE cA | \"F\"AG FG A2 ||\nw: High-er than the morn-ing, bright-er than the day. You are al-ways with me, show-ing me the way.\n[K:D]\"D\"AB AF dA | \"A/C#\"AB AE c2 | \"Bm\"Bc BF dB | \"G\"BA GE D2 |]\nw: High-er than the morn-ing, bright-er than the day. You are al-ways with me, show-ing me the way.\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/example9-instrumental-outro.ol.md?raw
+var example9_instrumental_outro_ol_default = "# March of Grace\n\nUse this example to test an instrumental outro with valid intro and instrumental directives in 2/2 time.\n\n```ol:Config\n- Title: March of Grace\n- Artist: Open Lyric Team\n- Copyright: 2026 Open Lyric\n- Key: D\n- Tempo: 96bpm\n- Time: 2/2\n- Structure: IV1CV2B1O\n- Score Notation: Score 1\n- Strumming Patterns:\n	// Slow rolling pulse\n	d--u-- | d-u---\n	// Lift on the chorus\n	ddu--- | d-u-u-\n```\n\n```ol:Intro\n{p: #4 } | D | A | Bm | G |\n```\n\n```ol:Verse 1\n[D]You lead us through the battle line\n[A]You keep our courage steady\n  // Snare joins on the third line\n[Bm]You turn the trembling heart to praise\n[G]And make the weary ready\n```\n\n```ol:Chorus\n|[D]Grace goes before us |[A]grace stands beside us\n|[Bm]Grace is the banner |[G]over this field\n```\n\n```ol:Verse 2\nEvery promise keeps its weight when You have spoken\nEvery fear begins to break when hope is woken\n```\n\n```ol:Bridge 1\n// Shout the first line, sing the second\n|[Bm]We will not retreat |[G]We will not be shaken\n|[D]You remain our peace |[A]You remain our song\n```\n\n```ol:Outro\n// Brass takes the melody to the end\n{c: Brass line } | D | A | Bm | G |\n```\n\n```ol:Score 1\n// The chorus, then the brass line of the outro\nL:1/8\n\"D\"D2 EF A3 A | \"A\"A2 GF E3 E | \"Bm\"F2 GA B3 B | \"G\"B2 AG D4 ||\nw: Grace goes be-fore us, grace stands be-side us, grace is the ban-ner o-ver this field.\n\"D\"\"^Brass\"d2 A>A d2 f2 | \"A\"e2 c>c e4 | \"Bm\"d2 B>B d2 B2 | \"G\"G2 B>B !fermata!d4 |]\n```\n";
+//#endregion
+//#region src/plugins/OpenLyric/examples/index.ts
+/**
+* The bundled Open Lyric example songs, as raw Open Lyric markdown.
+*
+* Two ways in, one module. The notation plugin's data (`open-lyric_ol_editor.ts`)
+* wraps these strings in `{ id, fileName, title, description, content }` records
+* so they reach a page's Examples menu; this barrel is the other way — a host
+* that wants to SEED a surface's initial content rather than offer the song in a
+* menu imports the text directly (`new OpenLyric({ value: … })`), which is what
+* the standalone preview and editor page entries do with the Khmer counterparts
+* in `src/plugins/km_KH/examples/index.ts`.
+*
+* Both paths read this module, so each song's text is bundled once.
+*
+* The constants are named after the songs, not after their file numbers: the
+* `exampleN-…` filename is an ordering detail of the Examples menu, while the
+* name a host writes in its own source should say what it is seeding. The
+* matching menu `id` is noted on each doc comment for the record.
+*
+* NOTE: `example-placeholder-song.ol.md` is deliberately absent — it is a unit-test
+* fixture (`OpenLyric.display.test.ts`, `OpenLyric.reset.test.ts`), not a
+* shipped example, and the plugin data does not list it either.
+*/
+/**
+* A raw import carries the line endings the file was checked out with — CRLF
+* on a Windows checkout with `core.autocrlf`. Every consumer (the parser, the
+* MCP server's round trips, a saved draft) expects `\n`, so the examples
+* always ship with it.
+*/
+function toLf(text) {
+	return text.replace(/\r\n?/g, "\n");
+}
+/**
+* Extended Worship Build (`example1`) — extended worship flow with multiple
+* bridges, instrumentals, repeat counts, and a final chorus.
+*/
+var EXTENDED_WORSHIP_BUILD_EXAMPLE = toLf(example1_ol_default);
+/**
+* Quiet River at Dawn (`example2-rich-config`) — rich config fields: subtitle,
+* multiline description, attachments, strumming patterns, pre-chorus, and
+* post-chorus. The one to reach for when demoing `getInfo()` /
+* `getAttachments()`.
+*/
+var QUIET_RIVER_AT_DAWN_EXAMPLE = toLf(example2_rich_config_ol_default);
+/**
+* Bilingual Mercy Response (`example3-bilingual-bars`) — Unicode and bilingual
+* bar-aligned lyrics with translation pairs and chord annotations.
+*/
+var BILINGUAL_MERCY_RESPONSE_EXAMPLE = toLf(example3_bilingual_bars_ol_default);
+/**
+* Refrain and Tag Lift (`example4-refrain-and-tags`) — Refrain plus numbered Tag
+* sections reused from the compact structure.
+*/
+var REFRAIN_AND_TAG_LIFT_EXAMPLE = toLf(example4_refrain_and_tags_ol_default);
+/**
+* Between the Verses (`example5-interlude-and-comments`) — numbered Interlude
+* sections with drafting comments inside intro, interlude, and lyric blocks.
+*/
+var BETWEEN_THE_VERSES_EXAMPLE = toLf(example5_interlude_and_comments_ol_default);
+/**
+* Fire on the Altar (`example6-breakdown-and-vamp`) — free-text Breakdown and
+* Vamp sections for spoken cues and ad-lib directions.
+*/
+var FIRE_ON_THE_ALTAR_EXAMPLE = toLf(example6_breakdown_and_vamp_ol_default);
+/**
+* Lead Line Offering (`example7-solo-variations`) — numbered Solo sections
+* paired with separate Instrumental sections and cue directives.
+*/
+var LEAD_LINE_OFFERING_EXAMPLE = toLf(example7_solo_variations_ol_default);
+/**
+* Higher Than the Morning (`example8-lyric-outro-and-final-chorus`) — lyric
+* outro alongside a modulated final chorus.
+*/
+var HIGHER_THAN_THE_MORNING_EXAMPLE = toLf(example8_lyric_outro_and_final_chorus_ol_default);
+/**
+* March of Grace (`example9-instrumental-outro`) — instrumental outro using
+* valid intro and instrumental directives in 2/2 time.
+*/
+var MARCH_OF_GRACE_EXAMPLE = toLf(example9_instrumental_outro_ol_default);
+/**
+* Commented Draft Template (`example10-commented-draft`) — comment-heavy
+* drafting template showing ignored `//` lines in every fence type.
+*/
+var COMMENTED_DRAFT_TEMPLATE_EXAMPLE = toLf(example10_commented_draft_ol_default);
+/**
+* Twelve-Eight Lanterns (`example11-twelve-eight-and-aliases`) — 12/8 example
+* using the singular Strumming Pattern alias and chord extensions.
+*/
+var TWELVE_EIGHT_LANTERNS_EXAMPLE = toLf(example11_twelve_eight_and_aliases_ol_default);
+/**
+* Markdown Decoration Demo (`example12-markdown-decorations`) — bold, italic,
+* and font color examples rendered directly inside Open Lyric fences.
+*/
+var MARKDOWN_DECORATION_DEMO_EXAMPLE = toLf(example12_markdown_decorations_ol_default);
+/**
+* Before the Light (`example13-sung-intro`) — a sung `Intro`: the cue and
+* progression line followed by the lyric that opens the song over it, showing
+* the per-line reading `Intro` shares with `Outro`.
+*/
+var BEFORE_THE_LIGHT_EXAMPLE = toLf(example13_sung_intro_ol_default);
+/**
+* Silent Night (`example14-sheet-music`) — sheet music in two `Score`
+* sections: the tune with its chords and words, then the same tune for piano
+* on two staves.
+*/
+var SILENT_NIGHT_EXAMPLE = toLf(example14_sheet_music_ol_default);
 //#endregion
 //#region src/plugins/OpenLyric/examples/catalog.ts
 var OPEN_LYRIC_EXAMPLES = [
@@ -6026,95 +7614,103 @@ var OPEN_LYRIC_EXAMPLES = [
 		fileName: "example1.ol.md",
 		title: "Extended Worship Build",
 		description: "Extended worship flow with multiple bridges, instrumentals, repeat counts, and a final chorus.",
-		content: example1_ol_default
+		content: EXTENDED_WORSHIP_BUILD_EXAMPLE
 	},
 	{
 		id: "example2-rich-config",
 		fileName: "example2-rich-config.ol.md",
 		title: "Quiet River at Dawn",
 		description: "Rich config fields: subtitle, multiline description, attachments, strumming patterns, pre-chorus, and post-chorus.",
-		content: "# Quiet River at Dawn\r\n\r\nUse this example to test rich config fields, including subtitle, multiline description, attachments, strumming patterns, pre-chorus, and post-chorus.\r\n\r\n```ol:Config\r\n- Title: Quiet River at Dawn\r\n- Subtitle: A Soft 6/8 Prayer\r\n- Description:\r\n	A gentle worship draft for acoustic teams.\r\n	It demonstrates rich config fields, multiline values,\r\n	attachments, and strumming patterns inside one song.\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Locales: en-US\r\n- Key: G\r\n- Tempo: 68bpm\r\n- Time: 6/8\r\n- Theme: Quiet trust\r\n- Structure: IV1PCXV2PCXCO\r\n- Genre: Worship\r\n- Style: Acoustic 6/8\r\n- Keywords: morning, trust, acoustic worship\r\n- Year: 2026\r\n- Melody: Original tune\r\n- Attachments: https://example.com/audio/quiet-river-demo.mp3\r\n	[Piano Chart](file:///C:/Charts/quiet-river-at-dawn.pdf)\r\n	vscode://file/C:/OpenLyric/quiet-river-at-dawn.md\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n	// Lift on the chorus\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Intro\r\n// Count in the band on bar 2\r\n{p: #2 } | G | D/F# | Em7 | Cadd9 | (2x)\r\n```\r\n\r\n```ol:Verse 1\r\n// Fingerpicked guitar only\r\nMorning breaks with mercy on the water\r\nEvery breath reminds me You are near\r\n```\r\n\r\n```ol:Pre-Chorus\r\n[Em7]When the waters rise, [D]You remain\r\n[Cadd9]Steady as the promise [D]of Your name\r\n```\r\n\r\n```ol:Chorus\r\n|[G]Carry me gently, carry me kindly\r\n|[D/F#]Hold me in peace when the night feels long\r\n// Full band lifts here\r\n|[Em7]Carry me gently, carry me kindly\r\n|[Cadd9]Teach my weak heart to become a song\r\n```\r\n\r\n```ol:Post-Chorus\r\n// Sing twice, softer the second time\r\n|[Em7]River of peace, keep carrying me\r\n|[Cadd9]River of peace, keep carrying me\r\n```\r\n\r\n```ol:Verse 2\r\nEvery hidden worry meets Your silence\r\nEvery scattered thought returns to rest\r\n```\r\n\r\n```ol:Outro\r\nStill You are near, still You are near\r\nStill You are near when the daylight fades\r\n// Ritard on the last line\r\n```\r\n"
+		content: QUIET_RIVER_AT_DAWN_EXAMPLE
 	},
 	{
 		id: "example3-bilingual-bars",
 		fileName: "example3-bilingual-bars.ol.md",
 		title: "Bilingual Mercy Response",
 		description: "Unicode and bilingual bar-aligned lyrics with translation pairs and chord annotations.",
-		content: "# Bilingual Mercy Response\r\n\r\nUse this example to test Unicode lyrics, bilingual translation pairs, bar-aligned lyric lines, and chord annotations in the same file.\r\n\r\n```ol:Config\r\n- Title: Bilingual Mercy Response\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: D\r\n- Tempo: 72bpm\r\n- Time: 4/4\r\n- Structure: IV1CV2B1CO\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n	// Lift on the chorus\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Intro\r\n| D | A/C# | Bm7 | G |\r\n```\r\n\r\n```ol:Verse 1\r\nYour mercy meets us in the morning light\r\nYour kindness stays with us through every night\r\n```\r\n\r\n```ol:Chorus\r\n|[D]ព្រះអង្គស្រឡាញ់ខ្ញុំ |[A/C#]ទ្រង់មិនចាកចេញ\r\n	You have held me close  You never walk away\r\n|[Bm7]ពេលយប់ងងឹតមក |[G]ពន្លឺទ្រង់នៅតែភ្លឺ\r\n	When the night is deep  Your light is still with me\r\n```\r\n\r\n```ol:Verse 2\r\n[D]When my strength is small, [A/C#]Your grace is strong\r\n[Bm7]When my song is lost, [G]You sing me home\r\n```\r\n\r\n```ol:Bridge 1\r\n// The translation line can omit chord annotations.\r\n|[Bm7]Holy are You Lord |[G]Faithful are You Lord\r\n	Holy are You Lord  Faithful are You Lord\r\n|[D]Mercy without end |[A/C#]Peace that makes us whole\r\n	Mercy without end  Peace that makes us whole\r\n```\r\n\r\n```ol:Outro\r\n|[D]Jesus, keep us near |[A/C#]Jesus, keep us near\r\n```\r\n"
+		content: BILINGUAL_MERCY_RESPONSE_EXAMPLE
 	},
 	{
 		id: "example4-refrain-and-tags",
 		fileName: "example4-refrain-and-tags.ol.md",
 		title: "Refrain and Tag Lift",
 		description: "Refrain plus numbered Tag sections reused from the compact structure.",
-		content: "# Refrain and Tag Lift\r\n\r\nUse this example to test a Refrain section together with multiple numbered Tag sections referenced from the compact structure.\r\n\r\n```ol:Config\r\n- Title: Refrain and Tag Lift\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: G\r\n- Tempo: 78bpm\r\n- Time: 4/4\r\n- Structure: V1CRT1T2T1O\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n	// Lift on the chorus\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Verse 1\r\nYou found me in the dust and called me by my name\r\nYou lifted all my fear and taught my heart to praise\r\n```\r\n\r\n```ol:Chorus\r\n|[G]You are worthy, forever worthy\r\n|[D]You are worthy, Jesus our King\r\n|[Em]You are worthy, forever worthy\r\n|[C]Let every heart rise up and sing\r\n```\r\n\r\n```ol:Refrain\r\n// Three times, quieter each pass\r\n|[G]Holy forever, holy forever\r\n```\r\n\r\n```ol:Tag 1\r\n|[G]You are enough, You are enough\r\n```\r\n\r\n```ol:Tag 2\r\n// Leader alone, band stops\r\n|[Em]More than enough for me\r\n```\r\n\r\n```ol:Outro\r\n// A cappella\r\nHoly forever, holy forever\r\n```\r\n"
+		content: REFRAIN_AND_TAG_LIFT_EXAMPLE
 	},
 	{
 		id: "example5-interlude-and-comments",
 		fileName: "example5-interlude-and-comments.ol.md",
 		title: "Between the Verses",
 		description: "Numbered Interlude sections with drafting comments inside intro, interlude, and lyric blocks.",
-		content: "# Between the Verses\r\n\r\nUse this example to test numbered Interlude sections and comment lines inside intro, interlude, and lyric fences.\r\n\r\n```ol:Config\r\n- Title: Between the Verses\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: D\r\n- Tempo: 84bpm\r\n- Time: 4/4\r\n- Structure: IV1CL1V2CL2CO\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n	// Lift on the chorus\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Intro\r\n// Start with picked guitar only.\r\n| D | A/C# | Bm7 | G |\r\n```\r\n\r\n```ol:Verse 1\r\nWhen the room is quiet, You are still the song\r\nWhen my words are failing, You keep carrying on\r\n```\r\n\r\n```ol:Chorus\r\n// The chorus returns after each interlude.\r\n|[D]You are steady |[A/C#]You are faithful\r\n|[Bm7]You are stronger |[G]than the storm\r\n```\r\n\r\n```ol:Interlude 1\r\n// Guitar answers the chorus melody.\r\n| D | A/C# | Bm7 | G | (2x)\r\n```\r\n\r\n```ol:Verse 2\r\nEvery waiting moment leans into Your grace\r\nEvery hidden answer shines upon Your face\r\n```\r\n\r\n```ol:Interlude 2\r\n// Full band lift before the final chorus.\r\n{c: Keys + Gtr Solo } | D | A/C# | Bm7 | G | (4x)\r\n```\r\n\r\n```ol:Outro\r\nYou are steady, You are faithful\r\n```\r\n"
+		content: BETWEEN_THE_VERSES_EXAMPLE
 	},
 	{
 		id: "example6-breakdown-and-vamp",
 		fileName: "example6-breakdown-and-vamp.ol.md",
 		title: "Fire on the Altar",
 		description: "Free-text Breakdown and Vamp sections for spoken cues and ad-lib directions.",
-		content: "# Fire on the Altar\r\n\r\nUse this example to test free-text Breakdown and Vamp sections for spoken cues, arrangement notes, and ad-lib directions.\r\n\r\n```ol:Config\r\n- Title: Fire on the Altar\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: E\r\n- Tempo: 76bpm\r\n- Time: 4/4\r\n- Structure: IV1CB1D1ACO\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n	// Lift on the chorus\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Intro\r\n| E | B | C#m | A |\r\n```\r\n\r\n```ol:Verse 1\r\nSet Your fire upon the altar of my heart\r\nTeach me how to live surrendered from the start\r\n```\r\n\r\n```ol:Chorus\r\n|[E]Holy flame, come [B]burn in me\r\n|[C#m]Light the dark and [A]set me free\r\n```\r\n\r\n```ol:Bridge 1\r\n|[A]Not by power |[B]Not by might\r\n// Build the toms under the second line\r\n|[C#m]By Your Spirit |[B]comes new life\r\n```\r\n\r\n```ol:Breakdown 1\r\n// Half-time feel\r\nOnly kick, piano, and one vocal line.\r\nLeader speaks over the final bar: \"You are holy.\"\r\n```\r\n\r\n```ol:Vamp\r\n// Hold here as long as the room needs\r\nRepeat | E | B | C#m | A | until the room settles.\r\nBand watches the leader for the next chorus entrance.\r\n```\r\n\r\n```ol:Outro\r\n{c: Piano + pads } | E | B | C#m | A |\r\n```\r\n"
+		content: FIRE_ON_THE_ALTAR_EXAMPLE
 	},
 	{
 		id: "example7-solo-variations",
 		fileName: "example7-solo-variations.ol.md",
 		title: "Lead Line Offering",
 		description: "Numbered Solo sections paired with separate Instrumental sections and cue directives.",
-		content: "# Lead Line Offering\r\n\r\nUse this example to test numbered Solo sections paired with separate Instrumental sections and cue directives.\r\n\r\n```ol:Config\r\n- Title: Lead Line Offering\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: A\r\n- Tempo: 88bpm\r\n- Time: 4/4\r\n- Structure: IV1CIS1S1B1IS2S2CO\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n	// Lift on the chorus\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Intro\r\n| A | E/G# | F#m | D |\r\n```\r\n\r\n```ol:Verse 1\r\nBring the melody that only grace can write\r\nShape the room with wonder, set our eyes alight\r\n```\r\n\r\n```ol:Chorus\r\n|[A]Let the song rise up |[E/G#]through every open heart\r\n|[F#m]Let the song rise up |[D]and never fall apart\r\n```\r\n\r\n```ol:Instrumental 1\r\n{c: Gtr Solo } | A | E/G# | F#m | D | (2x)\r\n```\r\n\r\n```ol:Solo 1\r\n// Eight bars, then hand back to the vocal\r\nGuitar takes the chorus melody with light delay.\r\nKeep the drums restrained until the final bar.\r\n```\r\n\r\n```ol:Bridge 1\r\n|[D]Everything we offer |[E]You make beautiful\r\n|[F#m]Everything we carry |[E]You make new\r\n```\r\n\r\n```ol:Instrumental 2\r\n{c: Keys + Gtr Solo } | A | E/G# | F#m | D | (4x)\r\n```\r\n\r\n```ol:Solo 2\r\nKeys answer in octaves.\r\nDrums open on bar three and push into the chorus.\r\n// Cue the band with a nod on the last bar\r\n```\r\n\r\n```ol:Outro\r\n// Stop together on the downbeat\r\n{c: Full band hit } | A | E/G# | F#m | D |\r\n```\r\n"
+		content: LEAD_LINE_OFFERING_EXAMPLE
 	},
 	{
 		id: "example8-lyric-outro-and-final-chorus",
 		fileName: "example8-lyric-outro-and-final-chorus.ol.md",
 		title: "Higher Than the Morning",
 		description: "Lyric outro alongside a modulated final chorus.",
-		content: "# Higher Than the Morning\r\n\r\nUse this example to test a lyric outro together with a modulated Final-Chorus section.\r\n\r\n```ol:Config\r\n- Title: Higher Than the Morning\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: C\r\n- Tempo: 74bpm\r\n- Time: 3/4\r\n- Structure: IV1CV2B1FO\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n	// Lift on the chorus\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Intro\r\n| C | G/B | Am | F |\r\n```\r\n\r\n```ol:Verse 1\r\nYou meet the sunrise with compassion in Your hands\r\nYou hold tomorrow with a wisdom that still stands\r\n```\r\n\r\n```ol:Chorus\r\n|[C]Higher than the morning |[G/B]brighter than the day\r\n|[Am]You are always with me |[F]showing me the way\r\n```\r\n\r\n```ol:Verse 2\r\nEvery anxious moment bows before Your peace\r\nEvery restless question finds its fear released\r\n```\r\n\r\n```ol:Bridge 1\r\n// Build each repeat\r\n|[Am]Lift my eyes now |[F]lift my heart now\r\n|[C]Teach me faith now |[G]make me brave\r\n```\r\n\r\n```ol:Final-Chorus\r\n// Up a whole step from C to D\r\n|[D]Higher than the morning |[A/C#]brighter than the day\r\n|[Bm]You are always with me |[G]showing me the way\r\n```\r\n\r\n```ol:Outro\r\n// Voices only\r\nMorning after morning, Your kindness finds my heart\r\nMorning after morning, Your love becomes my song\r\n```\r\n"
+		content: HIGHER_THAN_THE_MORNING_EXAMPLE
 	},
 	{
 		id: "example9-instrumental-outro",
 		fileName: "example9-instrumental-outro.ol.md",
 		title: "March of Grace",
 		description: "Instrumental outro using valid intro and instrumental directives in 2/2 time.",
-		content: "# March of Grace\r\n\r\nUse this example to test an instrumental outro with valid intro and instrumental directives in 2/2 time.\r\n\r\n```ol:Config\r\n- Title: March of Grace\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: D\r\n- Tempo: 96bpm\r\n- Time: 2/2\r\n- Structure: IV1CV2B1O\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n	// Lift on the chorus\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Intro\r\n{p: #4 } | D | A | Bm | G |\r\n```\r\n\r\n```ol:Verse 1\r\n[D]You lead us through the battle line\r\n[A]You keep our courage steady\r\n  // Snare joins on the third line\r\n[Bm]You turn the trembling heart to praise\r\n[G]And make the weary ready\r\n```\r\n\r\n```ol:Chorus\r\n|[D]Grace goes before us |[A]grace stands beside us\r\n|[Bm]Grace is the banner |[G]over this field\r\n```\r\n\r\n```ol:Verse 2\r\nEvery promise keeps its weight when You have spoken\r\nEvery fear begins to break when hope is woken\r\n```\r\n\r\n```ol:Bridge 1\r\n// Shout the first line, sing the second\r\n|[Bm]We will not retreat |[G]We will not be shaken\r\n|[D]You remain our peace |[A]You remain our song\r\n```\r\n\r\n```ol:Outro\r\n// Brass takes the melody to the end\r\n{c: Brass line } | D | A | Bm | G |\r\n```\r\n"
+		content: MARCH_OF_GRACE_EXAMPLE
 	},
 	{
 		id: "example10-commented-draft",
 		fileName: "example10-commented-draft.ol.md",
 		title: "Commented Draft Template",
 		description: "Comment-heavy drafting template showing ignored // lines in every fence type.",
-		content: "# Commented Draft Template\r\n\r\nUse this example to test draft comments with ignored `//` lines across config, intro, instrumental, lyric, bridge, note, and outro fences.\r\n\r\n```ol:Config\r\n// Draft template with comments in every fence type.\r\n- Title: Commented Draft Template\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: A\r\n- Tempo: 82bpm\r\n- Time: 4/4\r\n- Structure: IV1IS1CB1N1O\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n	// Lift on the chorus\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Intro\r\n// Pad only for the first pass.\r\n{p: #1 } | A | E/G# | F#m | D |\r\n```\r\n\r\n```ol:Verse 1\r\n// Draft this lyric later.\r\n[A]You are near when daylight fades\r\n[E/G#]You are near when courage shakes\r\n```\r\n\r\n```ol:Instrumental 1\r\n// Guitar echoes the chorus motif.\r\n{c: Gtr Solo } | A | E/G# | F#m | D | (2x)\r\n```\r\n\r\n```ol:Chorus\r\n// Keep the chorus short on purpose.\r\n|[A]You are here |[E/G#]You are faithful\r\n|[F#m]You are near |[D]You are kind\r\n```\r\n\r\n```ol:Bridge 1\r\n// Add a second line later if needed.\r\n|[D]All my questions |[E]find their rest in You\r\n```\r\n\r\n```ol:Note 1\r\n// Spoken over the pads before the outro.\r\nRest here a moment before the last refrain\r\n```\r\n\r\n```ol:Outro\r\n// Leave this instrumental while arranging.\r\n{c: Piano + pads } | A | E/G# | F#m | D |\r\n```\r\n\r\n```ol:Note 2\r\n// A rehearsal note, listed after the song.\r\nTry the bridge in half-time next rehearsal\r\nAsk the keys player for a softer pad\r\n```\r\n"
+		content: COMMENTED_DRAFT_TEMPLATE_EXAMPLE
 	},
 	{
 		id: "example11-twelve-eight-and-aliases",
 		fileName: "example11-twelve-eight-and-aliases.ol.md",
 		title: "Twelve-Eight Lanterns",
 		description: "12/8 example using the singular Strumming Pattern alias and chord extensions.",
-		content: "# Twelve-Eight Lanterns\r\n\r\nUse this example to test 12/8 time, the singular `Strumming Pattern` alias, and extended chord spellings.\r\n\r\n```ol:Config\r\n- Title: Twelve-Eight Lanterns\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: F#m\r\n- Tempo: 54bpm\r\n- Time: 12/8\r\n- Theme: Night prayer\r\n- Structure: IV1PCV2CB1FO\r\n- Genre: Worship\r\n- Style: 12/8 Ballad\r\n- Strumming Pattern: d--u--d--u- | d-u-u-d-u-u\r\n```\r\n\r\n```ol:Intro\r\n// Count four big beats per bar\r\n| F#m | Emaj7 | Dadd9 | C#sus4 |\r\n```\r\n\r\n```ol:Verse 1\r\nLantern light is trembling, but Your promise stays\r\nMidnight keeps on breathing, but Your mercy stays\r\n```\r\n\r\n```ol:Pre-Chorus\r\n// Pull back to just keys\r\n[Dadd9]Even in the shadow, [Emaj7]You are leading me\r\n[F#m]Even in the silence, [C#sus4]You are speaking peace\r\n```\r\n\r\n```ol:Chorus\r\n|[F#m]Hold me through the midnight |[Emaj7]keep my heart awake\r\n|[Dadd9]Hold me through the midnight |[C#sus4]for Your mercy's sake\r\n```\r\n\r\n```ol:Verse 2\r\nEvery distant answer glows within Your word\r\nEvery hidden ember wakes when You are heard\r\n```\r\n\r\n```ol:Bridge 1\r\n|[Dadd9]Light upon light |[Emaj7]grace upon grace\r\n|[F#m]Song upon song |[C#sus4]face upon face\r\n```\r\n\r\n```ol:Final-Chorus\r\n// Up a whole step from F#m to G#m\r\n|[G#m]Hold me through the midnight |[F#maj7]keep my heart awake\r\n|[Eadd9]Hold me through the midnight |[D#sus4]for Your mercy's sake\r\n```\r\n\r\n```ol:Outro\r\nLantern light keeps burning while Your presence stays\r\n```\r\n"
+		content: TWELVE_EIGHT_LANTERNS_EXAMPLE
 	},
 	{
 		id: "example12-markdown-decorations",
 		fileName: "example12-markdown-decorations.ol.md",
 		title: "Markdown Decoration Demo",
 		description: "Bold, italic, and font color examples rendered directly inside Open Lyric fences.",
-		content: "# Markdown Decoration Demo\r\n\r\nUse this example to test inline markdown decoration such as bold, italic, and font color inside Open Lyric fences.\r\n\r\n```ol:Config\r\n- Title: Markdown Decoration Demo\r\n- Subtitle: Styling text inside Open Lyric fences\r\n- Description:\r\n	This draft shows **bold**, *italic*, and <font color=\"#0f766e\">color</font> text\r\n	inside fenced Open Lyric sections while chords still align with lyrics.\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: D\r\n- Tempo: 74bpm\r\n- Time: 4/4\r\n- Theme: Hope-filled worship\r\n- Structure: IV1CDO\r\n- Genre: Worship\r\n- Style: Contemporary\r\n- Strumming Patterns:\r\n	// Slow rolling pulse\r\n	d--u-- | d-u---\r\n	// Lift on the chorus\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Intro\r\n| D | A/C# | Bm7 | G |\r\n```\r\n\r\n```ol:Verse 1\r\n[D]You turn the **darkest** night to [A/C#]*morning*\r\n[Bm7]You speak in <font color=\"#0f766e\">mercy</font> over [G]me\r\n```\r\n\r\n```ol:Chorus\r\n// **Not bold**, *not italic*: a comment shows verbatim\r\n|[D]Sing a **new** song, let the *whole* heart rise\r\n|[A/C#]Hold to the <font color=\"#2563eb\">promise</font> lighting up the skies\r\n|[Bm7]Grace is still unfolding, [G]grace is still alive\r\n```\r\n\r\n```ol:Breakdown\r\n// Read it, don't sing it\r\nSpeak this softly:\r\n**You are near**\r\n*You are faithful*\r\n<font color=\"#dc2626\">You never let us go</font>\r\n```\r\n\r\n```ol:Outro\r\n|[D]Stay with me in the *quiet* [G]light\r\n```\r\n"
+		content: MARKDOWN_DECORATION_DEMO_EXAMPLE
 	},
 	{
 		id: "example13-sung-intro",
 		fileName: "example13-sung-intro.ol.md",
 		title: "Before the Light",
 		description: "Sung Intro: a cue and progression line followed by the lyric that opens the song over it.",
-		content: "# Before the Light\r\n\r\nUse this example to test a sung `Intro` — a cue and progression line followed by the lyric that opens the song over it. `Intro` and `Outro` are the two mixed sections: each line is read as a progression or as lyrics on its own, so a hook sung cold can sit under the progression that sets it up.\r\n\r\n```ol:Config\r\n- Title: Before the Light\r\n- Subtitle: A Sung Intro\r\n- Artist: Open Lyric Team\r\n- Copyright: 2026 Open Lyric\r\n- Key: G\r\n- Tempo: 68bpm\r\n- Time: 4/4\r\n- Theme: Waiting on God\r\n- Structure: IV1CV2CO\r\n- Strumming Patterns:\r\n	// Soft eighths under the sung intro\r\n	d--u-- | d-u---\r\n	// Full strum from the first verse\r\n	ddu--- | d-u-u-\r\n```\r\n\r\n```ol:Intro\r\n// The band waits a bar, then the voice comes in alone over the same figure\r\n{p: #1 } | G | D/F# | Em7 | Cadd9 | (2x)\r\nStill You are near, still You are near\r\nStill You are near when the daylight fades\r\n```\r\n\r\n```ol:Verse 1\r\nMorning breaks with mercy on the water\r\nEvery breath reminds me You are here\r\n```\r\n\r\n```ol:Chorus\r\n|[G]Before the light arrives, You are already good\r\n|[D/F#]Before I find the words, You have already heard\r\n|[Em7]Before the light arrives, You are already good\r\n|[Cadd9]Faithful in the waiting, faithful in the dark\r\n```\r\n\r\n```ol:Verse 2\r\nEvening folds the hours into stillness\r\nEvery scattered thought returns to rest\r\n```\r\n\r\n```ol:Outro\r\n{p: #1 } | G | D/F# | Em7 | Cadd9 |\r\n[G]Still You are near, [Em7]still You are near\r\n```\r\n"
+		content: BEFORE_THE_LIGHT_EXAMPLE
+	},
+	{
+		id: "example14-sheet-music",
+		fileName: "example14-sheet-music.ol.md",
+		title: "Silent Night",
+		description: "Sheet music in Score sections: the tune with chords and words under the notes, then a piano part on two staves.",
+		content: SILENT_NIGHT_EXAMPLE
 	}
 ];
 //#endregion
 //#region src/open-lyric-mcp/operations/reference.ts
+var schemaDocument = schema_default.replace(/\r\n?/g, "\n");
 function listExamples() {
 	return OPEN_LYRIC_EXAMPLES.map(({ id, fileName, title, description }) => ({
 		id,
@@ -6136,12 +7732,12 @@ function getExample(id) {
 	};
 }
 function getNotationDocument() {
-	return schema_default;
+	return schemaDocument;
 }
 /** The reference split at its `## N. Title` headings. */
 function listNotationSections() {
 	const sections = [];
-	const lines = schema_default.split("\n");
+	const lines = schemaDocument.split("\n");
 	let current = null;
 	let fence = "";
 	lines.forEach((line) => {
@@ -6175,7 +7771,7 @@ function getNotationSection(idOrTitle) {
 }
 /** The JSON fence under a `### <heading>` of the reference. */
 function readJsonBlockAfterHeading(headingPrefix) {
-	const lines = schema_default.split("\n");
+	const lines = schemaDocument.split("\n");
 	const headingIndex = lines.findIndex((line) => line.startsWith(`### ${headingPrefix}`));
 	if (headingIndex < 0) throw new Error(`schema.md has no "### ${headingPrefix}" heading.`);
 	for (let index = headingIndex + 1; index < lines.length; index += 1) {
@@ -6230,11 +7826,13 @@ var CONFIG_FIELD_NOTES = {
 	Time: "Time signature.",
 	Theme: "A free-text theme or topic.",
 	Structure: `The performance order in compact codes, e.g. ${STRUCTURE_SYNTAX_EXAMPLE}.`,
+	"Score Notation": "Comma-separated names of the Score sections the lyric view shows, in that order, e.g. Score 1, Score 2. It shows none without it.",
 	Genre: "Free text.",
 	Style: "Free text.",
 	Keywords: "Comma-separated search keywords, free text.",
 	Year: "The year the song was written or released, four digits like 2024.",
 	Melody: "The tune the lyrics are sung to, such as the name of an existing melody; free text.",
+	Version: "The version of this song document: a number (1) or dotted numbers (2.3.4).",
 	Attachments: "One link per line (YouTube, audio, video, PDF, image …), optionally [label](url).",
 	"Strumming Patterns": "One pattern per indented line, each optionally labelled by a // comment line above it; {p: #N} selects the Nth."
 };
@@ -6354,7 +7952,7 @@ function registerOpenLyricResources(server) {
 /** The zod pieces the Open Lyric MCP tools share. */
 var KEY_VALUES = CONFIG_KEY_VALUES;
 var TIME_VALUES = CONFIG_ENUM_FIELD_VALUES$1.Time;
-var SECTION_HEADERS = STRUCTURE_TOKEN_DEFINITIONS.map((definition) => definition.header);
+var SECTION_HEADERS = registry.getDefinitions().map((definition) => definition.header).filter((header) => header !== "Config");
 var keySchema = z.enum(KEY_VALUES).describe("A key as Config writes it: C, Db … B, Am … G#m.");
 var songSourceShape = {
 	text: z.string().optional().describe("The song as Open Lyric notation (Markdown with ```ol: fences)."),
@@ -6373,6 +7971,7 @@ var viewOptionsShape = {
 	hideAttachments: z.boolean().optional(),
 	showComments: z.boolean().optional().describe("Show // comment lines."),
 	hideNotes: z.boolean().optional().describe("Leave out the ol:Note sections the Structure does not list (shown after the song by default)."),
+	hideScores: z.boolean().optional().describe("Leave out the sheet music. By default the ABC notation of the ol:Score sections that Score Notation lists comes last in text, and over the sections in the lyric view. A pptx or slideshow deck never has it."),
 	section: z.string().optional().describe("Lyric view and text only: just this part, e.g. \"Chorus\" or \"Verse 2\".")
 };
 var diagnosticSchema = z.object({
@@ -6412,15 +8011,16 @@ var strummingPatternSchema = z.object({
 });
 var configValueSchema = z.union([
 	z.string(),
+	z.number(),
 	z.array(z.string()),
 	z.array(strummingPatternSchema),
 	z.null()
-]).describe("A string; a list for Description, Attachments, Locales and Keywords (one entry per line / tag / keyword); a list of { label?, pattern } for Strumming Patterns; empty or null to remove the field.");
-var sectionHeaderSchema = z.enum(SECTION_HEADERS).describe("The section type — spelling is exact.");
+]).describe("A string, or a number for Year and Version (write a dotted version as a string, \"1.10\"); a list for Description, Attachments, Locales, Keywords and Score Notation (one entry per line / tag / keyword / score); a list of { label?, pattern } for Strumming Patterns; empty or null to remove the field.");
+var sectionHeaderSchema = z.enum(SECTION_HEADERS).describe("The section type — spelling is exact. Score is sheet music and never part of Structure.");
 var songSectionSchema = z.object({
 	header: sectionHeaderSchema,
 	index: z.number().int().min(1).optional().describe("Makes the part name \"<header> <index>\"; only for numbered types."),
-	lines: z.array(z.string()).describe("The fence body, one entry per line: lyric lines with [Chord] annotations, progressions, // comments, indented translation lines.")
+	lines: z.array(z.string()).describe("The fence body, one entry per line: lyric lines with [Chord] annotations, progressions, // comments, indented translation lines; ABC notation in a Score.")
 });
 var songConfigSchema = z.object({
 	Title: z.string().min(1),
@@ -6439,8 +8039,10 @@ var songConfigSchema = z.object({
 	Keywords: z.array(z.string()).optional().describe("Serialized as one comma-separated line."),
 	Year: z.string().optional().describe("Four digits, e.g. 2024."),
 	Melody: z.string().optional().describe("The tune the lyrics are sung to."),
+	Version: z.union([z.number().int().min(0), z.string()]).optional().describe("1 or \"2.3.4\"."),
 	Attachments: z.array(z.string()).optional(),
-	"Strumming Patterns": z.array(strummingPatternSchema).optional()
+	"Strumming Patterns": z.array(strummingPatternSchema).optional(),
+	"Score Notation": z.array(z.string()).optional().describe("The Score sections the lyric view shows, in order, e.g. [\"Score 1\"]. Omit to show none.")
 });
 var songObjectSchema = z.object({
 	config: songConfigSchema,
@@ -6524,8 +8126,10 @@ function registerAnalysisTools({ server, files }) {
 			genre: z.string().optional(),
 			style: z.string().optional(),
 			keywords: z.array(z.string()),
+			scoreNotation: z.array(z.string()),
 			year: z.string().optional(),
 			melody: z.string().optional(),
+			version: z.string().optional(),
 			structure: structureSchema,
 			sections: z.array(sectionSchema),
 			chords: z.array(z.string()),
@@ -6628,7 +8232,7 @@ var EDIT = {
 function registerEditingTools({ server, files }) {
 	server.registerTool("create_song", {
 		title: "Create a song",
-		description: "Write a new, valid Open Lyric song from its fields and sections. Structure defaults to every section once, in order. Returns the notation, or writes it to path.",
+		description: "Write a new, valid Open Lyric song from its fields and sections. Structure defaults to every section once, in order, without any Score (sheet music). Returns the notation, or writes it to path.",
 		inputSchema: {
 			title: z.string().min(1),
 			subtitle: z.string().optional(),
@@ -6645,9 +8249,11 @@ function registerEditingTools({ server, files }) {
 			keywords: z.array(z.string()).optional().describe("Search keywords; written as one comma-separated line."),
 			year: z.union([z.number().int().min(1e3).max(9999), z.string()]).optional().describe("2024 or \"2024\"."),
 			melody: z.string().optional().describe("The tune the lyrics are sung to."),
+			version: z.union([z.number().int().min(0), z.string()]).optional().describe("The version of the song document: 1 or \"2.3.4\"."),
 			attachments: z.array(z.string()).optional().describe("URLs or [label](url)."),
 			strummingPatterns: z.array(strummingPatternSchema).optional(),
 			structure: z.string().optional().describe("Compact order like IV1CV2CBCO. Default: derived from sections."),
+			scoreNotation: z.array(z.string()).optional().describe("The Score sections the lyric view shows, in order, e.g. [\"Score 1\"]. Default: every one."),
 			sections: z.array(z.object({
 				header: sectionHeaderSchema,
 				index: z.number().int().min(1).optional(),
@@ -6723,7 +8329,7 @@ function registerEditingTools({ server, files }) {
 		description: "Set, replace or remove (empty value) one ol:Config field. A new field is inserted in canonical order. Title and Structure cannot be removed.",
 		inputSchema: {
 			...editShape,
-			field: z.string().describe("Title, Subtitle, Description, Artist, Copyright, Locales, Key, Tempo, Time, Theme, Structure, Genre, Style, Keywords, Year, Melody, Attachments or Strumming Patterns."),
+			field: z.string().describe("Title, Subtitle, Description, Artist, Copyright, Locales, Key, Tempo, Time, Theme, Structure, Score Notation, Genre, Style, Keywords, Year, Melody, Version, Attachments or Strumming Patterns."),
 			value: configValueSchema
 		},
 		outputSchema: {
@@ -6750,7 +8356,7 @@ function registerEditingTools({ server, files }) {
 	}));
 	server.registerTool("add_section", {
 		title: "Add a section",
-		description: "Add a section fence after the last one — numbered types get the next free number unless index is given — and append its code to Structure (appendToStructure: false to skip).",
+		description: "Add a section fence after the last one — numbered types get the next free number unless index is given — and append its code to Structure (appendToStructure: false to skip). A Score, sheet music in ABC notation, has no code and never goes in Structure; it is listed in Score Notation, which the first Score of a song adds.",
 		inputSchema: {
 			...editShape,
 			header: sectionHeaderSchema,
@@ -6781,7 +8387,7 @@ function registerEditingTools({ server, files }) {
 	}));
 	server.registerTool("rename_section", {
 		title: "Rename a section",
-		description: "Rename (or renumber, or retype) a section and rewrite every Structure step that plays it.",
+		description: "Rename (or renumber, or retype) a section and rewrite every Structure step that plays it, or its entry in Score Notation when it is a Score. Retyped to a Score, it leaves the Structure.",
 		inputSchema: {
 			...editShape,
 			section: z.string().describe("Current part name, e.g. \"Verse 2\"."),
@@ -6806,7 +8412,7 @@ function registerEditingTools({ server, files }) {
 	}));
 	server.registerTool("delete_section", {
 		title: "Delete a section",
-		description: "Remove a section fence and every Structure step that plays it.",
+		description: "Remove a section fence and every Structure step that plays it, or its entry in Score Notation when it is a Score.",
 		inputSchema: {
 			...editShape,
 			section: z.string().describe("The part name.")
@@ -6829,7 +8435,7 @@ function registerEditingTools({ server, files }) {
 	}));
 	server.registerTool("set_section_lines", {
 		title: "Replace a section's lines",
-		description: "Replace the whole body of one section — lyric lines with [Chord] annotations, progressions, // comments, indented translation lines.",
+		description: "Replace the whole body of one section — lyric lines with [Chord] annotations, progressions, // comments, indented translation lines; ABC notation in a Score.",
 		inputSchema: {
 			...editShape,
 			section: z.string().describe("The part name."),
@@ -7093,14 +8699,253 @@ function resolveMatchingChordEntry(database, search, { allowMajorFallback = true
 	return allowMajorFallback ? chordEntries.find((entry) => entry.suffix === "major") || null : null;
 }
 //#endregion
+//#region src/plugins/OpenLyric/domain/score/score-rewrite.ts
+/**
+* Moves a score to another key, and simplifies or drops its chord symbols,
+* by rewriting the notation itself.
+*
+* The engraving library can transpose while it draws, but picks the spelling
+* on its own (F# major where the song says Gb), and gives nothing back to
+* save. Here a note moves by letters as well as semitones, so every
+* accidental stays the kind it was.
+*/
+var BARE_CHORD_RE$3 = new RegExp(`^${CHORD_SYMBOL_SOURCE}$`);
+var PERCUSSION_CLEF_RE = /(?:^|[\s="])perc(?:$|[\s"])/;
+/**
+* From one song key to another, by the shorter way: B is one below C, not
+* eleven above. `semitones` fixes the distance instead. `null` means there is
+* nothing to move.
+*/
+function createScoreTransposition(sourceKeyText, targetKeyText, semitones) {
+	const source = parseMainKey(sourceKeyText);
+	const target = parseMainKey(targetKeyText);
+	if (!source || !target) return semitones ? { semitones } : null;
+	const up = ((target.chroma - source.chroma) % 12 + 12) % 12;
+	const distance = semitones ?? (up > 6 ? up - 12 : up);
+	const getLetterIndex = (tonic) => SCORE_LETTERS.indexOf(tonic[0]);
+	const letters = getLetterIndex(target.tonic) - getLetterIndex(source.tonic);
+	const octaves = Math.round((distance * 7 / 12 - letters) / 7);
+	return distance || letters ? {
+		semitones: distance,
+		letters: letters + octaves * 7
+	} : null;
+}
+/** What a key signature does to the note at `step`. */
+function getSigned(signature, step) {
+	return signature[(step % 7 + 7) % 7];
+}
+/** A note moved, on the letter asked for or the nearest that can be written. */
+function movePitch(step, alteration, letters, semitones) {
+	const pitch = getNaturalSemitones(step) + alteration + semitones;
+	const target = step + letters;
+	const moved = [
+		0,
+		1,
+		-1,
+		2,
+		-2
+	].map((nudge) => target + nudge).find((candidate) => formatAccidental(pitch - getNaturalSemitones(candidate)) !== null) ?? target;
+	return {
+		step: moved,
+		alteration: pitch - getNaturalSemitones(moved)
+	};
+}
+/**
+* The notes a signature is drawn on. An accidental that changes one of them has
+* to name the same note, or the engraver draws and plays both.
+*/
+var SHARP_NOTES = "fcgdAeB";
+var FLAT_NOTES = "BeAdGcF";
+function formatTonic(step, alteration) {
+	return `${formatNoteStep((step % 7 + 7) % 7)}${alteration > 0 ? "#" : alteration < 0 ? "b" : ""}`;
+}
+/** Rewrite the value of a `K:` field, and work out how its notes move. */
+function moveKey(value, key, { semitones, letters }) {
+	const getFifths = (steps) => key.fifths + 7 * semitones - 12 * steps;
+	const simplest = Math.round(getFifths(0) / 12);
+	let steps = letters ?? simplest;
+	if (key.tonic && Math.abs(getFifths(steps)) > 7) steps = simplest;
+	const notes = getFifths(steps) < 0 ? FLAT_NOTES : SHARP_NOTES;
+	const replacements = key.extras.map(({ accidental, letter, start, end }) => {
+		const moved = movePitch(getNoteStep(letter.toUpperCase(), ""), ACCIDENTAL_SEMITONES[accidental], steps, semitones);
+		const index = notes.toUpperCase().indexOf(formatTonic(moved.step, 0));
+		return {
+			start,
+			end,
+			text: `${formatAccidental(moved.alteration)}${notes[index]}`
+		};
+	});
+	if (key.tonic) {
+		const tonic = movePitch(getNoteStep(key.tonic[0], ""), key.tonic[1] === "#" ? 1 : key.tonic[1] === "b" ? -1 : 0, steps, semitones);
+		replacements.unshift({
+			start: key.tonicStart,
+			end: key.tonicStart + key.tonic.length,
+			text: formatTonic(tonic.step, tonic.alteration)
+		});
+	}
+	const movedValue = replacements.reduceRight((text, { start, end, text: next }) => text.slice(0, start) + next + text.slice(end), value);
+	return {
+		value: movedValue,
+		move: {
+			letters: steps,
+			from: key.signature,
+			to: parseScoreKey(movedValue)?.signature ?? key.signature,
+			chordKey: getMajorTonic(getFifths(key.tonic ? steps : simplest))
+		}
+	};
+}
+var ScoreRewriter = class {
+	options;
+	#voices = /* @__PURE__ */ new Map();
+	#voice;
+	#move = null;
+	#transposition;
+	#isInGroup = false;
+	#isInGrace = false;
+	constructor(options) {
+		this.options = options;
+		this.#transposition = options.transposition ?? null;
+		this.#voice = this.#getVoice("");
+		this.#readKey(options.key ?? "");
+	}
+	rewriteLine(line) {
+		if (line.kind === "field" && line.field) return {
+			text: this.#rewriteField(line),
+			shifts: []
+		};
+		const shifts = [];
+		let text = line.kind === "music" ? line.text.slice(0, line.indent) : line.text;
+		let drift = 0;
+		for (const token of line.tokens) {
+			const nextText = this.#rewriteToken(token);
+			if (nextText && text.length - token.start !== drift) {
+				drift = text.length - token.start;
+				shifts.push([text.length, token.start]);
+			}
+			text += nextText;
+		}
+		return {
+			text,
+			shifts
+		};
+	}
+	#getVoice(id) {
+		const voice = this.#voices.get(id) ?? {
+			move: null,
+			isPercussion: false,
+			from: /* @__PURE__ */ new Map(),
+			to: /* @__PURE__ */ new Map(),
+			last: /* @__PURE__ */ new Map(),
+			tied: /* @__PURE__ */ new Map(),
+			held: /* @__PURE__ */ new Map()
+		};
+		this.#voices.set(id, voice);
+		return voice;
+	}
+	/** Take in a `K:` value and return what it reads in the new key. */
+	#readKey(value, isInline = false) {
+		if (!this.#transposition) return value;
+		const key = parseScoreKey(value);
+		if (key === null) return value;
+		const moved = moveKey(value, key ?? parseScoreKey("none"), this.#transposition);
+		if (isInline) this.#voice.move = moved.move;
+		else {
+			this.#move = moved.move;
+			this.#voices.forEach((voice) => voice.move = null);
+		}
+		return key ? moved.value : value;
+	}
+	#readVoice(value) {
+		this.#voice = this.#getVoice(value.trim().split(/\s+/)[0] ?? "");
+		this.#voice.isPercussion ||= PERCUSSION_CLEF_RE.test(value);
+	}
+	#rewriteField({ text, indent, field }) {
+		if (field?.name === "V") this.#readVoice(field.value);
+		if (field?.name !== "K") return text;
+		const start = indent + 2;
+		const comment = text.slice(start).search(/%/);
+		const end = comment === -1 ? text.length : start + comment;
+		return text.slice(0, start) + this.#readKey(text.slice(start, end)) + text.slice(end);
+	}
+	#rewriteToken(token) {
+		const voice = this.#voice;
+		switch (token.type) {
+			case "chord-symbol": return this.#rewriteChord(token);
+			case "field":
+				if (token.field?.name === "V") this.#readVoice(token.field.value);
+				else if (token.field?.name === "K") return `[K:${this.#readKey(token.field.value, true)}]`;
+				return token.text;
+			case "bar":
+				voice.from.clear();
+				voice.to.clear();
+				return token.text;
+			case "group-start":
+				this.#isInGroup = true;
+				this.#startChord(voice);
+				return token.text;
+			case "group-end":
+				this.#isInGroup = false;
+				return token.text;
+			case "grace-start":
+			case "grace-end":
+				this.#isInGrace = token.type === "grace-start";
+				return token.text;
+			case "tie": {
+				const notes = Array.from(voice.last);
+				for (const [step, alteration] of this.#isInGroup ? notes.slice(-1) : notes) voice.tied.set(step, alteration);
+				return token.text;
+			}
+			case "note":
+				if (!this.#isInGroup && !this.#isInGrace) this.#startChord(voice);
+				return this.#rewriteNote(token, voice);
+			default: return token.text;
+		}
+	}
+	/** The next notes begin: what was tied is held now. */
+	#startChord(voice) {
+		voice.held = voice.tied;
+		voice.tied = /* @__PURE__ */ new Map();
+		voice.last = /* @__PURE__ */ new Map();
+	}
+	#rewriteChord({ text, value = "" }) {
+		const { hideChords, simplifyChords } = this.options;
+		if (hideChords) return "";
+		if (!BARE_CHORD_RE$3.test(value.trim())) return text;
+		const semitones = this.#transposition?.semitones ?? 0;
+		const move = this.#voice.move ?? this.#move;
+		const moved = semitones ? transposeChordSymbol(value, semitones, move?.chordKey ?? "") : value;
+		return `"${simplifyChords ? simplifyChordSymbol(moved) : moved}"`;
+	}
+	#rewriteNote(token, voice) {
+		const move = voice.move ?? this.#move;
+		if (!this.#transposition || !move || voice.isPercussion) return token.text;
+		const step = getNoteStep(token.letter ?? "C", token.octave ?? "");
+		const isWritten = Boolean(token.accidental);
+		const held = isWritten || this.#isInGrace ? void 0 : voice.held.get(step);
+		const alteration = isWritten ? ACCIDENTAL_SEMITONES[token.accidental ?? ""] : held ?? voice.from.get(step) ?? getSigned(move.from, step);
+		const moved = movePitch(step, alteration, move.letters, this.#transposition.semitones);
+		const current = voice.to.get(moved.step) ?? getSigned(move.to, moved.step);
+		const needsAccidental = isWritten || held === void 0 && current !== moved.alteration;
+		if (isWritten) voice.from.set(step, alteration);
+		if (needsAccidental) voice.to.set(moved.step, moved.alteration);
+		if (!this.#isInGrace) voice.last.set(step, alteration);
+		return `${needsAccidental ? formatAccidental(moved.alteration) : ""}${formatNoteStep(moved.step)}${token.length ?? ""}`;
+	}
+};
+/** Rewrite a parsed score line by line; the lines keep their numbers. */
+function rewriteScoreLines(lines, options) {
+	const rewriter = new ScoreRewriter(options);
+	return lines.map((line) => rewriter.rewriteLine(line));
+}
+//#endregion
 //#region src/plugins/OpenLyric/preview/controller/config-text-editing.ts
 /**
 * In-preview editing of the free-text `Config` fields — Title, Subtitle,
-* Description, Artist, Copyright, Theme, Genre, Style, Keywords, Year and
-* Melody.
+* Description, Artist, Copyright, Theme, Genre, Style, Keywords, Year,
+* Melody and Version.
 *
 * `Key`, `Time`, `Tempo`, `Locales`, `Structure`, `Attachments` and the
-* strumming patterns all have a picker of their own already. These eleven have
+* strumming patterns all have a picker of their own already. These twelve have
 * nothing to pick from: the reader types them. So the affordance is the value
 * itself — click it, or the pencil beside it, which is what a keyboard reaches
 * — and the rendered value is replaced in place by a text input holding the
@@ -7353,6 +9198,109 @@ var OLParser = class {
 		return nextValue;
 	}
 };
+//#endregion
+//#region src/plugins/OpenLyric/domain/score/score-compose.ts
+/** Keeps an empty line of a text block from ending the tune. */
+var INVISIBLE_LINE = String.fromCodePoint(8203);
+/** `70bpm` in 6/8 is 70 eighths a minute: a tempo counts the time's unit. */
+function createTempoField(tempo, time) {
+	const beats = tempo.match(/\d+/)?.[0];
+	return beats ? `Q:1/${parseScoreMeter(time)?.unit ?? 4}=${beats}` : "";
+}
+/** One body line as the engraver can take it. */
+function toTuneLine({ kind, text, field }) {
+	switch (kind) {
+		case "blank":
+		case "comment":
+		case "unknown": return "%";
+		case "field": return field?.name === "X" ? "%" : text.trimStart();
+		case "lyrics": return spaceScoreLyrics(text).trimStart();
+		case "text": return text.trim() ? text : INVISIBLE_LINE;
+		case "music": return text.trimStart().replaceAll(":|:", ":: ");
+		default: return text.trimStart();
+	}
+}
+/** The tune of a score's body, or `null` while it holds no music. */
+function composeScore(bodyLines, { defaults = {}, targetKey = "", hideChords, simplifyChords } = {}) {
+	const lines = parseScoreLines(bodyLines);
+	const musicStart = lines.findIndex((line) => line.kind === "music");
+	if (musicStart === -1) return null;
+	const songKey = defaults.key ?? "";
+	const rewritten = rewriteScoreLines(lines, {
+		key: songKey,
+		transposition: targetKey ? createScoreTransposition(songKey, targetKey) : null,
+		hideChords,
+		simplifyChords
+	});
+	const head = lines.slice(0, musicStart);
+	const getHeadField = (name) => head.find((line) => line.field?.name === name)?.field?.value;
+	const time = getHeadField("M") ?? defaults.time ?? "";
+	const hasOwnKey = head.some(({ field }) => field?.name === "K" && parseScoreKey(field.value) !== null);
+	const tune = ["X:1"];
+	const origins = [[]];
+	const addLine = (text, origin = []) => {
+		tune.push(text);
+		origins.push(origin);
+	};
+	if (getHeadField("M") === void 0 && defaults.time) addLine(`M:${defaults.time}`);
+	if (getHeadField("Q") === void 0 && defaults.tempo) addLine(createTempoField(defaults.tempo, defaults.time || time));
+	const keyLine = hasOwnKey ? -1 : lines.findIndex(({ kind, field }) => kind === "music" || /^[KPV]$/.test(field?.name ?? ""));
+	lines.forEach((line, index) => {
+		const { text, shifts } = rewritten[index];
+		if (index === keyLine) addLine(`K:${targetKey || songKey || "none"}`);
+		const { indent } = line;
+		addLine(toTuneLine({
+			...line,
+			text
+		}), [
+			index,
+			...indent ? [0, indent] : [],
+			...shifts.flatMap(([column, sourceColumn]) => [column - indent, sourceColumn])
+		]);
+	});
+	return {
+		tune: tune.join("\n"),
+		origins,
+		lines: rewritten.map(({ text }, sourceLine) => ({
+			text,
+			sourceLine
+		})).filter(({ text }) => !/^\s*\/\//.test(text))
+	};
+}
+//#endregion
+//#region src/plugins/OpenLyric/preview/score-markup.ts
+/** A body's lines, without the line break that ends its last one. */
+function splitScoreBody(body) {
+	const text = String(body ?? "").replace(/\r\n?/g, "\n");
+	return (text.endsWith("\n") ? text.slice(0, -1) : text).split("\n");
+}
+function renderScoreSource({ lines }, startLineNumber, helpers) {
+	return `<pre class="ol-score__source">${lines.map(({ text, sourceLine }) => {
+		return `<span class="ol-score__line"${startLineNumber ? helpers.getEditorDataAttributes(startLineNumber + 1 + sourceLine) : ""}>${helpers.escapeHtml(text)}</span>`;
+	}).join("\n")}</pre>`;
+}
+/** The comments of a score, above its staves; `''` while they are not shown. */
+function renderScoreComments(entries, helpers) {
+	const lines = entries.filter((entry) => entry.isComment).map(({ text, lineNumber, column }) => `<div class="ol-preview-line ol-preview-line--comment ol-score__comment"${helpers.getEditorDataAttributes(lineNumber, column)}><span class="ol-preview-line__comment">${helpers.escapeHtml(text)}</span></div>`);
+	return lines.length ? `<div class="ol-preview-lines">${lines.join("")}</div>` : "";
+}
+function renderScoreHtml(body, sourceLocation, display, helpers) {
+	const bodyLines = splitScoreBody(body);
+	if (!bodyLines.some((line) => line.trim())) return helpers.renderEmptyBody();
+	const startLineNumber = Number(sourceLocation?.startLineNumber) || 0;
+	const score = composeScore(bodyLines, display);
+	const tuneAttributes = score ? ` data-ol-score-tune="${helpers.escapeHtml(score.tune)}" data-ol-score-origins="${helpers.escapeHtml(JSON.stringify(score.origins))}"${startLineNumber ? ` data-ol-score-start-line="${startLineNumber + 1}"` : ""}` : "";
+	const source = score ?? { lines: bodyLines.map((text, sourceLine) => ({
+		text,
+		sourceLine
+	})).filter(({ text }) => !/^\s*\/\//.test(text)) };
+	return [
+		renderScoreComments(helpers.createPreviewLineEntries(body, sourceLocation), helpers),
+		`<div class="ol-score" data-ol-score=""${tuneAttributes}${helpers.getEditorDataAttributes(sourceLocation?.bodyLineNumber, sourceLocation?.bodyColumn)}>`,
+		renderScoreSource(source, startLineNumber, helpers),
+		"</div>"
+	].join("");
+}
 //#endregion
 //#region src/plugins/OpenLyric/preview/helpers.ts
 var DIRECTIVE_TOKEN_RE = /(\{[^{}\r\n]+\})/g;
@@ -7651,7 +9599,8 @@ function normalizePreviewViewOptions(viewOptions) {
 		showComments: Boolean(normalizedViewOptions.showComments),
 		labels: normalizedViewOptions.labels && typeof normalizedViewOptions.labels === "object" ? normalizedViewOptions.labels : null,
 		patternPreviewContext: normalizedViewOptions.patternPreviewContext || null,
-		patternPreviewTargetIdPrefix: String(normalizedViewOptions.patternPreviewTargetIdPrefix ?? "").trim()
+		patternPreviewTargetIdPrefix: String(normalizedViewOptions.patternPreviewTargetIdPrefix ?? "").trim(),
+		scoreDisplay: normalizedViewOptions.scoreDisplay || {}
 	};
 }
 /**
@@ -8497,24 +10446,38 @@ function renderStrummingPatternGrid(patternText, timeSignatureText, options = {}
 	].join("");
 }
 var openStrummingPatternIndexes = /* @__PURE__ */ new Set();
-var isTrackingStrummingPatternDisclosures = false;
+/** The scores the reader has opened there, by part name, for the same reason. */
+var openScoreNames = /* @__PURE__ */ new Set();
+var isTrackingPreviewDisclosures = false;
 /**
-* Listen, once per document, for a collapsible pattern card being opened or
-* closed, and remember it in `openStrummingPatternIndexes`. `toggle` does not
-* bubble, so the listener captures. A headless render (no `document`) has
-* nothing to open and installs nothing.
+* Listen, once per document, for a collapsible pattern card or score being
+* opened or closed, and remember it in `openStrummingPatternIndexes` or
+* `openScoreNames`. `toggle` does not bubble, so the listener captures. A
+* headless render (no `document`) has nothing to open and installs nothing.
 */
-function trackStrummingPatternDisclosures() {
-	if (isTrackingStrummingPatternDisclosures || typeof document === "undefined" || typeof document.addEventListener !== "function") return;
-	isTrackingStrummingPatternDisclosures = true;
+function trackPreviewDisclosures() {
+	if (isTrackingPreviewDisclosures || typeof document === "undefined" || typeof document.addEventListener !== "function") return;
+	isTrackingPreviewDisclosures = true;
 	document.addEventListener("toggle", (event) => {
 		const card = event.target;
-		if (!card || typeof card.hasAttribute !== "function" || !card.hasAttribute("data-pattern-collapsible")) return;
+		if (!card || typeof card.hasAttribute !== "function") return;
+		if (card.hasAttribute("data-score-collapsible")) {
+			const partName = card.getAttribute("data-ol-part-name") ?? "";
+			if (card.open) openScoreNames.add(partName);
+			else openScoreNames.delete(partName);
+			return;
+		}
+		if (!card.hasAttribute("data-pattern-collapsible")) return;
 		const patternIndex = Number.parseInt(card.getAttribute("data-pattern-index") ?? "", 10);
 		if (!Number.isInteger(patternIndex) || patternIndex < 0) return;
 		if (card.open) openStrummingPatternIndexes.add(patternIndex);
 		else openStrummingPatternIndexes.delete(patternIndex);
 	}, true);
+}
+/** What makes a score's `<details>` keep the state the reader left it in. */
+function getScoreDisclosureAttributes(partName) {
+	trackPreviewDisclosures();
+	return ` data-score-collapsible=""${openScoreNames.has(partName) ? " open" : ""}`;
 }
 function renderStrummingPatternCards(patternLines, timeSignatureText, options = {}) {
 	const patterns = Array.isArray(options.patterns) ? options.patterns : parseStrummingPatterns(patternLines, { allowZwspSeparators: options.allowZwspSeparators });
@@ -8530,7 +10493,7 @@ function renderStrummingPatternCards(patternLines, timeSignatureText, options = 
 	const collapsible = Boolean(options.collapsible);
 	const cardTagName = collapsible ? "details" : "section";
 	const headerTagName = collapsible ? "summary" : "div";
-	if (collapsible) trackStrummingPatternDisclosures();
+	if (collapsible) trackPreviewDisclosures();
 	return [
 		`<div class="${escapeHtml$1(containerClassName)}"${sharedPatternDataAttributes}>`,
 		...patterns.map((pattern, patternIndex) => {
@@ -8643,6 +10606,9 @@ function createPreviewHelpers(viewOptions = {}) {
 		renderLyricLineCollection(lines) {
 			return renderLyricLineCollection(lines, normalizedViewOptions);
 		},
+		renderScore(body, sourceLocation) {
+			return renderScoreHtml(body, sourceLocation, normalizedViewOptions.scoreDisplay, this);
+		},
 		renderMixedLineCollection(lines) {
 			return renderMixedLineCollection(lines, normalizedViewOptions);
 		},
@@ -8712,7 +10678,7 @@ function replaceElementTagName(element, tagName, droppedAttributes = []) {
 }
 /**
 * Unfold every Config extras disclosure inside `root` — the header's Theme,
-* Genre, Style, Keywords, Year and Melody rows and its Attachments list.
+* Genre, Style, Keywords, Year, Melody and Version rows and its Attachments list.
 *
 * The panel renders them folded (`renderConfigExtras`), which is a reader's
 * convenience — a picture of the song has nothing to click, so a printout, an
@@ -8722,12 +10688,17 @@ function replaceElementTagName(element, tagName, droppedAttributes = []) {
 * its summary goes: merely opening it would still draw the toggle row, and an
 * empty `<details>` would grow the browser's own "Details" label instead.
 *
-* The strumming pattern cards fold away too, so they are unfolded with them.
+* The strumming pattern cards and the sheet music fold away too, so they are
+* unfolded with them.
 */
 function expandOpenLyricExtras(root) {
 	if (!root || typeof root.querySelectorAll !== "function") return;
-	root.querySelectorAll("details.ol-song-view__pattern-card").forEach((element) => {
-		const card = replaceElementTagName(element, "section", ["open", "data-pattern-collapsible"]);
+	root.querySelectorAll("details.ol-song-view__pattern-card, details.ol-song-view__section").forEach((element) => {
+		const card = replaceElementTagName(element, "section", [
+			"open",
+			"data-pattern-collapsible",
+			"data-score-collapsible"
+		]);
 		if (!card) {
 			element.setAttribute("open", "");
 			return;
@@ -8915,6 +10886,27 @@ function listUnplacedNoteSteps(partMap, steps, options = {}) {
 	});
 	return notes;
 }
+/**
+* The song's sheet music: one step per `ol:Score` fence that `Score Notation`
+* lists, so none without that field. A score is the whole song on staves,
+* never a step of its Structure. `hideScores` leaves them all out.
+*/
+function listScoreSteps(partMap, entryMap, options = {}) {
+	if (options.hideScores) return [];
+	return selectShownScores(Array.from(partMap).filter(([, fence]) => fence?.parsedHeader?.kind === "score").map(([partName]) => partName), getConfigValue(entryMap, SCORE_NOTATION_FIELD)).map((partName) => ({
+		partName,
+		partText: partName
+	}));
+}
+/** How the scores of a song are shown: see `renderScoreHtml`. */
+function createScoreDisplay(configFence, transposition, options = {}) {
+	return {
+		defaults: readConfigScoreDefaults(configFence.body),
+		targetKey: transposition?.isActive ? transposition.targetKeyText : "",
+		hideChords: Boolean(options.hideBracketedKeys),
+		simplifyChords: Boolean(options.simplifyChords)
+	};
+}
 function filterStepsByPartName(steps, partNameFilter) {
 	if (!partNameFilter) return steps;
 	const match = steps.find((step) => (step.partName || step.partText) === partNameFilter);
@@ -9064,7 +11056,8 @@ var CONFIG_DETAIL_FIELDS = [
 	"Style",
 	"Keywords",
 	"Year",
-	"Melody"
+	"Melody",
+	"Version"
 ];
 function renderConfigDetailRows(entryMap, options = {}) {
 	const fields = [];
@@ -9158,7 +11151,7 @@ function createSectionRenderContext(fence, transposition = null, options = {}) {
 		fence,
 		sourceLocation,
 		lineEntries: createPreviewLineEntries(fence.body, sourceLocation, void 0, Boolean(options.showComments)).map((lineEntry) => {
-			if (lineEntry.isComment) return lineEntry;
+			if (lineEntry.isComment || fence.parsedHeader.kind === "score") return lineEntry;
 			const transposedText = transposeSectionText(lineEntry.text, fence.parsedHeader.kind, transposition);
 			return {
 				...lineEntry,
@@ -9206,7 +11199,7 @@ function hasInlineKeyMarkers(text) {
 }
 function isInlinePlainTextSection(sectionContext) {
 	const contentLineEntries = getContentLineEntries(sectionContext);
-	if (contentLineEntries.length !== 1) return false;
+	if (contentLineEntries.length !== 1 || sectionContext.fence.parsedHeader.kind === "score") return false;
 	const text = String(contentLineEntries[0]?.text ?? "").trim();
 	return Boolean(text) && !hasInlineKeyMarkers(text);
 }
@@ -9300,20 +11293,23 @@ function renderSongSection(step, partMap, transposition = null, options = {}) {
 	const sectionDataAttributes = getSongSectionDataAttributes(fence.parsedHeader);
 	const sectionTargetId = createSongViewTargetId(partName);
 	const titleEditorAttributes = getSongSectionTitleEditorDataAttributes(fence);
+	const isFolding = fence.parsedHeader.kind === "score";
+	const cardTagName = isFolding ? "details" : "section";
+	const lineTagName = isFolding ? "summary" : "div";
 	return [
-		`<section class="${[
+		`<${cardTagName} class="${[
 			"ol-song-view__section",
 			inlineSection ? "ol-song-view__section--inline" : "",
 			step.isUnplacedNote ? "ol-song-view__section--note" : ""
-		].filter(Boolean).join(" ")}"${sectionTargetId ? ` id="${previewHelpers.escapeHtml(sectionTargetId)}"` : ""}${sectionDataAttributes}${getSongSectionPartDataAttributes(partName)}${getSongSectionRangeDataAttributes(fence)}${getSongSectionIndexDataAttributes(sectionIndex, sectionTotal)}>`,
+		].filter(Boolean).join(" ")}"${sectionTargetId ? ` id="${previewHelpers.escapeHtml(sectionTargetId)}"` : ""}${sectionDataAttributes}${getSongSectionPartDataAttributes(partName)}${getSongSectionRangeDataAttributes(fence)}${getSongSectionIndexDataAttributes(sectionIndex, sectionTotal)}${isFolding ? getScoreDisclosureAttributes(partName) : ""}>`,
 		renderSongSectionIndex(sectionIndex),
-		`<div class="ol-song-view__section-line${inlineProgression ? " ol-song-view__section-line--inline" : ""}${inlinePlainText ? " ol-song-view__section-line--inline-text" : ""}">`,
+		`<${lineTagName} class="ol-song-view__section-line${inlineProgression ? " ol-song-view__section-line--inline" : ""}${inlinePlainText ? " ol-song-view__section-line--inline-text" : ""}"${isFolding ? titleEditorAttributes : ""}>`,
 		`<h2 class="ol-song-view__section-title"${titleEditorAttributes}>${previewHelpers.escapeHtml(partName)}:</h2>`,
 		repeatText ? `<span class="ol-preview-repeat ol-song-view__repeat">${previewHelpers.escapeHtml(repeatText)}</span>` : "",
 		inlineSection ? `<div class="ol-song-view__section-inline-body${inlinePlainText ? " ol-song-view__section-inline-body--text" : ""}">${sectionBody}</div>` : "",
-		"</div>",
+		`</${lineTagName}>`,
 		inlineSection ? "" : `<div class="ol-song-view__section-body">${sectionBody}</div>`,
-		"</section>"
+		`</${cardTagName}>`
 	].join("");
 }
 function renderSongSections(steps, partMap, transposition = null, options = {}) {
@@ -9340,6 +11336,18 @@ function renderNoteSections(noteSteps, partMap, transposition, options = {}) {
 		options.withDivider ? "<div class=\"ol-song-view__notes-divider\" role=\"separator\" aria-label=\"Song notes\"><span class=\"ol-song-view__notes-divider-label\" data-ol-translate=\"\">Song notes</span></div>" : "",
 		"<div class=\"ol-song-view__sections ol-song-view__notes\">",
 		...noteSteps.map((step) => renderSongSection(step, partMap, transposition, options)),
+		"</div>"
+	].join("");
+}
+/**
+* The song's sheet music, between its header and its sections and full width:
+* a staff is as wide as the page allows, never half of it.
+*/
+function renderScoreSections(scoreSteps, partMap, options = {}) {
+	if (!scoreSteps.length) return "";
+	return [
+		"<div class=\"ol-song-view__sections ol-song-view__scores\">",
+		...scoreSteps.map((step) => renderSongSection(step, partMap, null, options)),
 		"</div>"
 	].join("");
 }
@@ -9427,6 +11435,20 @@ function createSongSectionsPlainTextData(steps, partMap, transposition = null, o
 		return createSongSectionPlainTextData(createSectionRenderContext(fence, transposition, options), step, options);
 	});
 }
+/** A score in plain text is its notation, in the key being shown. */
+function createScoresPlainTextData(scoreSteps, partMap, scoreDisplay) {
+	return scoreSteps.map(({ partName }) => {
+		const lines = composeScore(String(partMap.get(partName)?.body ?? "").replace(/\n$/, "").split("\n"), scoreDisplay)?.lines ?? [];
+		return {
+			partName,
+			repeatText: "",
+			heading: `${partName}:`,
+			isInline: false,
+			isScore: true,
+			lineGroups: trimPlainTextLines(lines.map(({ text }) => text)).map((text) => [text])
+		};
+	});
+}
 function createPlainTextStructureLine(structureEntry, parsedSteps = null) {
 	const steps = Array.isArray(parsedSteps) ? parsedSteps : parseStructureSteps(structureEntry);
 	if (steps.length) return `Structure: ${steps.map((step) => step.partName || step.partText || "Untitled Part").join(" - ")}`;
@@ -9468,6 +11490,7 @@ function createPlainTextAdditionalConfigLines(entryMap, options = {}) {
 	const keywordsText = options.hideKeywords ? "" : getPlainTextConfigValue(entryMap, "Keywords");
 	const yearText = getPlainTextConfigValue(entryMap, "Year");
 	const melodyText = getPlainTextConfigValue(entryMap, "Melody");
+	const versionText = getPlainTextConfigValue(entryMap, "Version");
 	const attachmentLines = options.hideAttachments ? [] : getPlainTextConfigValueLines(entryMap, "Attachments");
 	return [
 		...createPlainTextConfigFieldBlock("Description", descriptionLines),
@@ -9478,6 +11501,7 @@ function createPlainTextAdditionalConfigLines(entryMap, options = {}) {
 		...keywordsText ? [`- Keywords: ${keywordsText}`] : [],
 		...yearText ? [`- Year: ${yearText}`] : [],
 		...melodyText ? [`- Melody: ${melodyText}`] : [],
+		...versionText ? [`- Version: ${versionText}`] : [],
 		...createPlainTextConfigFieldBlock("Attachments", attachmentLines, { alwaysExpanded: true })
 	];
 }
@@ -9497,6 +11521,7 @@ function createOpenLyricPresentationData(markdown, options = {}) {
 	const partNameFilter = normalizePartNameFilter(options);
 	const steps = filterStepsByPartName(allSteps, partNameFilter);
 	const noteSteps = partNameFilter && steps.length ? [] : filterStepsByPartName(listUnplacedNoteSteps(partMap, allSteps, options), partNameFilter);
+	const scoreSteps = partNameFilter && steps.length ? [] : filterStepsByPartName(listScoreSteps(partMap, configEntries, options), partNameFilter);
 	const strummingPatternLines = options.hideStrummingPatterns ? [] : createPlainTextStrummingPatternLines(configEntries, { patterns: patternPreviewContext?.patterns });
 	const structureLine = createPlainTextStructureLine(structureEntry, allSteps);
 	const title = getPlainTextConfigValue(configEntries, "Title") || "Untitled Song";
@@ -9511,18 +11536,22 @@ function createOpenLyricPresentationData(markdown, options = {}) {
 		metaLine,
 		strummingPatternLines,
 		structureLine,
-		sections: [...createSongSectionsPlainTextData(steps, partMap, transposition, {
-			hideBracketedKeys: Boolean(options.hideBracketedKeys),
-			hideLeadingBars: Boolean(options.hideLeadingBars),
-			simplifyChords: Boolean(options.simplifyChords)
-		}), ...createSongSectionsPlainTextData(noteSteps, partMap, transposition, {
-			hideBracketedKeys: Boolean(options.hideBracketedKeys),
-			hideLeadingBars: Boolean(options.hideLeadingBars),
-			simplifyChords: Boolean(options.simplifyChords)
-		}).map((sectionData) => ({
-			...sectionData,
-			isNote: true
-		}))]
+		sections: [
+			...createSongSectionsPlainTextData(steps, partMap, transposition, {
+				hideBracketedKeys: Boolean(options.hideBracketedKeys),
+				hideLeadingBars: Boolean(options.hideLeadingBars),
+				simplifyChords: Boolean(options.simplifyChords)
+			}),
+			...createSongSectionsPlainTextData(noteSteps, partMap, transposition, {
+				hideBracketedKeys: Boolean(options.hideBracketedKeys),
+				hideLeadingBars: Boolean(options.hideLeadingBars),
+				simplifyChords: Boolean(options.simplifyChords)
+			}).map((sectionData) => ({
+				...sectionData,
+				isNote: true
+			})),
+			...createScoresPlainTextData(scoreSteps, partMap, createScoreDisplay(configFence, transposition, options))
+		]
 	};
 }
 function renderOpenLyricPlainText(markdown, options = {}) {
@@ -9537,7 +11566,7 @@ function renderOpenLyricPlainText(markdown, options = {}) {
 		...Array.isArray(presentationData.configFieldLines) ? presentationData.configFieldLines : []
 	].filter(Boolean).join("\n"), presentationData.sections.map((sectionData) => renderSongSectionPlainTextData(sectionData)).filter(Boolean).join("\n\n")].filter(Boolean).join("\n\n").trim();
 }
-function renderConfigStructureCollection(entryMap, partMap, options = {}) {
+function renderConfigStructureCollection(configFence, entryMap, partMap, options = {}) {
 	const structureEntry = entryMap.get("Structure") || null;
 	const parsedOriginalKey = parseMainKey(getConfigValue(entryMap, "Key"));
 	const selectedStructureKeys = options.selectedStructureKeys && typeof options.selectedStructureKeys === "object" ? options.selectedStructureKeys : {};
@@ -9550,33 +11579,40 @@ function renderConfigStructureCollection(entryMap, partMap, options = {}) {
 	const structureOverview = structureEntry ? renderReadOnlyStructureValue(structureEntry.values) : "";
 	const hideBracketedKeys = Boolean(options.hideBracketedKeys);
 	const simplifyChords = Boolean(options.simplifyChords);
+	const hideLeadingBars = Boolean(options.hideLeadingBars);
+	const transposition = createChordTransposition(parsedOriginalKey?.raw || "", selectedKeyText);
 	const sectionPreviewHelpers = createPreviewHelpers({
 		hideBracketedKeys,
-		hideLeadingBars: Boolean(options.hideLeadingBars),
+		hideLeadingBars,
 		showComments: Boolean(options.showComments),
 		patternPreviewContext: options.patternPreviewContext || null,
-		patternPreviewTargetIdPrefix: OPEN_LYRIC_PATTERN_TARGET_ID_PREFIX
+		patternPreviewTargetIdPrefix: OPEN_LYRIC_PATTERN_TARGET_ID_PREFIX,
+		scoreDisplay: createScoreDisplay(configFence, transposition, options)
 	});
-	const transposition = createChordTransposition(parsedOriginalKey?.raw || "", selectedKeyText);
 	const partNameFilter = normalizePartNameFilter(options);
 	const allSteps = parseStructureSteps(structureEntry);
 	const steps = filterStepsByPartName(allSteps, partNameFilter);
 	const noteSteps = filterStepsByPartName(listUnplacedNoteSteps(partMap, allSteps, options), steps.length ? "" : partNameFilter);
 	const shownNoteSteps = partNameFilter && steps.length ? [] : noteSteps;
-	if (partNameFilter && !steps.length && !shownNoteSteps.length) return "";
+	const scoreSteps = partNameFilter && steps.length ? [] : filterStepsByPartName(listScoreSteps(partMap, entryMap, options), partNameFilter);
+	const bodyOptions = {
+		showComments: Boolean(options.showComments),
+		previewHelpers: sectionPreviewHelpers
+	};
+	const scores = renderScoreSections(scoreSteps, partMap, bodyOptions);
+	if (partNameFilter && !steps.length && !shownNoteSteps.length) return scores;
 	const structureBody = partNameFilter ? "" : `${metaSummary ? "<div class=\"ol-song-view__structure-meta\">" + metaSummary + "</div>" : ""}${structureOverview ? "<div class=\"ol-song-view__structure-overview\">" + structureOverview + "</div>" : ""}`;
 	return [
+		scores,
 		"<div class=\"ol-song-view__structures\">",
 		[
 			`<div class="ol-song-view__structure" data-structure-key-id="${previewHelpers.escapeHtml(structureKeyId)}">`,
 			`<div class="ol-song-view__structure-body">${structureBody}${steps.length || !partNameFilter ? renderSongSections(steps, partMap, transposition, {
-				simplifyChords,
-				showComments: Boolean(options.showComments),
-				previewHelpers: sectionPreviewHelpers
+				...bodyOptions,
+				simplifyChords
 			}) : ""}${renderNoteSections(shownNoteSteps, partMap, transposition, {
+				...bodyOptions,
 				simplifyChords,
-				showComments: Boolean(options.showComments),
-				previewHelpers: sectionPreviewHelpers,
 				withDivider: !partNameFilter
 			})}</div>`,
 			"</div>"
@@ -9595,7 +11631,7 @@ function renderOpenLyricPreviewHtml(markdown, context = {}) {
 		...options,
 		patternPreviewContext: options.patternPreviewContext || createStrummingPatternPreviewContextFromConfigBody(configFence.body)
 	};
-	const sections = renderConfigStructureCollection(configEntries, partMap, resolvedOptions);
+	const sections = renderConfigStructureCollection(configFence, configEntries, partMap, resolvedOptions);
 	if (normalizePartNameFilter(resolvedOptions)) return sections ? [
 		"<section class=\"ol-song-view\">",
 		sections,
@@ -9620,7 +11656,8 @@ function renderOpenLyricPreview(markdown, options = {}) {
 //#region src/open-lyric-mcp/operations/music.ts
 /**
 * Music theory over a song: transposing the notation itself (every chord
-* annotation and progression token, plus the Config `Key`), single chords,
+* annotation and progression token, the notes of its sheet music, plus the
+* Config `Key`), single chords,
 * the chords of a key, and a chord's voicings on guitar or ukulele from the
 * chord database the editor's chord popup uses.
 */
@@ -9687,6 +11724,13 @@ function transposeInlineChords(line, transposition) {
 		return `[${transposeChordSymbol(chordText, transposition.semitoneOffset, transposition.targetKeyText)}]`;
 	});
 }
+/** A score's lines in the new key; `semitones` says which way they move. */
+function transposeScoreLines(lines, { fromKey, toKey, semitones }) {
+	return rewriteScoreLines(parseScoreLines(lines), {
+		key: fromKey,
+		transposition: createScoreTransposition(fromKey, toKey, semitones)
+	}).map(({ text }) => text);
+}
 function transposeSong(text, options) {
 	const source = String(text ?? "");
 	const { transposition, fromKey, toKey } = resolveSongTransposition(source, options);
@@ -9694,6 +11738,19 @@ function transposeSong(text, options) {
 	parseOpenLyricFences(source).forEach((fence) => {
 		const kind = String(fence.parsedHeader?.kind ?? "");
 		const isConfig = fence.parsedHeader?.header === "Config";
+		if (kind === "score") {
+			const semitones = options.toKey ? void 0 : Number(options.semitones);
+			if (semitones ?? transposition.isActive) {
+				const bodyStart = fence.startLineNumber;
+				const bodyLines = lines.slice(bodyStart, fence.endLineNumber - 1);
+				lines.splice(bodyStart, bodyLines.length, ...transposeScoreLines(bodyLines, {
+					fromKey,
+					toKey,
+					semitones
+				}));
+			}
+			return;
+		}
 		for (let lineNumber = fence.startLineNumber + 1; lineNumber < fence.endLineNumber; lineNumber += 1) {
 			const line = lines[lineNumber - 1] ?? "";
 			if (isConfig) {
@@ -9807,7 +11864,7 @@ var READ_ONLY$1 = {
 function registerMusicTools({ server, files }) {
 	server.registerTool("transpose_song", {
 		title: "Transpose a song",
-		description: "Rewrite the notation in another key: every [Chord] annotation and progression chord, plus the Config Key. Give toKey (same mode as the song) or semitones. Bracketed text that is not a chord is left alone. With path, the file is rewritten unless dryRun.",
+		description: "Rewrite the notation in another key: every [Chord] annotation and progression chord, the notes, keys and chord symbols of the sheet music, plus the Config Key. Give toKey (same mode as the song) or semitones. Bracketed text that is not a chord is left alone. With path, the file is rewritten unless dryRun.",
 		inputSchema: {
 			...editShape,
 			toKey: keySchema.optional(),
@@ -9958,7 +12015,7 @@ function registerReferenceTools({ server }) {
 	}));
 	server.registerTool("get_notation_reference", {
 		title: "Read the notation reference",
-		description: "The Open Lyric notation reference: fences, sections, inline notation (chords, bars, repeats, directives), Config, Structure, every diagnostic, a complete example, and the machine-readable schemas. Without section: the list of sections. Read it before writing a song by hand.",
+		description: "The Open Lyric notation reference: fences, sections, sheet music, inline notation (chords, bars, repeats, directives), Config, Structure, every diagnostic, a complete example, and the machine-readable schemas. Without section: the list of sections. Read it before writing a song by hand.",
 		inputSchema: { section: z.string().optional().describe("A section number (\"3\") or title (\"Structure\").") },
 		outputSchema: {
 			sections: z.array(z.object({
@@ -9992,7 +12049,7 @@ function registerReferenceTools({ server }) {
 	}));
 	server.registerTool("list_fence_types", {
 		title: "List the section types",
-		description: "Every ol: fence type: header, kind, whether it is numbered, its Structure code, and its body rule (lyric, progression, mixed, freeText).",
+		description: "Every ol: fence type: header, kind, whether it is numbered, its Structure code, and its body rule (lyric, progression, mixed, freeText, score).",
 		inputSchema: {},
 		outputSchema: {
 			fences: z.array(z.object({
@@ -10045,7 +12102,7 @@ function registerReferenceTools({ server }) {
 var document_theme_default = ":root{--page-background:radial-gradient(circle at 0% 0%, #fffdf5, #f4f3ee 45%, #ece9dd 100%);--surface:#fff;--surface-elevated:#fff;--ink:#1f2a37;--muted:#495057;--line:#d8d5c8;--heading:#213547;--accent:#115e59;--accent-halo:#115e5933;--focus-ring-rgb:17, 94, 89;--shell-resize-hide:#dc2626;--shell-resize-hide-halo:#dc26262e;--unsaved:#dc2626;--unsaved-halo:#dc26262e;--shadow:0 12px 28px #1f2a3714;--drop-text:#0f4c47;--drop-scrim:#ffffffc2;--preview-code-bg:#f6f8fa;--preview-code-border:#e1e4e8;--theme-toggle-border:#9ca3af;--theme-toggle-hover-bg:#ecfdf5;--toolbar-icon-active-bg:#115e591f;--toolbar-icon-active-border:#115e5970;--toolbar-icon-active-ink:#0f4c47;--settings-menu-shadow:var(--shadow);--floating-trigger-shadow:0 .18rem .45rem #0f172a14, 0 .7rem 1.6rem #0f172a29;color-scheme:light}:root[data-theme=dark]{--page-background:radial-gradient(circle at 0% 0%, #13222a, #0e1720 45%, #080d13 100%);--surface:#101923;--surface-elevated:#101923d1;--ink:#e5edf5;--muted:#94a3b8;--line:#223242;--heading:#f8fafc;--accent:#4fd1c5;--accent-halo:#4fd1c540;--focus-ring-rgb:79, 209, 197;--shell-resize-hide:#f87171;--shell-resize-hide-halo:#f871713d;--unsaved:#f87171;--unsaved-halo:#f871713d;--shadow:0 16px 34px #00000057;--drop-text:#d8fbf6;--drop-scrim:#080d13d1;--preview-code-bg:#18232f;--preview-code-border:#2b3e50;--theme-toggle-border:#5f7388;--theme-toggle-hover-bg:#18303b;--toolbar-icon-active-bg:#4fd1c529;--toolbar-icon-active-border:#4fd1c57a;--toolbar-icon-active-ink:#d8fbf6;--settings-menu-shadow:0 .2rem .55rem #00000038, 0 .85rem 1.9rem #00000061;--floating-trigger-shadow:0 .2rem .55rem #00000038, 0 .85rem 1.9rem #00000061;color-scheme:dark}body{background:var(--surface);color:var(--ink);margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Noto Sans,Noto Sans Khmer,sans-serif}.ol-mcp-document{box-sizing:border-box;max-width:960px;margin:0 auto}@media print{.ol-mcp-document{max-width:none}}";
 //#endregion
 //#region src/plugins/OpenLyric/preview/styles.scss?inline
-var styles_default = ":root{--preview-ol-border:#cfe2dd;--preview-ol-border-current:var(--preview-ol-border);--preview-ol-heading:#163b39;--preview-ol-muted:#68804b;--preview-ol-chip-bg:#115e5914;--preview-ol-chip-border:#115e5933;--preview-ol-token:#8c5a13;--preview-ol-accent-current:var(--accent);--preview-repeat-bg:#ffffff34;--preview-repeat-border:#dc2626;--preview-repeat-text:black;--song-view-chord:#ef4444;--song-view-muted:#6b7280;--song-view-pattern-card-bg:#ffffffd1;--song-view-pattern-bg:linear-gradient(180deg, #fffffffa 0%, #f8fafcf5 100%);--song-view-pattern-border:#0f172a14;--song-view-pattern-ink:#111827;--song-view-pattern-divider:#64748b47;--chord-popup-bg:linear-gradient(180deg, #fffffffa 0%, #f4f7f5fa 100%);--chord-popup-border:#115e5933;--chord-popup-shadow:0 22px 44px #1f2a372e;--chord-popup-diagram-bg:linear-gradient(180deg, #fffffffa 0%, #f7fafcfa 100%);--chord-popup-diagram-surface:#fff;--chord-popup-diagram-border:#115e5929;--chord-popup-diagram-ink:#102a43;--chord-popup-diagram-line:#1f2a3757;--chord-popup-diagram-label:#52606d;--chord-popup-diagram-shadow:inset 0 1px 0 #ffffffc7;--preview-ol-bg:transparent}:root[data-theme=dark],[data-ol-theme=dark]{--preview-ol-bg:linear-gradient(180deg, #13222a 0%, #111b24 100%);--preview-ol-border:#28404e;--preview-ol-border-current:var(--preview-ol-border);--preview-ol-heading:#ecfeff;--preview-ol-muted:#a2c875;--preview-ol-chip-bg:#4fd1c51a;--preview-ol-chip-border:#4fd1c53d;--preview-ol-token:#ffd089;--preview-ol-accent-current:var(--accent);--preview-repeat-bg:#00000034;--preview-repeat-border:#f87171;--preview-repeat-text:white;--song-view-chord:#f87171;--song-view-muted:#94a3b8;--song-view-pattern-card-bg:#0c141ce0;--song-view-pattern-bg:linear-gradient(180deg, #13222af5 0%, #0b141df0 100%);--song-view-pattern-border:#94a3b838;--song-view-pattern-ink:#f8fafc;--song-view-pattern-divider:#94a3b847;--chord-popup-bg:linear-gradient(180deg, #13222afa 0%, #0b141dfa 100%);--chord-popup-border:#4fd1c538;--chord-popup-shadow:0 22px 46px #0000006b;--chord-popup-diagram-bg:linear-gradient(180deg, #080d13fa 0%, #0f1720fa 100%);--chord-popup-diagram-surface:#0c1720;--chord-popup-diagram-border:#4fd1c52e;--chord-popup-diagram-ink:#f8fafc;--chord-popup-diagram-line:#e5edf566;--chord-popup-diagram-label:#cbd5e1;--chord-popup-diagram-shadow:inset 0 1px 0 #ffffff0a}:root[data-theme=light-bs],[data-ol-theme=light-bs]{--preview-ol-border:#dee2e6;--preview-ol-border-current:var(--preview-ol-border);--preview-ol-heading:#000;--preview-ol-muted:#6c757d;--preview-ol-chip-bg:#0d6efd1a;--preview-ol-chip-border:#0d6efd40;--preview-ol-token:#997404;--preview-ol-accent-current:var(--accent);--preview-repeat-bg:#fff3;--preview-repeat-border:#dc3545;--preview-repeat-text:#212529;--song-view-chord:#d63384;--song-view-muted:#6c757d;--song-view-pattern-card-bg:#fff;--song-view-pattern-bg:#f8f9fa;--song-view-pattern-border:#dee2e6;--song-view-pattern-ink:#212529;--song-view-pattern-divider:#2125292d;--chord-popup-bg:#fff;--chord-popup-border:#dee2e6;--chord-popup-shadow:0 1rem 3rem #0000002d;--chord-popup-diagram-bg:#f8f9fa;--chord-popup-diagram-surface:#fff;--chord-popup-diagram-border:#dee2e6;--chord-popup-diagram-ink:#212529;--chord-popup-diagram-line:#21252980;--chord-popup-diagram-label:#6c757d;--chord-popup-diagram-shadow:none;--preview-ol-bg:transparent}:root[data-theme=dark-bs],[data-ol-theme=dark-bs]{--preview-ol-bg:#2b3035;--preview-ol-border:#495057;--preview-ol-border-current:var(--preview-ol-border);--preview-ol-heading:#fff;--preview-ol-muted:#adb5bd;--preview-ol-chip-bg:#6ea8fe24;--preview-ol-chip-border:#6ea8fe52;--preview-ol-token:#ffda6a;--preview-ol-accent-current:var(--accent);--preview-repeat-bg:#0003;--preview-repeat-border:#ea868f;--preview-repeat-text:#dee2e6;--song-view-chord:#e685b5;--song-view-muted:#adb5bd;--song-view-pattern-card-bg:#343a40;--song-view-pattern-bg:#2b3035;--song-view-pattern-border:#495057;--song-view-pattern-ink:#fff;--song-view-pattern-divider:#dee2e640;--chord-popup-bg:#2b3035;--chord-popup-border:#495057;--chord-popup-shadow:0 1rem 3rem #0009;--chord-popup-diagram-bg:#212529;--chord-popup-diagram-surface:#2b3035;--chord-popup-diagram-border:#495057;--chord-popup-diagram-ink:#fff;--chord-popup-diagram-line:#dee2e680;--chord-popup-diagram-label:#adb5bd;--chord-popup-diagram-shadow:none}[data-ol-theme=light]{--preview-ol-border:#cfe2dd;--preview-ol-border-current:var(--preview-ol-border);--preview-ol-heading:#163b39;--preview-ol-muted:#68804b;--preview-ol-chip-bg:#115e5914;--preview-ol-chip-border:#115e5933;--preview-ol-token:#8c5a13;--preview-ol-accent-current:var(--accent);--preview-repeat-bg:#ffffff34;--preview-repeat-border:#dc2626;--preview-repeat-text:black;--song-view-chord:#ef4444;--song-view-muted:#6b7280;--song-view-pattern-card-bg:#ffffffd1;--song-view-pattern-bg:linear-gradient(180deg, #fffffffa 0%, #f8fafcf5 100%);--song-view-pattern-border:#0f172a14;--song-view-pattern-ink:#111827;--song-view-pattern-divider:#64748b47;--chord-popup-bg:linear-gradient(180deg, #fffffffa 0%, #f4f7f5fa 100%);--chord-popup-border:#115e5933;--chord-popup-shadow:0 22px 44px #1f2a372e;--chord-popup-diagram-bg:linear-gradient(180deg, #fffffffa 0%, #f7fafcfa 100%);--chord-popup-diagram-surface:#fff;--chord-popup-diagram-border:#115e5929;--chord-popup-diagram-ink:#102a43;--chord-popup-diagram-line:#1f2a3757;--chord-popup-diagram-label:#52606d;--chord-popup-diagram-shadow:inset 0 1px 0 #ffffffc7;--preview-ol-bg:transparent}.ol-lyric-panel .topbar-settings__open-lyric-controls,.ol-standalone-preview .topbar-settings__open-lyric-controls{gap:.5rem;display:grid}.ol-lyric-panel .topbar-settings__open-lyric-row,.ol-standalone-preview .topbar-settings__open-lyric-row{flex-wrap:wrap;align-items:center;gap:.45rem;display:flex}.ol-lyric-panel .topbar-settings__open-lyric-row--wrap,.ol-standalone-preview .topbar-settings__open-lyric-row--wrap{gap:.35rem}.ol-lyric-panel .topbar-settings__open-lyric-toggle-group,.ol-standalone-preview .topbar-settings__open-lyric-toggle-group{width:100%;max-width:100%}.ol-lyric-panel .topbar-settings__open-lyric-toggle-group>.topbar-settings__open-lyric-toggle-btn,.ol-standalone-preview .topbar-settings__open-lyric-toggle-group>.topbar-settings__open-lyric-toggle-btn{--bs-btn-color:var(--heading);--bs-btn-bg:transparent;--bs-btn-border-color:var(--preview-ol-border-current);--bs-btn-hover-color:var(--preview-ol-accent-current);--bs-btn-hover-bg:color-mix(in srgb, var(--preview-ol-accent-current) 10%, transparent);--bs-btn-hover-border-color:var(--preview-ol-accent-current);--bs-btn-active-color:var(--preview-ol-accent-current);--bs-btn-active-bg:color-mix(in srgb, var(--preview-ol-accent-current) 16%, transparent);--bs-btn-active-border-color:var(--preview-ol-accent-current);--bs-btn-focus-shadow-rgb:var(--focus-ring-rgb);white-space:nowrap;flex:1 1 0;min-width:0;font-size:.78rem;font-weight:600;line-height:1.15}.ol-lyric-panel .topbar-settings__open-lyric-toggle-group>.topbar-settings__open-lyric-toggle-btn[aria-pressed=true],.ol-standalone-preview .topbar-settings__open-lyric-toggle-group>.topbar-settings__open-lyric-toggle-btn[aria-pressed=true]{--bs-btn-color:var(--preview-ol-accent-current);--bs-btn-bg:color-mix(in srgb, var(--preview-ol-accent-current) 18%, transparent);--bs-btn-border-color:var(--preview-ol-accent-current);--bs-btn-hover-color:var(--preview-ol-accent-current);--bs-btn-hover-bg:color-mix(in srgb, var(--preview-ol-accent-current) 22%, transparent);--bs-btn-hover-border-color:var(--preview-ol-accent-current)}.ol-lyric-panel .topbar-settings__structure-label,.ol-standalone-preview .topbar-settings__structure-label{color:var(--muted);font-size:.78rem;font-weight:600}.ol-lyric-panel .topbar-settings__structure-key-control,.ol-standalone-preview .topbar-settings__structure-key-control{flex-wrap:wrap}.ol-lyric-panel [data-ol-ref=openLyricPreview]{height:auto;min-height:0;color:var(--ink);overscroll-behavior:contain;line-height:1.6;font-family:var(--ol-font-family,inherit);font-size:var(--ol-font-size,inherit);flex:auto;padding:1.25rem;overflow:auto}.ol-lyric-panel [data-ol-ref=openLyricPreview]>:first-child{margin-top:0}.ol-lyric-panel [data-ol-ref=openLyricPreview]>:last-child{margin-bottom:0}.ol-lyric-panel [data-ol-ref=openLyricPreview]>*{box-sizing:border-box;width:fit-content}.ol-lyric-panel [data-ol-ref=openLyricPreview] a{color:var(--accent)}.ol-lyric-panel [data-ol-ref=openLyricPreview] h1,.ol-lyric-panel [data-ol-ref=openLyricPreview] h2,.ol-lyric-panel [data-ol-ref=openLyricPreview] h3{color:var(--heading);margin-top:.25rem}.ol-lyric-panel [data-ol-ref=openLyricPreview] pre{background:var(--preview-code-bg);border:1px solid var(--preview-code-border);border-radius:.5rem;padding:.75rem;overflow:auto}.open-lyric-render-surface{height:auto;max-height:none;color:var(--ink);padding:1.25rem;line-height:1.6;overflow:visible}.open-lyric-render-surface>:first-child{margin-top:0}.open-lyric-render-surface>:last-child{margin-bottom:0}.open-lyric-render-surface a,:where(.ol-preview-root) a{color:var(--accent)}.open-lyric-render-surface h1,.open-lyric-render-surface h2,.open-lyric-render-surface h3{color:var(--heading);margin-top:.25rem}.open-lyric-render-surface pre{background:var(--preview-code-bg);border:1px solid var(--preview-code-border);border-radius:.5rem;padding:.75rem;overflow:auto}.ol-song-view{gap:1.15rem;width:100%;display:grid}.ol-song-view__header{gap:.85rem;padding-bottom:.25rem;display:grid}.ol-song-view__headline{gap:.2rem;display:grid}.ol-song-view__header-meta{grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));align-items:start;gap:.65rem 1.75rem;display:grid}.ol-song-view__header-group{align-content:start;gap:.6rem;min-width:0;display:grid}.ol-song-view__title{margin:0;line-height:1.15}.ol-song-view__subtitle{color:var(--song-view-muted);margin:0;font-size:.98em}.ol-song-view__meta-line{color:var(--heading);flex-wrap:wrap;align-items:center;gap:.45em;font-size:1em;font-weight:400;display:flex}.ol-song-view__meta-entry strong{font-weight:500}.ol-song-view__meta-chord{font-size:1em;line-height:inherit;vertical-align:baseline}.ol-song-view__meta-separator{color:var(--song-view-muted)}.ol-song-view__description,.ol-song-view__copyright{margin:0}.ol-song-view__description{color:var(--ink)}.ol-song-view__copyright{color:var(--song-view-muted);font-size:.88em}.ol-song-view__details{gap:.25rem;display:grid}.ol-song-view__detail{color:var(--heading);flex-wrap:wrap;align-items:baseline;gap:.4em;font-size:.92em;display:flex}.ol-song-view__detail-label{color:var(--song-view-muted);font-weight:500}.ol-song-view__extras{gap:.3rem;min-width:0;display:grid}.ol-song-view__extras-summary{color:var(--song-view-muted);cursor:pointer;user-select:none;border-radius:.4rem;align-items:center;gap:.35rem;padding:.1rem .2rem;font-size:.92em;font-weight:500;list-style:none;display:flex}.ol-song-view__extras-summary::-webkit-details-marker{display:none}.ol-song-view__extras-summary:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-song-view__extras-items{flex-wrap:wrap;align-items:center;gap:.15rem .4rem;min-width:0;display:inline-flex}.ol-song-view__extras-separator{opacity:.6}.ol-song-view__extras-count{font-variant-numeric:tabular-nums}.ol-song-view__extras-summary:after{content:\"\";opacity:.7;border-bottom:.1rem solid;border-right:.1rem solid;flex:none;width:.42rem;height:.42rem;transition:transform .18s,opacity .18s;transform:translateY(-.1em)rotate(45deg)}.ol-song-view__extras-summary:hover:after{opacity:1}.ol-song-view__extras:not([open])>.ol-song-view__extras-summary:after{transform:translateY(-.02em)rotate(-45deg)}.ol-song-view__extras-body{gap:.25rem;min-width:0;display:grid}.ol-song-view__attachments{gap:.2rem;font-size:.92em;display:grid}.ol-song-view__attachment-list{gap:.2rem;margin:0;padding-left:1.15rem;display:grid}.ol-song-view__attachment{color:var(--ink);word-break:break-word}.ol-song-view__pattern-grid{flex-wrap:wrap;gap:.25rem;display:flex}.ol-song-view__pattern-card{border:1px solid var(--preview-ol-border);background:var(--song-view-pattern-card-bg);border-radius:.72rem;scroll-margin-top:.85rem;transition:box-shadow .18s,border-color .18s;overflow:hidden}.ol-song-view__pattern-header{flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:.35rem .6rem;padding:.1rem;display:flex}.ol-song-view__pattern-heading{flex:auto;align-items:flex-start;gap:.12rem;min-width:0;display:flex}.ol-song-view__pattern-title{color:var(--song-view-muted);cursor:help;flex-wrap:wrap;align-items:baseline;gap:.28rem;margin:0;font-size:.72rem;display:inline-flex}.ol-song-view__pattern-index{letter-spacing:.04em;font-style:normal;font-weight:700}.ol-song-view__pattern-label{font-style:italic}summary.ol-song-view__pattern-header{cursor:pointer;user-select:none;flex-wrap:nowrap;align-items:center;padding-right:.45rem;list-style:none}summary.ol-song-view__pattern-header::-webkit-details-marker{display:none}summary.ol-song-view__pattern-header:focus-visible{box-shadow:inset 0 0 0 2px var(--accent-halo);outline:none}summary.ol-song-view__pattern-header .ol-song-view__pattern-title{cursor:inherit}summary.ol-song-view__pattern-header:after{content:\"\";border-right:.1rem solid var(--song-view-muted);border-bottom:.1rem solid var(--song-view-muted);opacity:.7;flex:none;width:.36rem;height:.36rem;transition:transform .18s,opacity .18s;transform:translateY(-.1em)rotate(45deg)}summary.ol-song-view__pattern-header:hover:after{opacity:1}.ol-song-view__pattern-card:not([open])>summary.ol-song-view__pattern-header:after{transform:translateY(-.02em)rotate(-45deg)}.ol-song-view__pattern-display{border:1px solid var(--song-view-pattern-border);background:var(--song-view-pattern-bg);padding:.05rem .02rem .28rem;overflow:auto hidden}.ol-song-view__pattern-row{grid-template-columns:repeat(var(--pattern-column-count), minmax(.89rem, 1fr));align-items:center;display:grid}.ol-song-view__pattern-row--guide{border-bottom:1px solid var(--song-view-pattern-border);margin-bottom:.1rem;padding-bottom:.12rem}.ol-song-view__pattern-guide-cell{letter-spacing:.08em;min-height:.92rem;color:var(--song-view-muted);justify-content:center;align-items:center;font-size:.64rem;font-weight:700;display:inline-flex}.ol-song-view__pattern-guide-cell--break{border-left:1px solid var(--song-view-pattern-divider)}.ol-song-view__pattern-cell{min-height:1.25rem;color:var(--song-view-pattern-ink);user-select:none;justify-content:center;align-items:center;font-size:.8rem;line-height:1;display:inline-flex;position:relative}.ol-song-view__pattern-cell-button{appearance:none;width:100%;color:inherit;font:inherit;cursor:pointer;background:0 0;border:none;padding:0}.ol-song-view__pattern-cell-button:hover{text-shadow:0 0 4px var(--accent)}.ol-song-view__pattern-cell-button:focus-visible{box-shadow:inset 0 0 0 2px var(--accent-halo);outline:none}.ol-song-view__pattern-cell--accent{color:var(--song-view-chord);font-size:.75rem;font-weight:700}.ol-song-view__pattern-cell--stroke{min-height:.6rem;font-size:1.1rem}.ol-song-view__pattern-cell--down,.ol-song-view__pattern-cell--up{color:var(--song-view-pattern-ink)}.ol-song-view__pattern-cell--rest{color:#0000}.ol-song-view__pattern-cell--break{border-left:1px solid var(--song-view-pattern-divider)}.ol-song-view__structures{flex-wrap:wrap;align-items:flex-start;gap:.65rem;display:flex}.ol-song-view__structure{border:1px solid var(--preview-ol-border-current);background:var(--surface-elevated,var(--surface));border-radius:.85rem;width:100%;overflow:clip}.ol-song-view__structure-actions{flex-wrap:wrap;flex:0 auto;justify-content:flex-end;align-items:center;gap:.35rem;min-width:0;max-width:100%;margin-left:auto;display:flex}.ol-song-view__structure-key-control{color:var(--song-view-muted);align-items:center;gap:.25rem;display:inline-flex}.ol-song-view__structure-key-step,.ol-song-view__structure-key-select{border:1px solid var(--preview-ol-border-current);background:var(--surface);color:var(--heading);font:inherit;font-weight:700}.ol-song-view__structure-key-step{cursor:pointer;border-radius:999px;justify-content:center;align-items:center;width:2rem;height:2rem;padding:0;display:inline-flex}.ol-song-view__structure-key-select{cursor:pointer;border-radius:999px;padding:0 .35rem;font-size:.88rem}.ol-song-view__structure-key-step:hover,.ol-song-view__structure-key-select:hover{border-color:var(--preview-ol-accent-current)}.ol-song-view__structure-key-step:focus-visible,.ol-song-view__structure-key-select:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-song-view__simplify-toggle{border:1px solid var(--preview-ol-border-current);background:var(--surface);min-height:1.85rem;color:var(--heading);font:inherit;cursor:pointer;border-radius:999px;align-items:center;gap:.35rem;padding:0 .6rem;font-size:.82rem;font-weight:600;display:inline-flex}.ol-song-view__simplify-toggle:hover{border-color:var(--preview-ol-accent-current)}.ol-song-view__simplify-toggle:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-song-view__simplify-toggle-indicator{border:1px solid var(--preview-ol-border-current);background:0 0;border-radius:.25rem;flex:none;justify-content:center;align-items:center;width:.9rem;height:.9rem;display:inline-flex}.ol-song-view__simplify-toggle[aria-pressed=true]{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current)}.ol-song-view__simplify-toggle[aria-pressed=true] .ol-song-view__simplify-toggle-indicator{border-color:var(--preview-ol-accent-current);background:color-mix(in srgb, var(--preview-ol-accent-current) 18%, transparent)}.ol-song-view__simplify-toggle[aria-pressed=true] .ol-song-view__simplify-toggle-indicator:before{content:\"✓\";color:var(--preview-ol-accent-current);font-size:.72rem;line-height:1}.ol-song-view__structure-body{border-top:1px solid var(--preview-ol-border-current);padding:.35rem .4rem .5rem}.ol-song-view__structure-meta,.ol-song-view__structure-overview{border-bottom:1px solid var(--preview-ol-border-current);margin-bottom:.45rem;padding-bottom:.45rem}.ol-song-view__structure-overview .ol-preview-structure-line,.ol-song-view__structure-overview .ol-preview-structure-link{gap:.35em}.ol-song-view__structure-overview .ol-preview-structure-step{padding:.02em .35em;font-size:.88em}.ol-song-view__sections{--ol-section-column:16rem;grid-template-columns:repeat(auto-fit, minmax(min(100%, var(--ol-section-column)), 1fr));align-items:stretch;gap:.9rem .4rem;margin-top:.5rem;display:grid}.ol-song-view__notes-divider{color:var(--song-view-muted);align-items:center;gap:.6em;margin-top:1.1rem;font-size:.8em;font-weight:600;display:flex}.ol-song-view__notes-divider:before,.ol-song-view__notes-divider:after{content:\"\";border-top:1px dashed var(--preview-ol-border-current);flex:1 1 0}.ol-song-view__notes-divider-label{white-space:nowrap;flex:none}.ol-song-view__notes{margin-top:.6rem}.ol-song-view__section,.ol-song-view__info-card{min-width:0;box-shadow:1px 1px 2px color-mix(in srgb, var(--preview-ol-border-current) 20%, transparent);border-radius:.85rem;padding:.35rem}.ol-song-view__info-card{box-sizing:border-box;text-align:center;flex-direction:column;justify-content:safe center;align-items:center;gap:.85rem;height:100%;display:flex}.ol-song-view__info-card .ol-song-view__header,.ol-song-view__info-card .ol-song-view__headline,.ol-song-view__info-card .ol-song-view__header-meta,.ol-song-view__info-card .ol-song-view__header-group,.ol-song-view__info-card .ol-song-view__extras,.ol-song-view__info-card .ol-song-view__extras-body,.ol-song-view__info-card .ol-song-view__attachments{justify-items:center;width:100%}.ol-song-view__info-card .ol-song-view__header{padding-bottom:0}.ol-song-view__info-card .ol-song-view__meta-line,.ol-song-view__info-card .ol-song-view__detail,.ol-song-view__info-card .ol-song-view__pattern-grid{justify-content:center}.ol-song-view__info-card .ol-song-view__copyright,.ol-song-view__info-card .ol-song-view__meta-line{color:var(--song-view-muted);font-size:.98em;font-weight:400}.ol-song-view__info-card .ol-song-view__attachment-list{padding-left:0;list-style-position:inside}.ol-song-view__info-card .ol-song-view__structure-meta{border-bottom:0;margin-bottom:0;padding-bottom:0}.ol-song-view__section--missing{gap:.55rem}.ol-song-view__section{position:relative}.ol-song-view__section-index{background:color-mix(in srgb, var(--preview-ol-border-current) 5%, transparent);min-width:1.5em;color:var(--song-view-muted);font-variant-numeric:tabular-nums;text-align:center;user-select:none;border-radius:0 0 .75em;padding:0 .35em;font-size:.58em;line-height:1.6;position:absolute;bottom:0;right:0}.ol-song-view__section-line{flex-wrap:wrap;align-items:baseline;gap:.35rem;display:flex}.ol-song-view__section-title{text-decoration-line:underline;text-decoration-color:var(--preview-ol-border-current);text-underline-offset:.22em;margin:0 0 .95em;font-size:.8em;font-weight:500;text-decoration-thickness:.06em}.ol-lyric-panel [data-ol-ref=openLyricPreview] .ol-song-view__section-title,.open-lyric-render-surface .ol-song-view__section-title{margin-top:0}.ol-song-view__section-body{min-width:0}.ol-song-view__section-inline-body{flex:16rem;min-width:0}.ol-song-view__section-inline-body .ol-preview-line{margin-left:0}.ol-song-view .ol-preview-lines{font-variant-ligatures:none;tab-size:4}.ol-song-view__section-inline-body--text .ol-preview-lines{display:block}.ol-song-view__repeat{margin-left:0}.ol-song-view__missing-note,.ol-song-view__empty{border:1px dashed var(--preview-ol-border);color:var(--preview-ol-muted);border-radius:.9rem;padding:1rem 1.1rem}.ol-preview-fence{border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);border-radius:.9rem;margin:1.1rem 0;scroll-margin-top:.85rem;transition:box-shadow .18s,border-color .18s;overflow:hidden;box-shadow:0 10px 24px #10192314}.ol-preview-fence--jump-target{box-shadow:0 0 0 3px var(--accent-halo), 0 10px 24px #1019231f}.ol-preview-fence__summary{cursor:pointer;user-select:none;background:#ffffff24;align-items:center;gap:.7rem;padding:.1rem 1rem;list-style:none;display:flex}.ol-preview-fence__summary::-webkit-details-marker{display:none}.ol-preview-fence__summary:before{content:\"\";width:.6rem;height:.6rem;color:var(--preview-ol-heading);opacity:.7;border-bottom:.12rem solid;border-right:.12rem solid;flex:none;transition:transform .18s,opacity .18s;transform:translateY(-.08rem)rotate(45deg)}.ol-preview-fence:not([open]) .ol-preview-fence__summary:before{transform:translateY(-.02rem)rotate(-45deg)}.ol-preview-fence[open] .ol-preview-fence__summary{border-bottom:1px solid var(--preview-ol-border-current)}.ol-preview-fence__summary:hover:before,.ol-preview-fence__summary:focus-visible:before{opacity:1}.ol-preview-fence__summary:focus-visible{box-shadow:inset 0 0 0 2px var(--accent-halo);outline:none}.ol-preview-fence__title{color:var(--preview-ol-heading);font-size:1.05em}.ol-preview-fence__body{padding:.5rem .5rem .7rem}.ol-preview-fence__edit{appearance:none;width:1.7rem;height:1.7rem;color:var(--preview-ol-heading);cursor:pointer;opacity:.55;background:0 0;border:1px solid #0000;border-radius:.5rem;flex:none;justify-content:center;align-items:center;margin-left:auto;padding:0;transition:opacity .16s,background-color .16s,border-color .16s,color .16s;display:none}.ol-preview-fence__edit svg{width:.95rem;height:.95rem}[data-ol-section-editing=enabled] .ol-preview-fence__edit{display:inline-flex}.open-lyric-render-surface .ol-preview-fence__edit{display:none!important}.ol-preview-fence__summary:hover .ol-preview-fence__edit,.ol-preview-fence__edit:hover,.ol-preview-fence__edit:focus-visible,.ol-preview-fence[data-ol-section-editor-open=true] .ol-preview-fence__edit{opacity:1}.ol-preview-fence__edit:hover,.ol-preview-fence[data-ol-section-editor-open=true] .ol-preview-fence__edit{border-color:var(--preview-ol-border-current);background:var(--preview-ol-bg);color:var(--preview-ol-accent-current)}.ol-preview-fence__edit:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-fence__rename{appearance:none;width:1.5rem;height:1.5rem;color:var(--preview-ol-heading);cursor:pointer;opacity:.45;background:0 0;border:1px solid #0000;border-radius:.5rem;flex:none;justify-content:center;align-items:center;padding:0;transition:opacity .16s,background-color .16s,border-color .16s,color .16s;display:none}.ol-preview-fence__rename svg{width:.85rem;height:.85rem}[data-ol-section-editing=enabled] .ol-preview-fence__rename{display:inline-flex}.open-lyric-render-surface .ol-preview-fence__rename{display:none!important}.ol-preview-fence__summary:hover .ol-preview-fence__rename,.ol-preview-fence__rename:hover,.ol-preview-fence__rename:focus-visible,.ol-preview-fence[data-ol-section-rename-open=true] .ol-preview-fence__rename{opacity:1}.ol-preview-fence__rename:hover,.ol-preview-fence[data-ol-section-rename-open=true] .ol-preview-fence__rename{border-color:var(--preview-ol-border-current);background:var(--preview-ol-bg);color:var(--preview-ol-accent-current)}.ol-preview-fence__rename:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-fence__delete{appearance:none;width:1.7rem;height:1.7rem;color:var(--preview-ol-heading);cursor:pointer;opacity:.45;background:0 0;border:1px solid #0000;border-radius:.5rem;flex:none;justify-content:center;align-items:center;padding:0;transition:opacity .16s,background-color .16s,border-color .16s,color .16s;display:none}.ol-preview-fence__delete svg{width:.9rem;height:.9rem}[data-ol-section-editing=enabled] .ol-preview-fence__delete{display:inline-flex}.open-lyric-render-surface .ol-preview-fence__delete{display:none!important}.ol-preview-fence__summary:hover .ol-preview-fence__delete,.ol-preview-fence__delete:hover,.ol-preview-fence__delete:focus-visible,.ol-preview-fence__delete[aria-expanded=true]{opacity:1}.ol-preview-fence__delete:hover,.ol-preview-fence__delete[aria-expanded=true]{background:var(--preview-ol-bg);color:#e05260;border-color:#e05260}.ol-preview-fence__delete:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-delete-section-popup{gap:.45rem;width:min(20rem,100vw - 1.5rem);padding:.75rem}.ol-preview-delete-section__question{color:var(--heading);margin:0;font-weight:600}.ol-preview-delete-section__detail{color:var(--song-view-muted);margin:0;font-size:.85em}.ol-preview-delete-section__actions{justify-content:flex-end;gap:.4rem;margin-top:.15rem;display:flex}.ol-preview-delete-section__confirm,.ol-preview-delete-section__cancel{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);color:inherit;font:inherit;cursor:pointer;border-radius:999px;padding:.4rem .9rem;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s}.ol-preview-delete-section__confirm{color:#e05260;border-color:#e05260;font-weight:600}.ol-preview-delete-section__confirm:hover,.ol-preview-delete-section__confirm:focus-visible,.ol-preview-delete-section__cancel:hover,.ol-preview-delete-section__cancel:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-delete-section__cancel:hover,.ol-preview-delete-section__cancel:focus-visible{border-color:var(--preview-ol-accent-current)}.ol-preview-delete-section__confirm:active,.ol-preview-delete-section__cancel:active{transform:scale(.98)}.ol-preview-fence__rename-editor{gap:.6rem;padding:.65rem .7rem .2rem;display:grid}.ol-preview-section-name{flex-wrap:wrap;align-items:flex-end;gap:.5rem .7rem;display:flex}.ol-preview-section-name__field{gap:.2rem;min-width:0;display:grid}.ol-preview-section-name__field--index{max-width:6rem}.ol-preview-section-name__field[hidden]{display:none}.ol-preview-section-name__field-label{color:var(--preview-ol-muted);text-transform:uppercase;letter-spacing:.04em;font-size:.78em}.ol-preview-section-name__type,.ol-preview-section-name__index{box-sizing:border-box;border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);width:100%;min-height:2.1rem;color:inherit;font:inherit;border-radius:.55rem;padding:.3rem .5rem;font-size:.95em}.ol-preview-section-name__type option{background:var(--surface);color:var(--heading)}.ol-preview-section-name__type:focus-visible,.ol-preview-section-name__index:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-section-name__status{color:var(--preview-ol-muted);flex:100%;margin:0;font-size:.82em}.ol-preview-add-section{justify-content:flex-start;margin:.45rem 0 .15rem;display:none}[data-ol-section-editing=enabled] .ol-preview-add-section{display:flex}.open-lyric-render-surface .ol-preview-add-section{display:none!important}.ol-preview-add-section__trigger{appearance:none;border:1px dashed var(--preview-ol-chip-border);background:var(--surface);min-height:2rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;justify-content:center;align-items:center;gap:.45rem;padding:.35rem .9rem;font-weight:600;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s;display:inline-flex}.ol-preview-add-section__trigger:before{content:\"+\";font-size:1rem;line-height:1}.ol-preview-add-section__trigger:hover,.ol-preview-add-section__trigger:focus-visible,.ol-preview-add-section__trigger[aria-expanded=true]{border-style:solid;border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-add-section__trigger:active{transform:scale(.98)}.ol-preview-start{border:1px dashed var(--preview-ol-chip-border);background:var(--surface);border-radius:.9rem;flex-direction:column;align-items:flex-start;gap:.55rem;margin:.75rem 0;padding:1.1rem 1.2rem;display:none}[data-ol-section-editing=enabled] .ol-preview-start{display:flex}.open-lyric-render-surface .ol-preview-start{display:none!important}.ol-preview-start__title{color:var(--preview-ol-heading);margin:0;font-size:1.05em;font-weight:700}.ol-preview-start__hint{color:var(--preview-ol-muted);margin:0;font-size:.9em}.ol-preview-start__trigger{appearance:none;border:1px solid var(--preview-ol-accent-current);background:var(--preview-ol-accent-current);min-height:2.25rem;color:var(--surface);font:inherit;cursor:pointer;border-radius:999px;justify-content:center;align-items:center;gap:.45rem;padding:.4rem 1rem;font-weight:600;transition:box-shadow .16s,transform .16s;display:inline-flex}.ol-preview-start__trigger:before{content:\"+\";font-size:1rem;line-height:1}.ol-preview-start__trigger:hover,.ol-preview-start__trigger:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-start__trigger:active{transform:scale(.98)}.ol-preview-add-section-popup{width:min(20rem,100vw - 1.5rem);padding:.7rem}.ol-preview-add-section__form{gap:.55rem;display:grid}.ol-preview-add-section__hint{color:var(--song-view-muted);margin:0;font-size:.82em}.ol-preview-add-section__actions{justify-content:flex-end;display:flex}.ol-preview-add-section__submit{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;padding:.5rem .9rem;font-weight:600;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s}.ol-preview-add-section__submit:hover,.ol-preview-add-section__submit:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-add-section__submit:active{transform:scale(.98)}.ol-preview-add-section__submit:disabled,.ol-preview-fence__editor-button--save:disabled{opacity:.58;cursor:not-allowed;box-shadow:none}.ol-preview-fence__editor{gap:.5rem;padding:.6rem .7rem .75rem;display:grid}.ol-preview-fence__editor-field{gap:.3rem;display:grid}.ol-preview-fence__editor-input{border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);width:100%;min-height:4.5rem;color:inherit;font:inherit;resize:vertical;white-space:pre;overflow-wrap:normal;border-radius:.6rem;padding:.55rem .65rem;line-height:1.5;overflow-x:auto}.ol-preview-fence__editor-input:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-fence__editor-hint{color:var(--preview-ol-muted);margin:0;font-size:.82em}.ol-preview-fence__editor-actions{flex-wrap:wrap;gap:.4rem;display:flex}.ol-preview-fence__editor-button{appearance:none;border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);color:inherit;font:inherit;cursor:pointer;border-radius:.55rem;padding:.35rem .85rem;font-size:.9em}.ol-preview-fence__editor-button--save{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);font-weight:600}.ol-preview-fence__editor-button:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-chord-tools{gap:.45rem;display:grid}.ol-preview-chord-tools__toggle{appearance:none;border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);min-height:2.25rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;justify-self:start;align-items:center;gap:.35rem;padding:.3rem .8rem;font-size:.9em;font-weight:600;display:inline-flex}.ol-preview-chord-tools__toggle[aria-expanded=true]{border-color:var(--preview-ol-accent-current)}.ol-preview-chord-tools__toggle:focus-visible,.ol-preview-chord-picker__chip:focus-visible,.ol-preview-chord-picker__insert:focus-visible,.ol-preview-chord-picker__bass-select:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-chord-picker{border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);border-radius:.6rem;gap:.6rem;padding:.6rem .65rem;display:grid}.ol-preview-chord-picker[hidden]{display:none!important}.ol-preview-chord-picker__group,.ol-preview-chord-picker__builder{gap:.35rem;display:grid}.ol-preview-chord-picker__heading{color:var(--preview-ol-muted);letter-spacing:.02em;text-transform:uppercase;margin:0;font-size:.78em;font-weight:600}.ol-preview-chord-picker__options{flex-wrap:wrap;gap:.3rem;display:flex}.ol-preview-chord-picker__chip{appearance:none;border:1px solid var(--preview-ol-border-current);background:var(--surface);min-width:2.5rem;min-height:2.25rem;color:inherit;font:inherit;cursor:pointer;border-radius:.5rem;padding:.25rem .55rem;font-size:.9em}.ol-preview-chord-picker__chip--chord{color:var(--preview-ol-accent-current);font-weight:600}.ol-preview-chord-picker__chip:hover{border-color:var(--preview-ol-accent-current)}.ol-preview-chord-picker__chip[aria-pressed=true]{border-color:var(--preview-ol-accent-current);background:color-mix(in srgb, var(--preview-ol-accent-current) 18%, var(--surface));color:var(--preview-ol-accent-current);font-weight:600}.ol-preview-chord-picker__builder-footer{flex-wrap:wrap;align-items:center;gap:.5rem;display:flex}.ol-preview-chord-picker__bass{align-items:center;gap:.35rem;font-size:.88em;display:inline-flex}.ol-preview-chord-picker__bass-select{border:1px solid var(--preview-ol-border-current);background:var(--surface);min-height:2.25rem;color:inherit;font:inherit;border-radius:.5rem;padding:.2rem .4rem}.ol-preview-chord-picker__insert{appearance:none;border:1px solid var(--preview-ol-accent-current);background:var(--surface);min-height:2.25rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:.55rem;padding:.3rem .9rem;font-size:.9em;font-weight:600}.ol-preview-chord-picker__insert:disabled{border-color:var(--preview-ol-border-current);color:var(--preview-ol-muted);cursor:not-allowed}.ol-preview-chord-picker__status{color:var(--preview-ol-muted);margin:0;font-size:.82em}.ol-preview-config__text-value{align-items:baseline;gap:.3rem;max-width:100%;display:inline-flex}.ol-preview-config__text-display{border-radius:.35rem}.ol-preview-config__text-display[hidden]{display:none!important}[data-ol-section-editing=enabled] .ol-preview-config__text-display{cursor:text;transition:background-color .16s}[data-ol-section-editing=enabled] .ol-preview-config__text-display:hover{background:var(--preview-ol-bg)}[data-ol-section-editing=enabled] .ol-preview-config__text-display--empty:after{content:attr(data-config-empty-label);color:var(--preview-ol-muted);font-style:italic}.ol-preview-config__text-edit{appearance:none;width:1.4rem;height:1.4rem;color:var(--preview-ol-heading);cursor:pointer;opacity:.45;background:0 0;border:1px solid #0000;border-radius:.4rem;flex:none;justify-content:center;align-items:center;padding:0;transition:opacity .16s,background-color .16s,border-color .16s,color .16s;display:none}.ol-preview-config__text-edit svg{width:.75rem;height:.75rem}[data-ol-section-editing=enabled] .ol-preview-config__text-edit{display:inline-flex}.ol-preview-config__text-edit[hidden],.open-lyric-render-surface .ol-preview-config__text-edit{display:none!important}.ol-preview-config__entry:hover .ol-preview-config__text-edit,.ol-preview-config__text-edit:hover,.ol-preview-config__text-edit:focus-visible{opacity:1}.ol-preview-config__text-edit:hover{border-color:var(--preview-ol-border-current);background:var(--preview-ol-bg);color:var(--preview-ol-accent-current)}.ol-preview-config__text-edit:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__text-editor{flex-wrap:wrap;align-items:center;gap:.35rem;width:100%;display:inline-flex}.ol-preview-config__text-editor-input{border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);min-width:0;color:inherit;font:inherit;border-radius:.45rem;flex:12rem;padding:.25rem .45rem}.ol-preview-config__text-editor-input:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__text-editor-actions{flex:none;gap:.3rem;display:inline-flex}.ol-preview-config__text-editor-button{appearance:none;border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);color:inherit;font:inherit;cursor:pointer;border-radius:.45rem;padding:.22rem .6rem;font-size:.85em}.ol-preview-config__text-editor-button--save{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);font-weight:600}.ol-preview-config__text-editor-button:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}@media print{.ol-preview-fence__edit,.ol-preview-fence__editor,.ol-preview-config__text-edit,.ol-preview-config__text-editor{display:none!important}}.ol-preview-lines{gap:.45rem;display:grid}.ol-preview-line{white-space:pre-wrap;word-break:break-word;margin-left:1rem;margin-right:1rem}.ol-preview-line--comment{color:var(--preview-ol-muted);opacity:.85;font-style:italic}.ol-song-view .ol-preview-line--comment{color:var(--song-view-muted)}.ol-preview-line--chorded{white-space:normal;word-break:normal}.ol-preview-line__content--chorded{white-space:normal;min-width:0;display:block}.ol-preview-line__content--progression{vertical-align:top;max-width:100%;display:inline-block}.ol-preview-lyric-segment{vertical-align:top;grid-template-rows:auto auto;max-width:100%;display:inline-grid}.ol-preview-line--measuring-intrinsic .ol-preview-line__content--chorded{width:max-content;max-width:none}.ol-preview-line--measuring-intrinsic .ol-preview-lyric-segment{max-width:none}.ol-preview-line--measuring-intrinsic .ol-preview-lyric-segment__chord,.ol-preview-line--measuring-intrinsic .ol-preview-lyric-segment__text{white-space:pre}.ol-preview-chord{appearance:none;color:var(--accent);cursor:pointer;font-size:.7em;line-height:inherit;white-space:nowrap;background:0 0;border:0;border-radius:.3rem;margin:0;padding:0;transition:background .16s,box-shadow .16s,color .16s}.ol-preview-chord--with-brackets{align-items:baseline;gap:0;display:inline-flex}.ol-preview-chord--hidden{display:none}.ol-preview-chord__bracket{color:#0000;user-select:none}.ol-preview-chord:hover,.ol-preview-chord:focus-visible{background:var(--preview-ol-chip-bg);box-shadow:0 0 0 1px var(--preview-ol-chip-border);color:var(--preview-ol-accent-current);outline:none}.ol-chord-popup{--ol-chord-popup-pointer-x:50%;--ol-chord-popup-main-diagram-width:124px;--ol-chord-popup-variant-scale:.3;z-index:50;border:1px solid var(--chord-popup-border);background:var(--chord-popup-bg);width:min(136.5px,100vw - 24px);box-shadow:var(--chord-popup-shadow);color:var(--ink);pointer-events:none;opacity:0;border-radius:1rem;padding:.3rem;transition:opacity .12s,transform .12s;position:fixed;top:0;left:0;transform:translateY(6px)scale(.98)}.ol-chord-popup[data-content-type=pattern]{width:min(22rem,100vw - 24px)}.ol-chord-popup.is-visible{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-chord-popup:after{content:\"\";left:var(--ol-chord-popup-pointer-x);border:1px solid var(--chord-popup-border);background:var(--surface);width:12px;height:12px;position:absolute;transform:translate(-50%)rotate(45deg)}.ol-chord-popup[data-placement=bottom]:after{border-bottom:0;border-right:0;top:-7px}.ol-chord-popup[data-placement=top]:after{border-top:0;border-left:0;bottom:-7px}.ol-chord-popup__name,.ol-chord-popup__description,.ol-chord-popup__variants-count,.ol-chord-popup__variants-heading,.ol-chord-popup__variant-label,.ol-chord-popup__status{margin:0}.ol-chord-popup__header{flex-wrap:wrap;align-items:baseline;gap:.18rem;line-height:1.15;display:flex}.ol-chord-popup__actions:not([hidden]){align-self:center;align-items:center;gap:.2rem;margin-left:auto;display:inline-flex}.ol-chord-popup:has(>.ol-chord-popup__panel:not([hidden]))>:is(.ol-chord-popup__diagram,.ol-chord-popup__variants,.ol-chord-popup__status){display:none}.ol-chord-popup__name{letter-spacing:.01em;font-size:.72rem;font-weight:500}.ol-chord-popup__description{color:var(--song-view-muted);font-size:.68rem;line-height:1.2}.ol-chord-popup__description:before{content:\":\";color:var(--song-view-muted);margin-right:.18rem}.ol-chord-popup__diagram{border:1px solid var(--chord-popup-diagram-border);background:var(--chord-popup-diagram-bg);min-height:8.5rem;box-shadow:var(--chord-popup-diagram-shadow);border-radius:.95rem;justify-items:center;margin-top:.38rem;display:grid;overflow:hidden}.ol-chord-popup[data-content-type=pattern] .ol-chord-popup__diagram{justify-items:stretch;min-height:0;padding:.45rem;overflow:visible}.ol-chord-popup__diagram>svg{width:100%;max-width:var(--ol-chord-popup-main-diagram-width);user-select:none;cursor:pointer;height:auto;display:block}.ol-chord-popup__variants{border-top:1px solid var(--line);padding-top:.1rem}.ol-chord-popup__variants-header{justify-content:space-between;align-items:baseline;gap:.5rem;font-size:.4rem;display:flex}.ol-chord-popup__variants-heading{color:var(--song-view-muted);letter-spacing:.12em;text-transform:uppercase}.ol-chord-popup__variants-count{color:var(--song-view-muted);line-height:1.2}.ol-chord-popup__variants-carousel{grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.45rem;margin-top:.3rem;display:grid}.ol-chord-popup__variants-nav{border:1px solid var(--line);background:var(--surface);width:1.85rem;height:1.85rem;color:var(--heading);cursor:pointer;border-radius:999px;justify-content:center;align-items:center;padding:0;transition:border-color .12s,color .12s,box-shadow .12s,transform .12s;display:inline-flex}.ol-chord-popup__variants-nav:hover,.ol-chord-popup__variants-nav:focus-visible{border-color:var(--accent);color:var(--accent);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-chord-popup__variants-nav:active{transform:scale(.96)}.ol-chord-popup__variants-nav:disabled{opacity:.42;cursor:default;box-shadow:none;color:var(--song-view-muted)}.ol-chord-popup__variants-viewport{min-width:0;overflow:hidden}.ol-chord-popup__variants-track{will-change:transform;transition:transform .18s;display:flex}.ol-chord-popup__variant{appearance:none;border:1px solid var(--line);background:var(--surface);width:100%;min-width:0;color:inherit;cursor:pointer;font:inherit;text-align:inherit;border-radius:.8rem;flex:0 0 100%;justify-items:center;gap:.22rem;margin:0;padding:.28rem .2rem .3rem;transition:border-color .12s,box-shadow .12s,transform .12s,background-color .12s;display:grid}.ol-chord-popup__variant:hover,.ol-chord-popup__variant:focus-visible{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-chord-popup__variant:active{transform:scale(.98)}:root{--monaco-popup-viewport-width:100vw;--monaco-popup-viewport-height:100dvh;--monaco-popup-viewport-margin:12px}body>.overflowingContentWidgets,body>.overflowingOverlayWidgets,.context-view.monaco-component,.context-view.monaco-menu-container{z-index:25}.context-view.monaco-component .action-widget{min-width:min(26rem,100vw - 1.5rem);max-width:min(44rem,100vw - 1.5rem)}.context-view.monaco-component .action-widget .monaco-list .monaco-list-row.action{gap:.5rem}.context-view.monaco-component .action-widget .monaco-list-row.action .title{text-overflow:clip;flex:0 auto;min-width:0;overflow:visible}.context-view.monaco-component .action-widget .monaco-list-row.action .description{flex:none}@media (width<=992px){:root{--monaco-mobile-popup-max-width:calc(var(--monaco-popup-viewport-width) - (var(--monaco-popup-viewport-margin) * 2));--monaco-mobile-popup-max-height:calc(var(--monaco-popup-viewport-height) - (var(--monaco-popup-viewport-margin) * 2))}body>.overflowingContentWidgets,body>.overflowingOverlayWidgets,.context-view.monaco-component,.context-view.monaco-menu-container,.monaco-submenu.context-view{max-width:var(--monaco-mobile-popup-max-width);max-height:var(--monaco-mobile-popup-max-height)}.context-view.monaco-menu-container,.context-view.monaco-menu-container .monaco-menu,.monaco-submenu.context-view,.monaco-submenu.context-view .monaco-menu{box-sizing:border-box;width:min(26rem, var(--monaco-mobile-popup-max-width));max-width:var(--monaco-mobile-popup-max-width);max-height:calc(var(--monaco-mobile-popup-max-height) - 8px);overscroll-behavior:contain;overflow-y:auto}.context-view.monaco-menu-container .monaco-action-bar.vertical,.monaco-submenu.context-view .monaco-action-bar.vertical{box-sizing:border-box;max-height:calc(var(--monaco-mobile-popup-max-height) - 8px);overscroll-behavior:contain;overflow-y:auto}.context-view.monaco-menu-container .monaco-action-bar.vertical .actions-container,.monaco-submenu.context-view .monaco-action-bar.vertical .actions-container,.context-view.monaco-menu-container .monaco-action-bar.vertical .action-item,.monaco-submenu.context-view .monaco-action-bar.vertical .action-item,.context-view.monaco-menu-container .monaco-action-bar.vertical .action-menu-item,.monaco-submenu.context-view .monaco-action-bar.vertical .action-menu-item{min-width:0}.context-view.monaco-menu-container .monaco-action-bar.vertical .actions-container,.monaco-submenu.context-view .monaco-action-bar.vertical .actions-container{max-height:calc(var(--monaco-mobile-popup-max-height) - 8px);overscroll-behavior:contain;overflow-y:auto}.context-view.monaco-menu-container .monaco-action-bar.vertical .action-menu-item,.monaco-submenu.context-view .monaco-action-bar.vertical .action-menu-item{align-items:flex-start;height:auto;min-height:2.5rem}.context-view.monaco-menu-container .monaco-action-bar.vertical .action-label:not(.separator),.monaco-submenu.context-view .monaco-action-bar.vertical .action-label:not(.separator),.context-view.monaco-menu-container .monaco-action-bar.vertical .keybinding,.monaco-submenu.context-view .monaco-action-bar.vertical .keybinding{box-sizing:border-box;white-space:normal;overflow-wrap:anywhere;word-break:break-word;min-width:0;max-width:100%;max-height:none;padding-top:.55rem;padding-bottom:.55rem}.context-view.monaco-menu-container .monaco-action-bar.vertical .action-label:not(.separator),.monaco-submenu.context-view .monaco-action-bar.vertical .action-label:not(.separator){flex:1 1 0}.context-view.monaco-menu-container .monaco-action-bar.vertical .keybinding,.monaco-submenu.context-view .monaco-action-bar.vertical .keybinding{text-align:right;flex:0 8.5rem;justify-content:flex-end;align-self:stretch;align-items:center;display:flex}.context-view.monaco-menu-container .monaco-action-bar.vertical .submenu-indicator,.monaco-submenu.context-view .monaco-action-bar.vertical .submenu-indicator{flex:none;align-self:stretch;align-items:center;padding:0 1rem 0 .5rem;display:flex}.context-view.monaco-menu-container .monaco-action-bar.vertical .submenu-indicator.codicon:before,.monaco-submenu.context-view .monaco-action-bar.vertical .submenu-indicator.codicon:before{margin-right:0}.context-view.monaco-menu-container .monaco-action-bar.vertical .menu-item-check{align-self:stretch}body>.overflowingContentWidgets .suggest-widget,body>.overflowingOverlayWidgets .suggest-widget,body>.overflowingContentWidgets .suggest-details,body>.overflowingOverlayWidgets .suggest-details,body>.overflowingContentWidgets .monaco-hover,body>.overflowingOverlayWidgets .monaco-hover,body>.overflowingContentWidgets .parameter-hints-widget,body>.overflowingOverlayWidgets .parameter-hints-widget,.context-view.monaco-component .action-widget,.monaco-editor .find-widget,.monaco-editor .marker-widget{box-sizing:border-box;max-width:var(--monaco-mobile-popup-max-width)!important;max-height:var(--monaco-mobile-popup-max-height)!important}body>.overflowingContentWidgets .suggest-widget>.tree,body>.overflowingOverlayWidgets .suggest-widget>.tree,body>.overflowingContentWidgets .suggest-details>.monaco-scrollable-element,body>.overflowingOverlayWidgets .suggest-details>.monaco-scrollable-element,body>.overflowingContentWidgets .monaco-hover .monaco-scrollable-element,body>.overflowingOverlayWidgets .monaco-hover .monaco-scrollable-element,.context-view.monaco-component .action-widget .monaco-list{max-height:calc(var(--monaco-mobile-popup-max-height) - 2px)!important}body>.overflowingContentWidgets .suggest-details,body>.overflowingOverlayWidgets .suggest-details,body>.overflowingContentWidgets .monaco-hover .hover-contents,body>.overflowingOverlayWidgets .monaco-hover .hover-contents,body>.overflowingContentWidgets .parameter-hints-widget .body,body>.overflowingOverlayWidgets .parameter-hints-widget .body,.context-view.monaco-component .action-widget .title,.monaco-editor .marker-widget .descriptioncontainer{overflow-wrap:anywhere;word-break:break-word}body>.overflowingContentWidgets .monaco-hover .hover-row.status-bar,body>.overflowingOverlayWidgets .monaco-hover .hover-row.status-bar,.monaco-editor .monaco-hover .hover-row.status-bar{flex-wrap:wrap}body>.overflowingContentWidgets .monaco-hover .hover-row.status-bar .info,body>.overflowingOverlayWidgets .monaco-hover .hover-row.status-bar .info,.monaco-editor .monaco-hover .hover-row.status-bar .info{flex:auto;min-width:0}body>.overflowingContentWidgets .monaco-hover .hover-row.status-bar .actions,body>.overflowingOverlayWidgets .monaco-hover .hover-row.status-bar .actions,.monaco-editor .monaco-hover .hover-row.status-bar .actions{flex-wrap:wrap;flex:100%;gap:.35rem .75rem;width:auto;min-width:0;padding-top:.35rem;padding-bottom:.45rem}body>.overflowingContentWidgets .monaco-hover .hover-row.status-bar .actions .action-container,body>.overflowingOverlayWidgets .monaco-hover .hover-row.status-bar .actions .action-container,.monaco-editor .monaco-hover .hover-row.status-bar .actions .action-container{text-wrap:wrap;text-overflow:clip;min-width:0;max-width:100%;margin-right:0;overflow:visible}body>.overflowingContentWidgets .monaco-hover .hover-row.status-bar .actions .action-container a,body>.overflowingOverlayWidgets .monaco-hover .hover-row.status-bar .actions .action-container a,.monaco-editor .monaco-hover .hover-row.status-bar .actions .action-container a{white-space:normal;overflow-wrap:anywhere}.context-view.monaco-component .action-widget{min-width:min(26rem, var(--monaco-mobile-popup-max-width))}.context-view.monaco-component .action-widget .monaco-list-row.action .title{white-space:normal}.monaco-editor .view-overlays .current-line{background-color:#1f2a3703!important}.monaco-editor .view-overlays .current-line.current-line-exact{border-color:#1f2a3708!important}:root[data-theme^=dark] .monaco-editor .view-overlays .current-line{background-color:#e5edf505!important}:root[data-theme^=dark] .monaco-editor .view-overlays .current-line.current-line-exact{border-color:#e5edf50a!important}.monaco-editor .find-widget{left:var(--monaco-popup-viewport-margin)!important;max-width:var(--monaco-mobile-popup-max-width)!important;right:auto!important}.monaco-editor .marker-widget{white-space:normal}}.ol-chord-popup__variant-diagram{width:100%;min-height:calc(8.5rem * var(--ol-chord-popup-variant-scale));border:1px solid var(--chord-popup-diagram-border);background:var(--chord-popup-diagram-bg);box-shadow:var(--chord-popup-diagram-shadow);border-radius:.72rem;justify-items:center;padding:.14rem .08rem .04rem;display:grid}.ol-chord-popup__variant-diagram>svg{width:100%;max-width:calc(var(--ol-chord-popup-main-diagram-width) * var(--ol-chord-popup-variant-scale));height:auto;display:block}.ol-chord-popup__variant-label{color:var(--song-view-muted);text-align:center;font-size:.52rem;line-height:1.25}.ol-chord-popup__status{color:var(--song-view-muted);text-align:center;margin-top:.35rem;font-size:.76rem;line-height:1.25}.ol-chord-popup__pattern-preview{width:100%}.ol-chord-popup__pattern-grid-shell{border-radius:.78rem;overflow:hidden}.ol-chord-popup[data-content-type=pattern] .ol-song-view__pattern-display{border-radius:.72rem;padding:.18rem .18rem .3rem}.ol-chord-popup[data-content-type=pattern] .ol-song-view__pattern-row{grid-template-columns:repeat(var(--pattern-column-count), minmax(1.2rem, 1fr))}.ol-preview-lyric-segment__chord,.ol-preview-lyric-segment__text{display:block}.ol-preview-lyric-segment__text{white-space:pre-wrap;overflow-wrap:break-word}.ol-preview-lyric-segment__chord{white-space:pre;min-height:1.25em}.ol-preview-lyric-segment__chord .ol-preview-bar--hidden,.ol-preview-lyric-segment__chord .ol-preview-chord__bracket:first-child{display:none}.ol-preview-lyric-segment__chord .ol-preview-bar:not(.ol-preview-bar--hidden){margin-right:.2em}.ol-preview-lyric-segment__chord .ol-preview-bar:has(+.ol-preview-bar){margin-right:0}.ol-preview-lyric-segment__chord--empty{visibility:hidden}.ol-preview-lyric-segment__chord--hidden{display:none}.ol-preview-bar{color:var(--preview-ol-muted)}.ol-preview-bar--hidden{visibility:hidden}.ol-preview-bar--omitted{display:none}.ol-preview-directive{color:var(--preview-ol-token);font-weight:400}.ol-preview-pattern-reference{appearance:none;color:var(--preview-ol-accent-current);cursor:pointer;font:inherit;font-weight:500;line-height:inherit;text-underline-offset:.12em;white-space:nowrap;background:0 0;border:none;border-radius:.38rem;align-items:center;margin:0 .05rem;padding:0 .2rem;text-decoration:underline 1px;display:inline-flex}.ol-preview-pattern-reference:hover,.ol-preview-pattern-reference:focus-visible{background:var(--preview-ol-chip-bg);box-shadow:0 0 0 1px var(--preview-ol-chip-border);outline:none}.ol-preview-repeat{border:1px solid var(--preview-repeat-border);background:var(--preview-repeat-bg);color:var(--preview-repeat-text);white-space:nowrap;border-radius:999px;align-items:center;margin-left:.5rem;padding:.01rem .2rem;font-size:.65em;line-height:1.3;display:inline-flex}.ol-preview-structure-line{flex-wrap:wrap;align-items:center;gap:.45rem;display:flex}.ol-preview-structure-link{flex:none;align-items:center;gap:.45rem;display:inline-flex}.ol-preview-structure-step-shell{align-items:center;display:inline-flex;position:relative}.ol-preview-structure-step{border:1px solid var(--preview-ol-step-border,var(--preview-ol-chip-border));background:var(--preview-ol-step-bg,var(--preview-ol-chip-bg));color:var(--preview-ol-step-text,var(--preview-ol-heading));white-space:nowrap;border-radius:999px;flex:none;align-items:center;padding:.28em .65em;font-size:.92em;text-decoration:none;display:inline-flex}.ol-preview-structure-repeat-controls{opacity:0;pointer-events:none;z-index:2;gap:.18rem;transition:opacity .16s,transform .16s;display:inline-flex;position:absolute;top:-.6rem;right:-.4rem;transform:translateY(-.12rem)scale(.96)}.ol-preview-structure-step-shell:hover .ol-preview-structure-repeat-controls,.ol-preview-structure-step-shell:focus-within .ol-preview-structure-repeat-controls{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-structure-repeat-button{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);width:1.35rem;height:1.35rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;justify-content:center;align-items:center;padding:0;font-size:.78rem;line-height:1;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s;display:inline-flex;box-shadow:0 8px 18px #1019231f}.ol-preview-structure-repeat-button:hover,.ol-preview-structure-repeat-button:focus-visible{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-structure-repeat-button:active{transform:scale(.96)}.ol-preview-structure-repeat-button:disabled{color:var(--song-view-muted);cursor:not-allowed;opacity:.72;box-shadow:0 6px 14px #10192314}a.ol-preview-structure-step{cursor:pointer}a.ol-preview-structure-step:hover,a.ol-preview-structure-step:focus-visible{box-shadow:0 0 0 2px var(--accent-halo);outline:none}.ol-preview-structure-arrow{color:var(--preview-ol-muted);flex:none;justify-content:center;align-items:center;line-height:1;display:inline-flex}.ol-preview-structure-arrow-button{appearance:none;font:inherit;cursor:pointer;background:0 0;border:none;border-radius:999px;padding:.14rem .28rem;line-height:1;transition:color .16s,background .16s,box-shadow .16s,transform .16s}.ol-preview-structure-arrow-button:hover,.ol-preview-structure-arrow-button:focus-visible,.ol-preview-structure-arrow-button[aria-expanded=true]{color:var(--preview-ol-accent-current);background:var(--preview-ol-chip-bg);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-structure-arrow-button:active{transform:scale(.96)}.ol-preview-config-shell{gap:.7rem;display:grid}.ol-preview-config{margin:0;display:block}.ol-preview-config__missing-actions{justify-content:flex-start;display:flex}.ol-preview-config__add-button{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);min-height:2rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;justify-content:center;align-items:center;gap:.45rem;padding:.35rem .85rem;font-weight:600;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s;display:inline-flex;box-shadow:0 8px 18px #1019231f}.ol-preview-config__add-button:before{content:\"+\";font-size:1rem;line-height:1}.ol-preview-config__add-button:hover,.ol-preview-config__add-button:focus-visible,.ol-preview-config__add-button[aria-expanded=true]{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__add-button:active{transform:scale(.98)}.ol-preview-config__entry{margin:0 0 .65rem}.ol-preview-config__entry:last-child{margin-bottom:0}.ol-preview-config__entry--inline{box-sizing:border-box;flex-wrap:wrap;align-items:flex-start;gap:.2rem .45rem;width:100%;display:flex}.ol-preview-config__key{color:var(--preview-ol-heading);margin:0}.ol-preview-config__value{margin:0}.ol-preview-config__field-control{align-items:center;min-width:0;max-width:100%;display:inline-flex}.ol-preview-config__key-trigger{font-size:inherit}.ol-preview-config__key-trigger[aria-expanded=true]{background:var(--preview-ol-chip-bg);box-shadow:0 0 0 1px var(--preview-ol-chip-border);color:var(--preview-ol-accent-current)}.ol-preview-config__key-trigger--empty{color:var(--song-view-muted);font-style:italic}.ol-preview-config__tempo-trigger,.ol-preview-config__time-trigger{appearance:none;color:inherit;font:inherit;cursor:pointer;background:0 0;border:none;padding:0}.ol-preview-config__tempo-trigger:hover,.ol-preview-config__tempo-trigger:focus-visible,.ol-preview-config__tempo-trigger[aria-expanded=true],.ol-preview-config__time-trigger:hover,.ol-preview-config__time-trigger:focus-visible,.ol-preview-config__time-trigger[aria-expanded=true]{color:var(--preview-ol-accent-current);outline:none}.ol-preview-config__tempo-trigger--empty,.ol-preview-config__time-trigger--empty{color:var(--song-view-muted);font-style:italic}.ol-preview-config__tempo-trigger:focus-visible,.ol-preview-config__time-trigger:focus-visible{box-shadow:0 2px 0 0 var(--accent-halo)}.ol-preview-config__tempo-suffix{color:var(--song-view-muted);letter-spacing:.08em;text-transform:uppercase;margin-left:.28rem;font-size:.78rem}.ol-preview-config-tempo-popup{gap:.55rem;width:min(14rem,100vw - 1.5rem);min-width:min(12rem,100vw - 1.5rem);padding:.65rem .7rem .6rem}.ol-preview-config__tempo-popup-value{justify-content:center;align-items:baseline;gap:.28rem;display:inline-flex}.ol-preview-config__tempo-popup-output{color:var(--heading);font-size:1.3rem;font-weight:700;line-height:1}.ol-preview-config__tempo-popup-suffix{color:var(--song-view-muted);letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}.ol-preview-config__tempo-range{width:100%;accent-color:var(--preview-ol-accent-current);cursor:pointer;margin:0}.ol-preview-config__tempo-range:focus-visible{outline:none}.ol-preview-config__tempo-scale{color:var(--song-view-muted);justify-content:space-between;align-items:center;font-size:.76rem;display:flex}.ol-preview-config__locales-value{min-height:2rem;padding-right:2.8rem;position:relative}.ol-preview-config__locales-value--empty{align-items:center;display:flex}.ol-preview-config__locales-value--empty .ol-preview-config__part-action{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-config__locales-list{flex-wrap:wrap;align-items:center;gap:.3rem;display:flex}.ol-preview-config__locale-item{border:1px solid var(--preview-ol-chip-border);background:var(--surface);white-space:nowrap;border-radius:999px;align-items:center;gap:.1rem;padding:.1rem .15rem .1rem .6rem;line-height:1.5;display:inline-flex}.ol-preview-config__locale-name{font-variant-numeric:tabular-nums}.ol-preview-config__locale-remove{appearance:none;color:red;cursor:pointer;opacity:0;pointer-events:none;background:0 0;border:0;border-radius:999px;flex:none;justify-content:center;align-items:center;width:1.15rem;height:1.15rem;padding:0;transition:opacity .16s,transform .16s,color .16s;display:inline-flex;transform:scale(.92)}.ol-preview-config__locale-remove:before{content:\"×\";font-size:.92rem;line-height:1}.ol-preview-config__locale-item:hover .ol-preview-config__locale-remove,.ol-preview-config__locale-item:focus-within .ol-preview-config__locale-remove{opacity:1;pointer-events:auto;transform:scale(1)}.ol-preview-config__locale-remove:focus-visible{color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__locale-remove:active{transform:scale(.94)}.ol-preview-config__locales-action{justify-items:end;gap:.4rem;display:grid;position:absolute;top:0;right:0}.ol-preview-config__attachments-value{min-height:2rem;padding-right:2.8rem;position:relative}.ol-preview-config__attachments-value--empty{align-items:center;display:flex}.ol-preview-config__attachments-value--empty .ol-preview-config__part-action{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-config__attachments-list{gap:.35rem;padding-right:.2rem;display:grid}.ol-preview-config__attachment-item{word-break:break-word;align-items:flex-start;gap:.45rem;min-width:0;display:flex}.ol-preview-config__attachment-item a{overflow-wrap:anywhere;min-width:0;max-width:100%}.ol-preview-config__attachment-url{color:var(--muted);font-size:.9em}.ol-preview-config__attachment-remove{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);color:red;cursor:pointer;opacity:0;pointer-events:none;border-radius:999px;flex:none;justify-content:center;align-items:center;width:1.45rem;height:1.45rem;margin-top:.02rem;padding:0;transition:opacity .16s,transform .16s,border-color .16s,color .16s,box-shadow .16s;display:inline-flex;transform:scale(.92);box-shadow:0 8px 18px #1019231f}.ol-preview-config__attachment-remove:before{content:\"×\";font-size:.98rem;line-height:1}.ol-preview-config__attachment-item:hover .ol-preview-config__attachment-remove,.ol-preview-config__attachment-item:focus-within .ol-preview-config__attachment-remove{opacity:1;pointer-events:auto;transform:scale(1)}.ol-preview-config__attachment-remove:focus-visible{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__attachment-remove:hover{border-color:var(--preview-ol-accent-current)}.ol-preview-config__attachment-remove:active{transform:scale(.96)}.ol-preview-config__attachments-action{justify-items:end;gap:.4rem;display:grid;position:absolute;top:0;right:0}.ol-preview-config__value--structure{position:relative}.ol-preview-config__structure-value{min-height:2rem;padding-right:2.8rem;position:relative}.ol-preview-config__structure-value--empty{align-items:center;display:flex}.ol-preview-config__structure-value--empty .ol-preview-config__part-action{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-config__patterns-value{min-height:2rem;padding-right:2.8rem;position:relative}.ol-preview-config__patterns-value--empty .ol-preview-config__part-action{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-config__patterns-action{justify-items:end;gap:.4rem;display:grid;position:absolute;top:0;right:0}.ol-preview-config__pattern-grid{padding-right:.2rem}.ol-preview-config__pattern-card .ol-song-view__pattern-header{justify-content:flex-start}.ol-preview-config__pattern-actions{opacity:0;pointer-events:none;align-items:center;gap:.35rem;margin-left:auto;transition:opacity .16s,transform .16s;display:inline-flex;transform:translateY(-.12rem)}.ol-preview-config__pattern-card:hover .ol-preview-config__pattern-actions,.ol-preview-config__pattern-card:focus-within .ol-preview-config__pattern-actions{opacity:1;pointer-events:auto;transform:translateY(0)}.ol-preview-config__pattern-duplicate,.ol-preview-config__pattern-remove{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);width:1.45rem;height:1.45rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;justify-content:center;align-items:center;padding:0;font-size:.92rem;line-height:1;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s;display:inline-flex;box-shadow:0 8px 18px #1019231f}.ol-preview-config__pattern-remove{color:red}.ol-preview-config__pattern-duplicate-icon{width:.72rem;height:.72rem;display:block;position:relative}.ol-preview-config__pattern-duplicate-icon:before,.ol-preview-config__pattern-duplicate-icon:after{content:\"\";border:1.5px solid;border-radius:.12rem;width:.48rem;height:.48rem;position:absolute}.ol-preview-config__pattern-duplicate-icon:before{top:.02rem;left:.2rem}.ol-preview-config__pattern-duplicate-icon:after{background:var(--surface);top:.2rem;left:.02rem}.ol-preview-config__pattern-duplicate:hover,.ol-preview-config__pattern-duplicate:focus-visible,.ol-preview-config__pattern-remove:hover,.ol-preview-config__pattern-remove:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__pattern-duplicate:active,.ol-preview-config__pattern-remove:active{transform:scale(.96)}.ol-preview-config__structure-action{justify-items:end;gap:.4rem;display:grid;position:absolute;top:0;right:0}.ol-preview-config__part-action{border:1px solid var(--preview-ol-chip-border);background:var(--surface);width:1.9rem;height:1.9rem;color:var(--accent);font:inherit;cursor:pointer;opacity:0;pointer-events:none;border-radius:999px;justify-content:center;align-items:center;padding:0;font-size:1.15rem;line-height:1;transition:opacity .16s,transform .16s,box-shadow .16s,border-color .16s,color .16s;display:inline-flex;transform:translateY(-.12rem)scale(.94);box-shadow:0 8px 20px #1019231f}.ol-preview-config__entry--inline:hover .ol-preview-config__part-action,.ol-preview-config__entry--inline:focus-within .ol-preview-config__part-action,.ol-preview-config__entry--stacked:hover .ol-preview-config__part-action,.ol-preview-config__entry--stacked:focus-within .ol-preview-config__part-action{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-config__part-action:hover,.ol-preview-config__part-action:focus-visible,.ol-preview-config__part-action[aria-expanded=true]{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-declare-part-popup{border:1px solid var(--preview-ol-border-current);background:var(--surface);z-index:7;z-index:60;border-radius:.9rem;gap:.35rem;min-width:min(16rem,100vw - 5rem);max-width:min(22rem,100vw - 1.5rem);max-height:min(22rem,100vh - 1.5rem);padding:.5rem;display:grid;position:fixed;overflow:auto;box-shadow:0 18px 32px #10192329}.ol-preview-config-key-popup{grid-template-columns:repeat(auto-fit,minmax(2.5rem,1fr));gap:.3rem;width:min(13rem,100vw - 1.5rem);min-width:min(11.5rem,100vw - 1.5rem);padding:.45rem}.ol-preview-config-time-popup{grid-template-columns:repeat(auto-fit,minmax(3.25rem,1fr));gap:.3rem;width:min(14rem,100vw - 1.5rem);min-width:min(12rem,100vw - 1.5rem);padding:.45rem}.ol-preview-config-attachment-popup{gap:.6rem;width:min(24rem,100vw - 1.5rem);min-width:min(18rem,100vw - 1.5rem);padding:.65rem .7rem}.ol-preview-config-locale-popup{gap:.45rem;width:min(16rem,100vw - 1.5rem);min-width:min(13rem,100vw - 1.5rem);padding:.55rem .6rem}.ol-preview-config__locale-form{grid-template-rows:auto minmax(0,1fr);gap:.45rem;max-height:min(20rem,100vh - 3rem);display:grid}.ol-preview-config__locale-filter{box-sizing:border-box;border:1px solid var(--preview-ol-border-current);background:var(--surface);width:100%;color:var(--heading);font:inherit;border-radius:.72rem;padding:.45rem .6rem}.ol-preview-config__locale-filter::placeholder{color:var(--song-view-muted)}.ol-preview-config__locale-filter:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__locale-options{gap:.2rem;display:grid;overflow-y:auto}.ol-preview-config__declare-part-option--locale{font-variant-numeric:tabular-nums;padding:.4rem .6rem}.ol-preview-config-add-popup{width:min(18rem,100vw - 1.5rem);min-width:min(14rem,100vw - 1.5rem)}.ol-preview-declare-part-popup[hidden]{display:none}.ol-preview-config__declare-part-option{width:100%;color:var(--heading);font:inherit;text-align:left;cursor:pointer;background:0 0;border:1px solid #0000;border-radius:.72rem;padding:.55rem .75rem;transition:background .16s,border-color .16s,color .16s;display:block}.ol-preview-config__declare-part-option--key{text-align:center;border-radius:999px;width:auto;padding:.45rem .35rem;font-weight:600}.ol-preview-config__declare-part-option--time{text-align:center;border-radius:999px;width:auto;padding:.45rem .4rem;font-weight:600}.ol-preview-config__declare-part-option--config{font-weight:600}.ol-preview-config__declare-part-option--key.is-selected,.ol-preview-config__declare-part-option--time.is-selected{border-color:var(--preview-ol-accent-current);background:var(--preview-ol-chip-bg);color:var(--preview-ol-accent-current)}.ol-preview-config__declare-part-option:hover,.ol-preview-config__declare-part-option:focus-visible{border-color:var(--preview-ol-chip-border);background:var(--preview-ol-chip-bg);color:var(--preview-ol-accent-current);outline:none}.ol-preview-config__declare-part-option:disabled{color:var(--song-view-muted);cursor:not-allowed;opacity:.68}.ol-preview-config__attachment-form{gap:.55rem;display:grid}.ol-preview-config__attachment-label{gap:.32rem;display:grid}.ol-preview-config__attachment-label-text{color:var(--heading);font-size:.82rem;font-weight:600}.ol-preview-config__attachment-input{box-sizing:border-box;border:1px solid var(--preview-ol-border-current);background:var(--surface);width:100%;color:var(--heading);font:inherit;border-radius:.72rem;padding:.55rem .7rem}.ol-preview-config__attachment-input::placeholder{color:var(--song-view-muted)}.ol-preview-config__attachment-input:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__attachment-input[aria-invalid=true]{border-color:#dc2626}.ol-preview-config__attachment-help{color:var(--song-view-muted);margin:0;font-size:.78rem;line-height:1.35}.ol-preview-config__attachment-actions{justify-content:flex-end;display:flex}.ol-preview-config__attachment-submit{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;padding:.5rem .9rem;font-weight:600;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s}.ol-preview-config__attachment-submit:hover,.ol-preview-config__attachment-submit:focus-visible{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__attachment-submit:active{transform:scale(.98)}.ol-preview-config__attachment-submit:disabled{opacity:.58;cursor:not-allowed;box-shadow:none}.ol-preview-config__declare-part-empty{color:var(--song-view-muted);margin:0;padding:.4rem .25rem .1rem;font-size:.84rem}.ol-preview-config__entry--stacked .ol-preview-config__value{margin:.2rem 0 0 1rem}.ol-preview-config__value .ol-preview-chord{font-size:1em}.ol-preview-config__key--patterns,.ol-preview-config__value--patterns{align-self:start}.ol-song-view__structure{box-shadow:0 8px 18px #10192314}.ol-song-view__missing-note,.ol-song-view__empty{background:#ffffff57}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#7c3aed;--preview-ol-accent-current:#7c3aed}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#c2410c;--preview-ol-accent-current:#c2410c}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#15803d;--preview-ol-accent-current:#15803d}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#0f766e;--preview-ol-accent-current:#0f766e}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#2563eb;--preview-ol-accent-current:#2563eb}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#1d4ed8;--preview-ol-accent-current:#1d4ed8}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#4338ca;--preview-ol-accent-current:#4338ca}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#6d28d9;--preview-ol-accent-current:#6d28d9}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#0891b2;--preview-ol-accent-current:#0891b2}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#db2777;--preview-ol-accent-current:#db2777}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#65a30d;--preview-ol-accent-current:#65a30d}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#334155;--preview-ol-accent-current:#334155}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#475569;--preview-ol-accent-current:#475569}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#ea580c;--preview-ol-accent-current:#ea580c}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#ca8a04;--preview-ol-accent-current:#ca8a04}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#dc2626;--preview-ol-accent-current:#dc2626}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#be185d;--preview-ol-accent-current:#be185d}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#d97706;--preview-ol-accent-current:#d97706}.ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#7c3aed59;--preview-ol-step-bg:#7c3aed1f;--preview-ol-step-text:#6d28d9}.ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#c2410c59;--preview-ol-step-bg:#c2410c1f;--preview-ol-step-text:#c2410c}.ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#15803d59;--preview-ol-step-bg:#15803d1f;--preview-ol-step-text:#15803d}.ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#0f766e59;--preview-ol-step-bg:#0f766e1f;--preview-ol-step-text:#0f766e}.ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#2563eb57;--preview-ol-step-bg:#2563eb1f;--preview-ol-step-text:#2563eb}.ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#1d4ed857;--preview-ol-step-bg:#1d4ed81f;--preview-ol-step-text:#1d4ed8}.ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#4338ca57;--preview-ol-step-bg:#4338ca1f;--preview-ol-step-text:#4338ca}.ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#6d28d957;--preview-ol-step-bg:#6d28d91f;--preview-ol-step-text:#6d28d9}.ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#0891b257;--preview-ol-step-bg:#0891b21f;--preview-ol-step-text:#0891b2}.ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#db277759;--preview-ol-step-bg:#db27771f;--preview-ol-step-text:#db2777}.ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#65a30d5c;--preview-ol-step-bg:#65a30d24;--preview-ol-step-text:#4d7c0f}.ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#3341554d;--preview-ol-step-bg:#3341551f;--preview-ol-step-text:#334155}.ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#4755694d;--preview-ol-step-bg:#4755691f;--preview-ol-step-text:#475569}.ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#ea580c59;--preview-ol-step-bg:#ea580c1f;--preview-ol-step-text:#c2410c}.ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#ca8a0459;--preview-ol-step-bg:#ca8a0421;--preview-ol-step-text:#a16207}.ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#dc262657;--preview-ol-step-bg:#dc26261f;--preview-ol-step-text:#b91c1c}.ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#be185d57;--preview-ol-step-bg:#be185d1f;--preview-ol-step-text:#be185d}.ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#d9770659;--preview-ol-step-bg:#d977061f;--preview-ol-step-text:#b45309}:root[data-theme=dark] .ol-song-view__structure,[data-ol-theme=dark] .ol-song-view__structure{box-shadow:0 10px 22px #00000038}:root[data-theme=dark] .ol-song-view__missing-note,:root[data-theme=dark] .ol-song-view__empty,[data-ol-theme=dark] .ol-song-view__missing-note,[data-ol-theme=dark] .ol-song-view__empty{background:#080d1347}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#a78bfa;--preview-ol-accent-current:#c4b5fd}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#fb923c;--preview-ol-accent-current:#fdba74}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#4ade80;--preview-ol-accent-current:#86efac}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#2dd4bf;--preview-ol-accent-current:#5eead4}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#60a5fa;--preview-ol-accent-current:#93c5fd}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#3b82f6;--preview-ol-accent-current:#93c5fd}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#818cf8;--preview-ol-accent-current:#a5b4fc}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#a78bfa;--preview-ol-accent-current:#c4b5fd}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#22d3ee;--preview-ol-accent-current:#67e8f9}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#f472b6;--preview-ol-accent-current:#f9a8d4}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#a3e635;--preview-ol-accent-current:#bef264}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#cbd5e1;--preview-ol-accent-current:#e2e8f0}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#94a3b8;--preview-ol-accent-current:#cbd5e1}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fb923c;--preview-ol-accent-current:#fdba74}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#facc15;--preview-ol-accent-current:#fde047}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#f87171;--preview-ol-accent-current:#fca5a5}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#f472b6;--preview-ol-accent-current:#f9a8d4}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#fbbf24;--preview-ol-accent-current:#fde68a}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Config],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#a78bfa73;--preview-ol-step-bg:#a78bfa24;--preview-ol-step-text:#ddd6fe}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Intro],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#fb923c6b;--preview-ol-step-bg:#fb923c24;--preview-ol-step-text:#fdba74}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Verse],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#4ade806b;--preview-ol-step-bg:#4ade8024;--preview-ol-step-text:#bbf7d0}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Note],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#2dd4bf6b;--preview-ol-step-bg:#2dd4bf24;--preview-ol-step-text:#99f6e4}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Pre-Chorus],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#60a5fa6b;--preview-ol-step-bg:#60a5fa24;--preview-ol-step-text:#bfdbfe}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Chorus],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#3b82f66b;--preview-ol-step-bg:#3b82f624;--preview-ol-step-text:#bfdbfe}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Post-Chorus],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#818cf86b;--preview-ol-step-bg:#818cf824;--preview-ol-step-text:#c7d2fe}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Final-Chorus],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#a78bfa6b;--preview-ol-step-bg:#a78bfa24;--preview-ol-step-text:#ddd6fe}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Refrain],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#22d3ee6b;--preview-ol-step-bg:#22d3ee24;--preview-ol-step-text:#a5f3fc}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Bridge],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#f472b66b;--preview-ol-step-bg:#f472b624;--preview-ol-step-text:#fbcfe8}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Tag],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#a3e63570;--preview-ol-step-bg:#a3e63524;--preview-ol-step-text:#d9f99d}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Turnaround],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#cbd5e15c;--preview-ol-step-bg:#cbd5e11f;--preview-ol-step-text:#f1f5f9}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Outro],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#94a3b85c;--preview-ol-step-bg:#94a3b81f;--preview-ol-step-text:#e2e8f0}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Instrumental],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fb923c6b;--preview-ol-step-bg:#fb923c24;--preview-ol-step-text:#fdba74}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Interlude],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#facc156b;--preview-ol-step-bg:#facc1524;--preview-ol-step-text:#fde68a}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Breakdown],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#f871716b;--preview-ol-step-bg:#f8717124;--preview-ol-step-text:#fecaca}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Vamp],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#f472b66b;--preview-ol-step-bg:#f472b624;--preview-ol-step-text:#fbcfe8}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Solo],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#fbbf246b;--preview-ol-step-bg:#fbbf2424;--preview-ol-step-text:#fde68a}:root[data-theme=light-bs] .ol-song-view__structure,[data-ol-theme=light-bs] .ol-song-view__structure{box-shadow:0 .5rem 1rem #00000026}:root[data-theme=light-bs] .ol-song-view__missing-note,:root[data-theme=light-bs] .ol-song-view__empty,[data-ol-theme=light-bs] .ol-song-view__missing-note,[data-ol-theme=light-bs] .ol-song-view__empty{background:#f8f9fa}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#6f42c1;--preview-ol-accent-current:#6f42c1}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Config],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#6f42c159;--preview-ol-step-bg:#6f42c11f;--preview-ol-step-text:#6f42c1}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#ca6510;--preview-ol-accent-current:#ca6510}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Intro],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#ca651059;--preview-ol-step-bg:#ca65101f;--preview-ol-step-text:#ca6510}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#198754;--preview-ol-accent-current:#198754}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Verse],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#19875459;--preview-ol-step-bg:#1987541f;--preview-ol-step-text:#198754}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#20c997;--preview-ol-accent-current:#20c997}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Note],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#20c99759;--preview-ol-step-bg:#20c9971f;--preview-ol-step-text:#20c997}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#0d6efd;--preview-ol-accent-current:#0d6efd}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Pre-Chorus],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#0d6efd59;--preview-ol-step-bg:#0d6efd1f;--preview-ol-step-text:#0d6efd}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#0a58ca;--preview-ol-accent-current:#0a58ca}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Chorus],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#0a58ca59;--preview-ol-step-bg:#0a58ca1f;--preview-ol-step-text:#0a58ca}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#6610f2;--preview-ol-accent-current:#6610f2}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Post-Chorus],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#6610f259;--preview-ol-step-bg:#6610f21f;--preview-ol-step-text:#6610f2}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#520dc2;--preview-ol-accent-current:#520dc2}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Final-Chorus],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#520dc259;--preview-ol-step-bg:#520dc21f;--preview-ol-step-text:#520dc2}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#0aa2c0;--preview-ol-accent-current:#0aa2c0}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Refrain],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#0aa2c059;--preview-ol-step-bg:#0aa2c01f;--preview-ol-step-text:#0aa2c0}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#d63384;--preview-ol-accent-current:#d63384}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Bridge],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#d6338459;--preview-ol-step-bg:#d633841f;--preview-ol-step-text:#d63384}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#1aa179;--preview-ol-accent-current:#1aa179}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Tag],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#1aa17959;--preview-ol-step-bg:#1aa1791f;--preview-ol-step-text:#1aa179}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#495057;--preview-ol-accent-current:#495057}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Turnaround],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#49505759;--preview-ol-step-bg:#4950571f;--preview-ol-step-text:#495057}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#6c757d;--preview-ol-accent-current:#6c757d}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Outro],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#6c757d59;--preview-ol-step-bg:#6c757d1f;--preview-ol-step-text:#6c757d}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fd7e14;--preview-ol-accent-current:#fd7e14}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Instrumental],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fd7e1459;--preview-ol-step-bg:#fd7e141f;--preview-ol-step-text:#fd7e14}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#cc9a06;--preview-ol-accent-current:#cc9a06}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Interlude],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#cc9a0659;--preview-ol-step-bg:#cc9a061f;--preview-ol-step-text:#cc9a06}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#dc3545;--preview-ol-accent-current:#dc3545}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Breakdown],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#dc354559;--preview-ol-step-bg:#dc35451f;--preview-ol-step-text:#dc3545}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#ab296a;--preview-ol-accent-current:#ab296a}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Vamp],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#ab296a59;--preview-ol-step-bg:#ab296a1f;--preview-ol-step-text:#ab296a}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#997404;--preview-ol-accent-current:#997404}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Solo],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#99740459;--preview-ol-step-bg:#9974041f;--preview-ol-step-text:#997404}:root[data-theme=dark-bs] .ol-song-view__structure,[data-ol-theme=dark-bs] .ol-song-view__structure{box-shadow:0 .5rem 1rem #00000080}:root[data-theme=dark-bs] .ol-song-view__missing-note,:root[data-theme=dark-bs] .ol-song-view__empty,[data-ol-theme=dark-bs] .ol-song-view__missing-note,[data-ol-theme=dark-bs] .ol-song-view__empty{background:#212529}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#a98eda;--preview-ol-accent-current:#a98eda}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Config],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#a98eda59;--preview-ol-step-bg:#a98eda1f;--preview-ol-step-text:#a98eda}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#feb272;--preview-ol-accent-current:#feb272}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Intro],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#feb27259;--preview-ol-step-bg:#feb2721f;--preview-ol-step-text:#feb272}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#75b798;--preview-ol-accent-current:#75b798}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Verse],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#75b79859;--preview-ol-step-bg:#75b7981f;--preview-ol-step-text:#75b798}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#63e6be;--preview-ol-accent-current:#63e6be}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Note],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#63e6be59;--preview-ol-step-bg:#63e6be1f;--preview-ol-step-text:#63e6be}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#6ea8fe;--preview-ol-accent-current:#6ea8fe}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Pre-Chorus],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#6ea8fe59;--preview-ol-step-bg:#6ea8fe1f;--preview-ol-step-text:#6ea8fe}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#3d8bfd;--preview-ol-accent-current:#3d8bfd}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Chorus],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#3d8bfd59;--preview-ol-step-bg:#3d8bfd1f;--preview-ol-step-text:#3d8bfd}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#a370f7;--preview-ol-accent-current:#a370f7}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Post-Chorus],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#a370f759;--preview-ol-step-bg:#a370f71f;--preview-ol-step-text:#a370f7}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#c29ffa;--preview-ol-accent-current:#c29ffa}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Final-Chorus],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#c29ffa59;--preview-ol-step-bg:#c29ffa1f;--preview-ol-step-text:#c29ffa}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#6edff6;--preview-ol-accent-current:#6edff6}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Refrain],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#6edff659;--preview-ol-step-bg:#6edff61f;--preview-ol-step-text:#6edff6}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#e685b5;--preview-ol-accent-current:#e685b5}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Bridge],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#e685b559;--preview-ol-step-bg:#e685b51f;--preview-ol-step-text:#e685b5}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#79dfc1;--preview-ol-accent-current:#79dfc1}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Tag],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#79dfc159;--preview-ol-step-bg:#79dfc11f;--preview-ol-step-text:#79dfc1}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#ced4da;--preview-ol-accent-current:#ced4da}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Turnaround],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#ced4da59;--preview-ol-step-bg:#ced4da1f;--preview-ol-step-text:#ced4da}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#adb5bd;--preview-ol-accent-current:#adb5bd}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Outro],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#adb5bd59;--preview-ol-step-bg:#adb5bd1f;--preview-ol-step-text:#adb5bd}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fd9843;--preview-ol-accent-current:#fd9843}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Instrumental],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fd984359;--preview-ol-step-bg:#fd98431f;--preview-ol-step-text:#fd9843}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#ffda6a;--preview-ol-accent-current:#ffda6a}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Interlude],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#ffda6a59;--preview-ol-step-bg:#ffda6a1f;--preview-ol-step-text:#ffda6a}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#ea868f;--preview-ol-accent-current:#ea868f}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Breakdown],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#ea868f59;--preview-ol-step-bg:#ea868f1f;--preview-ol-step-text:#ea868f}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#de5c9d;--preview-ol-accent-current:#de5c9d}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Vamp],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#de5c9d59;--preview-ol-step-bg:#de5c9d1f;--preview-ol-step-text:#de5c9d}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#ffcd39;--preview-ol-accent-current:#ffcd39}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Solo],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#ffcd3959;--preview-ol-step-bg:#ffcd391f;--preview-ol-step-text:#ffcd39}[data-ol-theme=light][data-ol-theme] .ol-song-view__structure{box-shadow:0 8px 18px #10192314}[data-ol-theme=light][data-ol-theme] .ol-song-view__missing-note,[data-ol-theme=light][data-ol-theme] .ol-song-view__empty{background:#ffffff57}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#7c3aed;--preview-ol-accent-current:#7c3aed}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#c2410c;--preview-ol-accent-current:#c2410c}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#15803d;--preview-ol-accent-current:#15803d}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#0f766e;--preview-ol-accent-current:#0f766e}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#2563eb;--preview-ol-accent-current:#2563eb}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#1d4ed8;--preview-ol-accent-current:#1d4ed8}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#4338ca;--preview-ol-accent-current:#4338ca}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#6d28d9;--preview-ol-accent-current:#6d28d9}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#0891b2;--preview-ol-accent-current:#0891b2}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#db2777;--preview-ol-accent-current:#db2777}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#65a30d;--preview-ol-accent-current:#65a30d}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#334155;--preview-ol-accent-current:#334155}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#475569;--preview-ol-accent-current:#475569}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#ea580c;--preview-ol-accent-current:#ea580c}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#ca8a04;--preview-ol-accent-current:#ca8a04}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#dc2626;--preview-ol-accent-current:#dc2626}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#be185d;--preview-ol-accent-current:#be185d}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#d97706;--preview-ol-accent-current:#d97706}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#7c3aed59;--preview-ol-step-bg:#7c3aed1f;--preview-ol-step-text:#6d28d9}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#c2410c59;--preview-ol-step-bg:#c2410c1f;--preview-ol-step-text:#c2410c}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#15803d59;--preview-ol-step-bg:#15803d1f;--preview-ol-step-text:#15803d}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#0f766e59;--preview-ol-step-bg:#0f766e1f;--preview-ol-step-text:#0f766e}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#2563eb57;--preview-ol-step-bg:#2563eb1f;--preview-ol-step-text:#2563eb}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#1d4ed857;--preview-ol-step-bg:#1d4ed81f;--preview-ol-step-text:#1d4ed8}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#4338ca57;--preview-ol-step-bg:#4338ca1f;--preview-ol-step-text:#4338ca}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#6d28d957;--preview-ol-step-bg:#6d28d91f;--preview-ol-step-text:#6d28d9}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#0891b257;--preview-ol-step-bg:#0891b21f;--preview-ol-step-text:#0891b2}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#db277759;--preview-ol-step-bg:#db27771f;--preview-ol-step-text:#db2777}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#65a30d5c;--preview-ol-step-bg:#65a30d24;--preview-ol-step-text:#4d7c0f}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#3341554d;--preview-ol-step-bg:#3341551f;--preview-ol-step-text:#334155}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#4755694d;--preview-ol-step-bg:#4755691f;--preview-ol-step-text:#475569}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#ea580c59;--preview-ol-step-bg:#ea580c1f;--preview-ol-step-text:#c2410c}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#ca8a0459;--preview-ol-step-bg:#ca8a0421;--preview-ol-step-text:#a16207}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#dc262657;--preview-ol-step-bg:#dc26261f;--preview-ol-step-text:#b91c1c}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#be185d57;--preview-ol-step-bg:#be185d1f;--preview-ol-step-text:#be185d}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#d9770659;--preview-ol-step-bg:#d977061f;--preview-ol-step-text:#b45309}[data-ol-theme=dark][data-ol-theme] .ol-song-view__structure{box-shadow:0 10px 22px #00000038}[data-ol-theme=dark][data-ol-theme] .ol-song-view__missing-note,[data-ol-theme=dark][data-ol-theme] .ol-song-view__empty{background:#080d1347}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#a78bfa;--preview-ol-accent-current:#c4b5fd}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#fb923c;--preview-ol-accent-current:#fdba74}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#4ade80;--preview-ol-accent-current:#86efac}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#2dd4bf;--preview-ol-accent-current:#5eead4}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#60a5fa;--preview-ol-accent-current:#93c5fd}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#3b82f6;--preview-ol-accent-current:#93c5fd}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#818cf8;--preview-ol-accent-current:#a5b4fc}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#a78bfa;--preview-ol-accent-current:#c4b5fd}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#22d3ee;--preview-ol-accent-current:#67e8f9}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#f472b6;--preview-ol-accent-current:#f9a8d4}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#a3e635;--preview-ol-accent-current:#bef264}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#cbd5e1;--preview-ol-accent-current:#e2e8f0}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#94a3b8;--preview-ol-accent-current:#cbd5e1}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fb923c;--preview-ol-accent-current:#fdba74}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#facc15;--preview-ol-accent-current:#fde047}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#f87171;--preview-ol-accent-current:#fca5a5}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#f472b6;--preview-ol-accent-current:#f9a8d4}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#fbbf24;--preview-ol-accent-current:#fde68a}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#a78bfa73;--preview-ol-step-bg:#a78bfa24;--preview-ol-step-text:#ddd6fe}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#fb923c6b;--preview-ol-step-bg:#fb923c24;--preview-ol-step-text:#fdba74}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#4ade806b;--preview-ol-step-bg:#4ade8024;--preview-ol-step-text:#bbf7d0}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#2dd4bf6b;--preview-ol-step-bg:#2dd4bf24;--preview-ol-step-text:#99f6e4}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#60a5fa6b;--preview-ol-step-bg:#60a5fa24;--preview-ol-step-text:#bfdbfe}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#3b82f66b;--preview-ol-step-bg:#3b82f624;--preview-ol-step-text:#bfdbfe}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#818cf86b;--preview-ol-step-bg:#818cf824;--preview-ol-step-text:#c7d2fe}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#a78bfa6b;--preview-ol-step-bg:#a78bfa24;--preview-ol-step-text:#ddd6fe}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#22d3ee6b;--preview-ol-step-bg:#22d3ee24;--preview-ol-step-text:#a5f3fc}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#f472b66b;--preview-ol-step-bg:#f472b624;--preview-ol-step-text:#fbcfe8}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#a3e63570;--preview-ol-step-bg:#a3e63524;--preview-ol-step-text:#d9f99d}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#cbd5e15c;--preview-ol-step-bg:#cbd5e11f;--preview-ol-step-text:#f1f5f9}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#94a3b85c;--preview-ol-step-bg:#94a3b81f;--preview-ol-step-text:#e2e8f0}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fb923c6b;--preview-ol-step-bg:#fb923c24;--preview-ol-step-text:#fdba74}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#facc156b;--preview-ol-step-bg:#facc1524;--preview-ol-step-text:#fde68a}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#f871716b;--preview-ol-step-bg:#f8717124;--preview-ol-step-text:#fecaca}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#f472b66b;--preview-ol-step-bg:#f472b624;--preview-ol-step-text:#fbcfe8}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#fbbf246b;--preview-ol-step-bg:#fbbf2424;--preview-ol-step-text:#fde68a}[data-ol-theme=light-bs][data-ol-theme] .ol-song-view__structure{box-shadow:0 .5rem 1rem #00000026}[data-ol-theme=light-bs][data-ol-theme] .ol-song-view__missing-note,[data-ol-theme=light-bs][data-ol-theme] .ol-song-view__empty{background:#f8f9fa}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#6f42c1;--preview-ol-accent-current:#6f42c1}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#6f42c159;--preview-ol-step-bg:#6f42c11f;--preview-ol-step-text:#6f42c1}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#ca6510;--preview-ol-accent-current:#ca6510}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#ca651059;--preview-ol-step-bg:#ca65101f;--preview-ol-step-text:#ca6510}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#198754;--preview-ol-accent-current:#198754}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#19875459;--preview-ol-step-bg:#1987541f;--preview-ol-step-text:#198754}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#20c997;--preview-ol-accent-current:#20c997}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#20c99759;--preview-ol-step-bg:#20c9971f;--preview-ol-step-text:#20c997}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#0d6efd;--preview-ol-accent-current:#0d6efd}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#0d6efd59;--preview-ol-step-bg:#0d6efd1f;--preview-ol-step-text:#0d6efd}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#0a58ca;--preview-ol-accent-current:#0a58ca}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#0a58ca59;--preview-ol-step-bg:#0a58ca1f;--preview-ol-step-text:#0a58ca}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#6610f2;--preview-ol-accent-current:#6610f2}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#6610f259;--preview-ol-step-bg:#6610f21f;--preview-ol-step-text:#6610f2}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#520dc2;--preview-ol-accent-current:#520dc2}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#520dc259;--preview-ol-step-bg:#520dc21f;--preview-ol-step-text:#520dc2}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#0aa2c0;--preview-ol-accent-current:#0aa2c0}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#0aa2c059;--preview-ol-step-bg:#0aa2c01f;--preview-ol-step-text:#0aa2c0}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#d63384;--preview-ol-accent-current:#d63384}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#d6338459;--preview-ol-step-bg:#d633841f;--preview-ol-step-text:#d63384}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#1aa179;--preview-ol-accent-current:#1aa179}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#1aa17959;--preview-ol-step-bg:#1aa1791f;--preview-ol-step-text:#1aa179}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#495057;--preview-ol-accent-current:#495057}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#49505759;--preview-ol-step-bg:#4950571f;--preview-ol-step-text:#495057}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#6c757d;--preview-ol-accent-current:#6c757d}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#6c757d59;--preview-ol-step-bg:#6c757d1f;--preview-ol-step-text:#6c757d}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fd7e14;--preview-ol-accent-current:#fd7e14}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fd7e1459;--preview-ol-step-bg:#fd7e141f;--preview-ol-step-text:#fd7e14}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#cc9a06;--preview-ol-accent-current:#cc9a06}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#cc9a0659;--preview-ol-step-bg:#cc9a061f;--preview-ol-step-text:#cc9a06}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#dc3545;--preview-ol-accent-current:#dc3545}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#dc354559;--preview-ol-step-bg:#dc35451f;--preview-ol-step-text:#dc3545}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#ab296a;--preview-ol-accent-current:#ab296a}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#ab296a59;--preview-ol-step-bg:#ab296a1f;--preview-ol-step-text:#ab296a}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#997404;--preview-ol-accent-current:#997404}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#99740459;--preview-ol-step-bg:#9974041f;--preview-ol-step-text:#997404}[data-ol-theme=dark-bs][data-ol-theme] .ol-song-view__structure{box-shadow:0 .5rem 1rem #00000080}[data-ol-theme=dark-bs][data-ol-theme] .ol-song-view__missing-note,[data-ol-theme=dark-bs][data-ol-theme] .ol-song-view__empty{background:#212529}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#a98eda;--preview-ol-accent-current:#a98eda}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#a98eda59;--preview-ol-step-bg:#a98eda1f;--preview-ol-step-text:#a98eda}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#feb272;--preview-ol-accent-current:#feb272}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#feb27259;--preview-ol-step-bg:#feb2721f;--preview-ol-step-text:#feb272}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#75b798;--preview-ol-accent-current:#75b798}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#75b79859;--preview-ol-step-bg:#75b7981f;--preview-ol-step-text:#75b798}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#63e6be;--preview-ol-accent-current:#63e6be}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#63e6be59;--preview-ol-step-bg:#63e6be1f;--preview-ol-step-text:#63e6be}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#6ea8fe;--preview-ol-accent-current:#6ea8fe}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#6ea8fe59;--preview-ol-step-bg:#6ea8fe1f;--preview-ol-step-text:#6ea8fe}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#3d8bfd;--preview-ol-accent-current:#3d8bfd}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#3d8bfd59;--preview-ol-step-bg:#3d8bfd1f;--preview-ol-step-text:#3d8bfd}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#a370f7;--preview-ol-accent-current:#a370f7}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#a370f759;--preview-ol-step-bg:#a370f71f;--preview-ol-step-text:#a370f7}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#c29ffa;--preview-ol-accent-current:#c29ffa}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#c29ffa59;--preview-ol-step-bg:#c29ffa1f;--preview-ol-step-text:#c29ffa}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#6edff6;--preview-ol-accent-current:#6edff6}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#6edff659;--preview-ol-step-bg:#6edff61f;--preview-ol-step-text:#6edff6}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#e685b5;--preview-ol-accent-current:#e685b5}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#e685b559;--preview-ol-step-bg:#e685b51f;--preview-ol-step-text:#e685b5}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#79dfc1;--preview-ol-accent-current:#79dfc1}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#79dfc159;--preview-ol-step-bg:#79dfc11f;--preview-ol-step-text:#79dfc1}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#ced4da;--preview-ol-accent-current:#ced4da}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#ced4da59;--preview-ol-step-bg:#ced4da1f;--preview-ol-step-text:#ced4da}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#adb5bd;--preview-ol-accent-current:#adb5bd}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#adb5bd59;--preview-ol-step-bg:#adb5bd1f;--preview-ol-step-text:#adb5bd}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fd9843;--preview-ol-accent-current:#fd9843}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fd984359;--preview-ol-step-bg:#fd98431f;--preview-ol-step-text:#fd9843}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#ffda6a;--preview-ol-accent-current:#ffda6a}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#ffda6a59;--preview-ol-step-bg:#ffda6a1f;--preview-ol-step-text:#ffda6a}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#ea868f;--preview-ol-accent-current:#ea868f}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#ea868f59;--preview-ol-step-bg:#ea868f1f;--preview-ol-step-text:#ea868f}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#de5c9d;--preview-ol-accent-current:#de5c9d}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#de5c9d59;--preview-ol-step-bg:#de5c9d1f;--preview-ol-step-text:#de5c9d}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#ffcd39;--preview-ol-accent-current:#ffcd39}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#ffcd3959;--preview-ol-step-bg:#ffcd391f;--preview-ol-step-text:#ffcd39}@media (width<=992px){.ol-lyric-panel [data-ol-ref=openLyricPreview]{flex:auto;min-height:0;padding:1rem}.ol-lyric-panel [data-ol-ref=openLyricPreview]>*{width:100%}.open-lyric-render-surface{padding:1rem}.ol-song-view__structures{flex-direction:column}.ol-song-view__structure,.ol-song-view__pattern-card{width:100%}}@media (width<=640px){.ol-lyric-panel [data-ol-ref=openLyricPreview],.open-lyric-render-surface{padding:.85rem}}";
+var styles_default = ":root{--preview-ol-border:#cfe2dd;--preview-ol-border-current:var(--preview-ol-border);--preview-ol-heading:#163b39;--preview-ol-muted:#68804b;--preview-ol-chip-bg:#115e5914;--preview-ol-chip-border:#115e5933;--preview-ol-token:#8c5a13;--preview-ol-accent-current:var(--accent);--preview-repeat-bg:#ffffff34;--preview-repeat-border:#dc2626;--preview-repeat-text:black;--song-view-chord:#ef4444;--song-view-muted:#6b7280;--song-view-pattern-card-bg:#ffffffd1;--song-view-pattern-bg:linear-gradient(180deg, #fffffffa 0%, #f8fafcf5 100%);--song-view-pattern-border:#0f172a14;--song-view-pattern-ink:#111827;--song-view-pattern-divider:#64748b47;--chord-popup-bg:linear-gradient(180deg, #fffffffa 0%, #f4f7f5fa 100%);--chord-popup-border:#115e5933;--chord-popup-shadow:0 22px 44px #1f2a372e;--chord-popup-diagram-bg:linear-gradient(180deg, #fffffffa 0%, #f7fafcfa 100%);--chord-popup-diagram-surface:#fff;--chord-popup-diagram-border:#115e5929;--chord-popup-diagram-ink:#102a43;--chord-popup-diagram-line:#1f2a3757;--chord-popup-diagram-label:#52606d;--chord-popup-diagram-shadow:inset 0 1px 0 #ffffffc7;--preview-ol-bg:transparent}:root[data-theme=dark],[data-ol-theme=dark]{--preview-ol-bg:linear-gradient(180deg, #13222a 0%, #111b24 100%);--preview-ol-border:#28404e;--preview-ol-border-current:var(--preview-ol-border);--preview-ol-heading:#ecfeff;--preview-ol-muted:#a2c875;--preview-ol-chip-bg:#4fd1c51a;--preview-ol-chip-border:#4fd1c53d;--preview-ol-token:#ffd089;--preview-ol-accent-current:var(--accent);--preview-repeat-bg:#00000034;--preview-repeat-border:#f87171;--preview-repeat-text:white;--song-view-chord:#f87171;--song-view-muted:#94a3b8;--song-view-pattern-card-bg:#0c141ce0;--song-view-pattern-bg:linear-gradient(180deg, #13222af5 0%, #0b141df0 100%);--song-view-pattern-border:#94a3b838;--song-view-pattern-ink:#f8fafc;--song-view-pattern-divider:#94a3b847;--chord-popup-bg:linear-gradient(180deg, #13222afa 0%, #0b141dfa 100%);--chord-popup-border:#4fd1c538;--chord-popup-shadow:0 22px 46px #0000006b;--chord-popup-diagram-bg:linear-gradient(180deg, #080d13fa 0%, #0f1720fa 100%);--chord-popup-diagram-surface:#0c1720;--chord-popup-diagram-border:#4fd1c52e;--chord-popup-diagram-ink:#f8fafc;--chord-popup-diagram-line:#e5edf566;--chord-popup-diagram-label:#cbd5e1;--chord-popup-diagram-shadow:inset 0 1px 0 #ffffff0a}:root[data-theme=light-bs],[data-ol-theme=light-bs]{--preview-ol-border:#dee2e6;--preview-ol-border-current:var(--preview-ol-border);--preview-ol-heading:#000;--preview-ol-muted:#6c757d;--preview-ol-chip-bg:#0d6efd1a;--preview-ol-chip-border:#0d6efd40;--preview-ol-token:#997404;--preview-ol-accent-current:var(--accent);--preview-repeat-bg:#fff3;--preview-repeat-border:#dc3545;--preview-repeat-text:#212529;--song-view-chord:#d63384;--song-view-muted:#6c757d;--song-view-pattern-card-bg:#fff;--song-view-pattern-bg:#f8f9fa;--song-view-pattern-border:#dee2e6;--song-view-pattern-ink:#212529;--song-view-pattern-divider:#2125292d;--chord-popup-bg:#fff;--chord-popup-border:#dee2e6;--chord-popup-shadow:0 1rem 3rem #0000002d;--chord-popup-diagram-bg:#f8f9fa;--chord-popup-diagram-surface:#fff;--chord-popup-diagram-border:#dee2e6;--chord-popup-diagram-ink:#212529;--chord-popup-diagram-line:#21252980;--chord-popup-diagram-label:#6c757d;--chord-popup-diagram-shadow:none;--preview-ol-bg:transparent}:root[data-theme=dark-bs],[data-ol-theme=dark-bs]{--preview-ol-bg:#2b3035;--preview-ol-border:#495057;--preview-ol-border-current:var(--preview-ol-border);--preview-ol-heading:#fff;--preview-ol-muted:#adb5bd;--preview-ol-chip-bg:#6ea8fe24;--preview-ol-chip-border:#6ea8fe52;--preview-ol-token:#ffda6a;--preview-ol-accent-current:var(--accent);--preview-repeat-bg:#0003;--preview-repeat-border:#ea868f;--preview-repeat-text:#dee2e6;--song-view-chord:#e685b5;--song-view-muted:#adb5bd;--song-view-pattern-card-bg:#343a40;--song-view-pattern-bg:#2b3035;--song-view-pattern-border:#495057;--song-view-pattern-ink:#fff;--song-view-pattern-divider:#dee2e640;--chord-popup-bg:#2b3035;--chord-popup-border:#495057;--chord-popup-shadow:0 1rem 3rem #0009;--chord-popup-diagram-bg:#212529;--chord-popup-diagram-surface:#2b3035;--chord-popup-diagram-border:#495057;--chord-popup-diagram-ink:#fff;--chord-popup-diagram-line:#dee2e680;--chord-popup-diagram-label:#adb5bd;--chord-popup-diagram-shadow:none}[data-ol-theme=light]{--preview-ol-border:#cfe2dd;--preview-ol-border-current:var(--preview-ol-border);--preview-ol-heading:#163b39;--preview-ol-muted:#68804b;--preview-ol-chip-bg:#115e5914;--preview-ol-chip-border:#115e5933;--preview-ol-token:#8c5a13;--preview-ol-accent-current:var(--accent);--preview-repeat-bg:#ffffff34;--preview-repeat-border:#dc2626;--preview-repeat-text:black;--song-view-chord:#ef4444;--song-view-muted:#6b7280;--song-view-pattern-card-bg:#ffffffd1;--song-view-pattern-bg:linear-gradient(180deg, #fffffffa 0%, #f8fafcf5 100%);--song-view-pattern-border:#0f172a14;--song-view-pattern-ink:#111827;--song-view-pattern-divider:#64748b47;--chord-popup-bg:linear-gradient(180deg, #fffffffa 0%, #f4f7f5fa 100%);--chord-popup-border:#115e5933;--chord-popup-shadow:0 22px 44px #1f2a372e;--chord-popup-diagram-bg:linear-gradient(180deg, #fffffffa 0%, #f7fafcfa 100%);--chord-popup-diagram-surface:#fff;--chord-popup-diagram-border:#115e5929;--chord-popup-diagram-ink:#102a43;--chord-popup-diagram-line:#1f2a3757;--chord-popup-diagram-label:#52606d;--chord-popup-diagram-shadow:inset 0 1px 0 #ffffffc7;--preview-ol-bg:transparent}.ol-lyric-panel .topbar-settings__open-lyric-controls,.ol-standalone-preview .topbar-settings__open-lyric-controls{gap:.5rem;display:grid}.ol-lyric-panel .topbar-settings__open-lyric-row,.ol-standalone-preview .topbar-settings__open-lyric-row{flex-wrap:wrap;align-items:center;gap:.45rem;display:flex}.ol-lyric-panel .topbar-settings__open-lyric-row--wrap,.ol-standalone-preview .topbar-settings__open-lyric-row--wrap{gap:.35rem}.ol-lyric-panel .topbar-settings__open-lyric-toggle-group,.ol-standalone-preview .topbar-settings__open-lyric-toggle-group{width:100%;max-width:100%}.ol-lyric-panel .topbar-settings__open-lyric-toggle-group>.topbar-settings__open-lyric-toggle-btn,.ol-standalone-preview .topbar-settings__open-lyric-toggle-group>.topbar-settings__open-lyric-toggle-btn{--bs-btn-color:var(--heading);--bs-btn-bg:transparent;--bs-btn-border-color:var(--preview-ol-border-current);--bs-btn-hover-color:var(--preview-ol-accent-current);--bs-btn-hover-bg:color-mix(in srgb, var(--preview-ol-accent-current) 10%, transparent);--bs-btn-hover-border-color:var(--preview-ol-accent-current);--bs-btn-active-color:var(--preview-ol-accent-current);--bs-btn-active-bg:color-mix(in srgb, var(--preview-ol-accent-current) 16%, transparent);--bs-btn-active-border-color:var(--preview-ol-accent-current);--bs-btn-focus-shadow-rgb:var(--focus-ring-rgb);white-space:nowrap;flex:1 1 0;min-width:0;font-size:.78rem;font-weight:600;line-height:1.15}.ol-lyric-panel .topbar-settings__open-lyric-toggle-group>.topbar-settings__open-lyric-toggle-btn[aria-pressed=true],.ol-standalone-preview .topbar-settings__open-lyric-toggle-group>.topbar-settings__open-lyric-toggle-btn[aria-pressed=true]{--bs-btn-color:var(--preview-ol-accent-current);--bs-btn-bg:color-mix(in srgb, var(--preview-ol-accent-current) 18%, transparent);--bs-btn-border-color:var(--preview-ol-accent-current);--bs-btn-hover-color:var(--preview-ol-accent-current);--bs-btn-hover-bg:color-mix(in srgb, var(--preview-ol-accent-current) 22%, transparent);--bs-btn-hover-border-color:var(--preview-ol-accent-current)}.ol-lyric-panel .topbar-settings__structure-label,.ol-standalone-preview .topbar-settings__structure-label{color:var(--muted);font-size:.78rem;font-weight:600}.ol-lyric-panel .topbar-settings__structure-key-control,.ol-standalone-preview .topbar-settings__structure-key-control{flex-wrap:wrap}.ol-lyric-panel [data-ol-ref=openLyricPreview]{height:auto;min-height:0;color:var(--ink);overscroll-behavior:contain;line-height:1.6;font-family:var(--ol-font-family,inherit);font-size:var(--ol-font-size,inherit);flex:auto;padding:1.25rem;overflow:auto}.ol-lyric-panel [data-ol-ref=openLyricPreview]>:first-child{margin-top:0}.ol-lyric-panel [data-ol-ref=openLyricPreview]>:last-child{margin-bottom:0}.ol-lyric-panel [data-ol-ref=openLyricPreview]>*{box-sizing:border-box;width:100%}.ol-lyric-panel [data-ol-ref=openLyricPreview] a{color:var(--accent)}.ol-lyric-panel [data-ol-ref=openLyricPreview] h1,.ol-lyric-panel [data-ol-ref=openLyricPreview] h2,.ol-lyric-panel [data-ol-ref=openLyricPreview] h3{color:var(--heading);margin-top:.25rem}.ol-lyric-panel [data-ol-ref=openLyricPreview] pre{background:var(--preview-code-bg);border:1px solid var(--preview-code-border);border-radius:.5rem;padding:.75rem;overflow:auto}.open-lyric-render-surface{height:auto;max-height:none;color:var(--ink);padding:1.25rem;line-height:1.6;overflow:visible}.open-lyric-render-surface>:first-child{margin-top:0}.open-lyric-render-surface>:last-child{margin-bottom:0}.open-lyric-render-surface a,:where(.ol-preview-root) a{color:var(--accent)}.open-lyric-render-surface h1,.open-lyric-render-surface h2,.open-lyric-render-surface h3{color:var(--heading);margin-top:.25rem}.open-lyric-render-surface pre{background:var(--preview-code-bg);border:1px solid var(--preview-code-border);border-radius:.5rem;padding:.75rem;overflow:auto}.ol-song-view{gap:1.15rem;width:100%;display:grid}.ol-song-view__header{gap:.85rem;padding-bottom:.25rem;display:grid}.ol-song-view__headline{gap:.2rem;display:grid}.ol-song-view__header-meta{grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));align-items:start;gap:.65rem 1.75rem;display:grid}.ol-song-view__header-group{align-content:start;gap:.6rem;min-width:0;display:grid}.ol-song-view__title{margin:0;line-height:1.15}.ol-song-view__subtitle{color:var(--song-view-muted);margin:0;font-size:.98em}.ol-song-view__meta-line{color:var(--heading);flex-wrap:wrap;align-items:center;gap:.45em;font-size:1em;font-weight:400;display:flex}.ol-song-view__meta-entry strong{font-weight:500}.ol-song-view__meta-chord{font-size:1em;line-height:inherit;vertical-align:baseline}.ol-song-view__meta-separator{color:var(--song-view-muted)}.ol-song-view__description,.ol-song-view__copyright{margin:0}.ol-song-view__description{color:var(--ink)}.ol-song-view__copyright{color:var(--song-view-muted);font-size:.88em}.ol-song-view__details{gap:.25rem;display:grid}.ol-song-view__detail{color:var(--heading);flex-wrap:wrap;align-items:baseline;gap:.4em;font-size:.92em;display:flex}.ol-song-view__detail-label{color:var(--song-view-muted);font-weight:500}.ol-song-view__extras{gap:.3rem;min-width:0;display:grid}.ol-song-view__extras-summary{color:var(--song-view-muted);cursor:pointer;user-select:none;border-radius:.4rem;align-items:center;gap:.35rem;padding:.1rem .2rem;font-size:.92em;font-weight:500;list-style:none;display:flex}.ol-song-view__extras-summary::-webkit-details-marker{display:none}.ol-song-view__extras-summary:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-song-view__extras-items{flex-wrap:wrap;align-items:center;gap:.15rem .4rem;min-width:0;display:inline-flex}.ol-song-view__extras-separator{opacity:.6}.ol-song-view__extras-count{font-variant-numeric:tabular-nums}.ol-song-view__extras-summary:after{content:\"\";opacity:.7;border-bottom:.1rem solid;border-right:.1rem solid;flex:none;width:.42rem;height:.42rem;transition:transform .18s,opacity .18s;transform:translateY(-.1em)rotate(45deg)}.ol-song-view__extras-summary:hover:after{opacity:1}.ol-song-view__extras:not([open])>.ol-song-view__extras-summary:after{transform:translateY(-.02em)rotate(-45deg)}.ol-song-view__extras-body{gap:.25rem;min-width:0;display:grid}.ol-song-view__attachments{gap:.2rem;font-size:.92em;display:grid}.ol-song-view__attachment-list{gap:.2rem;margin:0;padding-left:1.15rem;display:grid}.ol-song-view__attachment{color:var(--ink);word-break:break-word}.ol-song-view__pattern-grid{flex-wrap:wrap;gap:.25rem;display:flex}.ol-song-view__pattern-card{border:1px solid var(--preview-ol-border);background:var(--song-view-pattern-card-bg);border-radius:.72rem;scroll-margin-top:.85rem;transition:box-shadow .18s,border-color .18s;overflow:hidden}.ol-song-view__pattern-header{flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:.35rem .6rem;padding:.1rem;display:flex}.ol-song-view__pattern-heading{flex:auto;align-items:flex-start;gap:.12rem;min-width:0;display:flex}.ol-song-view__pattern-title{color:var(--song-view-muted);cursor:help;flex-wrap:wrap;align-items:baseline;gap:.28rem;margin:0;font-size:.72rem;display:inline-flex}.ol-song-view__pattern-index{letter-spacing:.04em;font-style:normal;font-weight:700}.ol-song-view__pattern-label{font-style:italic}summary.ol-song-view__pattern-header,summary.ol-song-view__section-line{cursor:pointer;user-select:none;flex-wrap:nowrap;align-items:center;padding-right:.45rem;list-style:none}summary.ol-song-view__pattern-header::-webkit-details-marker{display:none}summary.ol-song-view__section-line::-webkit-details-marker{display:none}summary.ol-song-view__pattern-header:focus-visible,summary.ol-song-view__section-line:focus-visible{box-shadow:inset 0 0 0 2px var(--accent-halo);outline:none}summary.ol-song-view__pattern-header .ol-song-view__pattern-title{cursor:inherit}summary.ol-song-view__pattern-header:after,summary.ol-song-view__section-line:after{content:\"\";border-right:.1rem solid var(--song-view-muted);border-bottom:.1rem solid var(--song-view-muted);opacity:.7;flex:none;width:.36rem;height:.36rem;transition:transform .18s,opacity .18s;transform:translateY(-.1em)rotate(45deg)}summary.ol-song-view__pattern-header:hover:after,summary.ol-song-view__section-line:hover:after{opacity:1}.ol-song-view__pattern-card:not([open])>summary.ol-song-view__pattern-header:after,.ol-song-view__section:not([open])>summary.ol-song-view__section-line:after{transform:translateY(-.02em)rotate(-45deg)}.ol-song-view__pattern-display{border:1px solid var(--song-view-pattern-border);background:var(--song-view-pattern-bg);padding:.05rem .02rem .28rem;overflow:auto hidden}.ol-song-view__pattern-row{grid-template-columns:repeat(var(--pattern-column-count), minmax(.89rem, 1fr));align-items:center;display:grid}.ol-song-view__pattern-row--guide{border-bottom:1px solid var(--song-view-pattern-border);margin-bottom:.1rem;padding-bottom:.12rem}.ol-song-view__pattern-guide-cell{letter-spacing:.08em;min-height:.92rem;color:var(--song-view-muted);justify-content:center;align-items:center;font-size:.64rem;font-weight:700;display:inline-flex}.ol-song-view__pattern-guide-cell--break{border-left:1px solid var(--song-view-pattern-divider)}.ol-song-view__pattern-cell{min-height:1.25rem;color:var(--song-view-pattern-ink);user-select:none;justify-content:center;align-items:center;font-size:.8rem;line-height:1;display:inline-flex;position:relative}.ol-song-view__pattern-cell-button{appearance:none;width:100%;color:inherit;font:inherit;cursor:pointer;background:0 0;border:none;padding:0}.ol-song-view__pattern-cell-button:hover{text-shadow:0 0 4px var(--accent)}.ol-song-view__pattern-cell-button:focus-visible{box-shadow:inset 0 0 0 2px var(--accent-halo);outline:none}.ol-song-view__pattern-cell--accent{color:var(--song-view-chord);font-size:.75rem;font-weight:700}.ol-song-view__pattern-cell--stroke{min-height:.6rem;font-size:1.1rem}.ol-song-view__pattern-cell--down,.ol-song-view__pattern-cell--up{color:var(--song-view-pattern-ink)}.ol-song-view__pattern-cell--rest{color:#0000}.ol-song-view__pattern-cell--break{border-left:1px solid var(--song-view-pattern-divider)}.ol-song-view__structures{flex-wrap:wrap;align-items:flex-start;gap:.65rem;display:flex}.ol-song-view__structure{border:1px solid var(--preview-ol-border-current);background:var(--surface-elevated,var(--surface));border-radius:.85rem;width:100%;overflow:clip}.ol-song-view__structure-actions{flex-wrap:wrap;flex:0 auto;justify-content:flex-end;align-items:center;gap:.35rem;min-width:0;max-width:100%;margin-left:auto;display:flex}.ol-song-view__structure-key-control{color:var(--song-view-muted);align-items:center;gap:.25rem;display:inline-flex}.ol-song-view__structure-key-step,.ol-song-view__structure-key-select{border:1px solid var(--preview-ol-border-current);background:var(--surface);color:var(--heading);font:inherit;font-weight:700}.ol-song-view__structure-key-step{cursor:pointer;border-radius:999px;justify-content:center;align-items:center;width:2rem;height:2rem;padding:0;display:inline-flex}.ol-song-view__structure-key-select{cursor:pointer;border-radius:999px;padding:0 .35rem;font-size:.88rem}.ol-song-view__structure-key-step:hover,.ol-song-view__structure-key-select:hover{border-color:var(--preview-ol-accent-current)}.ol-song-view__structure-key-step:focus-visible,.ol-song-view__structure-key-select:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-song-view__simplify-toggle{border:1px solid var(--preview-ol-border-current);background:var(--surface);min-height:1.85rem;color:var(--heading);font:inherit;cursor:pointer;border-radius:999px;align-items:center;gap:.35rem;padding:0 .6rem;font-size:.82rem;font-weight:600;display:inline-flex}.ol-song-view__simplify-toggle:hover{border-color:var(--preview-ol-accent-current)}.ol-song-view__simplify-toggle:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-song-view__simplify-toggle-indicator{border:1px solid var(--preview-ol-border-current);background:0 0;border-radius:.25rem;flex:none;justify-content:center;align-items:center;width:.9rem;height:.9rem;display:inline-flex}.ol-song-view__simplify-toggle[aria-pressed=true]{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current)}.ol-song-view__simplify-toggle[aria-pressed=true] .ol-song-view__simplify-toggle-indicator{border-color:var(--preview-ol-accent-current);background:color-mix(in srgb, var(--preview-ol-accent-current) 18%, transparent)}.ol-song-view__simplify-toggle[aria-pressed=true] .ol-song-view__simplify-toggle-indicator:before{content:\"✓\";color:var(--preview-ol-accent-current);font-size:.72rem;line-height:1}.ol-song-view__structure-body{border-top:1px solid var(--preview-ol-border-current);padding:.35rem .4rem .5rem}.ol-song-view__structure-meta,.ol-song-view__structure-overview{border-bottom:1px solid var(--preview-ol-border-current);margin-bottom:.45rem;padding-bottom:.45rem}.ol-song-view__structure-overview .ol-preview-structure-line,.ol-song-view__structure-overview .ol-preview-structure-link{gap:.35em}.ol-song-view__structure-overview .ol-preview-structure-step{padding:.02em .35em;font-size:.88em}.ol-song-view__sections{--ol-section-column:16rem;grid-template-columns:repeat(auto-fit, minmax(min(100%, var(--ol-section-column)), 1fr));align-items:stretch;gap:.9rem .4rem;margin-top:.5rem;display:grid}.ol-song-view__notes-divider{color:var(--song-view-muted);align-items:center;gap:.6em;margin-top:1.1rem;font-size:.8em;font-weight:600;display:flex}.ol-song-view__notes-divider:before,.ol-song-view__notes-divider:after{content:\"\";border-top:1px dashed var(--preview-ol-border-current);flex:1 1 0}.ol-song-view__notes-divider-label{white-space:nowrap;flex:none}.ol-song-view__notes{margin-top:.6rem}.ol-song-view__scores{grid-template-columns:none;margin-top:0;display:block}.ol-song-view__scores>*+*{margin-top:.4rem}details.ol-song-view__section{border:1px solid var(--preview-ol-border);background:var(--song-view-pattern-card-bg);box-shadow:none;border-radius:.72rem;padding:0;scroll-margin-top:.85rem}details.ol-song-view__section>.ol-song-view__section-line{border-radius:inherit;justify-content:space-between;padding:.3rem .75rem .3rem .6rem}details.ol-song-view__section .ol-song-view__section-title{margin-bottom:0;text-decoration-line:none}details.ol-song-view__section>.ol-song-view__section-body{padding:.35rem .6rem .6rem}.ol-song-view__section,.ol-song-view__info-card{min-width:0;box-shadow:1px 1px 2px color-mix(in srgb, var(--preview-ol-border-current) 20%, transparent);border-radius:.85rem;padding:.35rem}.ol-song-view__info-card{box-sizing:border-box;text-align:center;flex-direction:column;justify-content:safe center;align-items:center;gap:.85rem;height:100%;display:flex}.ol-song-view__info-card .ol-song-view__header,.ol-song-view__info-card .ol-song-view__headline,.ol-song-view__info-card .ol-song-view__header-meta,.ol-song-view__info-card .ol-song-view__header-group,.ol-song-view__info-card .ol-song-view__extras,.ol-song-view__info-card .ol-song-view__extras-body,.ol-song-view__info-card .ol-song-view__attachments{justify-items:center;width:100%}.ol-song-view__info-card .ol-song-view__header{padding-bottom:0}.ol-song-view__info-card .ol-song-view__meta-line,.ol-song-view__info-card .ol-song-view__detail,.ol-song-view__info-card .ol-song-view__pattern-grid{justify-content:center}.ol-song-view__info-card .ol-song-view__copyright,.ol-song-view__info-card .ol-song-view__meta-line{color:var(--song-view-muted);font-size:.98em;font-weight:400}.ol-song-view__info-card .ol-song-view__attachment-list{padding-left:0;list-style-position:inside}.ol-song-view__info-card .ol-song-view__structure-meta{border-bottom:0;margin-bottom:0;padding-bottom:0}.ol-song-view__section--missing{gap:.55rem}.ol-song-view__section{position:relative}.ol-song-view__section-index{background:color-mix(in srgb, var(--preview-ol-border-current) 5%, transparent);min-width:1.5em;color:var(--song-view-muted);font-variant-numeric:tabular-nums;text-align:center;user-select:none;border-radius:0 0 .75em;padding:0 .35em;font-size:.58em;line-height:1.6;position:absolute;bottom:0;right:0}.ol-song-view__section-line{flex-wrap:wrap;align-items:baseline;gap:.35rem;display:flex}.ol-song-view__section-title{text-decoration-line:underline;text-decoration-color:var(--preview-ol-border-current);text-underline-offset:.22em;margin:0 0 .95em;font-size:.8em;font-weight:500;text-decoration-thickness:.06em}.ol-lyric-panel [data-ol-ref=openLyricPreview] .ol-song-view__section-title,.open-lyric-render-surface .ol-song-view__section-title{margin-top:0}.ol-song-view__section-body{min-width:0}.ol-song-view__section-inline-body{flex:16rem;min-width:0}.ol-song-view__section-inline-body .ol-preview-line{margin-left:0}.ol-song-view .ol-preview-lines{font-variant-ligatures:none;tab-size:4}.ol-song-view__section-inline-body--text .ol-preview-lines{display:block}.ol-song-view__repeat{margin-left:0}.ol-song-view__missing-note,.ol-song-view__empty{border:1px dashed var(--preview-ol-border);color:var(--preview-ol-muted);border-radius:.9rem;padding:1rem 1.1rem}.ol-preview-fence{border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);border-radius:.9rem;margin:1.1rem 0;scroll-margin-top:.85rem;transition:box-shadow .18s,border-color .18s;overflow:hidden;box-shadow:0 10px 24px #10192314}.ol-preview-fence--jump-target{box-shadow:0 0 0 3px var(--accent-halo), 0 10px 24px #1019231f}.ol-preview-fence__summary{cursor:pointer;user-select:none;background:#ffffff24;align-items:center;gap:.7rem;padding:.1rem 1rem;list-style:none;display:flex}.ol-preview-fence__summary::-webkit-details-marker{display:none}.ol-preview-fence__summary:before{content:\"\";width:.6rem;height:.6rem;color:var(--preview-ol-heading);opacity:.7;border-bottom:.12rem solid;border-right:.12rem solid;flex:none;transition:transform .18s,opacity .18s;transform:translateY(-.08rem)rotate(45deg)}.ol-preview-fence:not([open]) .ol-preview-fence__summary:before{transform:translateY(-.02rem)rotate(-45deg)}.ol-preview-fence[open] .ol-preview-fence__summary{border-bottom:1px solid var(--preview-ol-border-current)}.ol-preview-fence__summary:hover:before,.ol-preview-fence__summary:focus-visible:before{opacity:1}.ol-preview-fence__summary:focus-visible{box-shadow:inset 0 0 0 2px var(--accent-halo);outline:none}.ol-preview-fence__title{color:var(--preview-ol-heading);font-size:1.05em}.ol-preview-fence__body{padding:.5rem .5rem .7rem}.ol-preview-fence__edit{appearance:none;width:1.7rem;height:1.7rem;color:var(--preview-ol-heading);cursor:pointer;opacity:.55;background:0 0;border:1px solid #0000;border-radius:.5rem;flex:none;justify-content:center;align-items:center;margin-left:auto;padding:0;transition:opacity .16s,background-color .16s,border-color .16s,color .16s;display:none}.ol-preview-fence__edit svg{width:.95rem;height:.95rem}[data-ol-section-editing=enabled] .ol-preview-fence__edit{display:inline-flex}.open-lyric-render-surface .ol-preview-fence__edit{display:none!important}.ol-preview-fence__summary:hover .ol-preview-fence__edit,.ol-preview-fence__edit:hover,.ol-preview-fence__edit:focus-visible,.ol-preview-fence[data-ol-section-editor-open=true] .ol-preview-fence__edit{opacity:1}.ol-preview-fence__edit:hover,.ol-preview-fence[data-ol-section-editor-open=true] .ol-preview-fence__edit{border-color:var(--preview-ol-border-current);background:var(--preview-ol-bg);color:var(--preview-ol-accent-current)}.ol-preview-fence__edit:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-fence__rename{appearance:none;width:1.5rem;height:1.5rem;color:var(--preview-ol-heading);cursor:pointer;opacity:.45;background:0 0;border:1px solid #0000;border-radius:.5rem;flex:none;justify-content:center;align-items:center;padding:0;transition:opacity .16s,background-color .16s,border-color .16s,color .16s;display:none}.ol-preview-fence__rename svg{width:.85rem;height:.85rem}[data-ol-section-editing=enabled] .ol-preview-fence__rename{display:inline-flex}.open-lyric-render-surface .ol-preview-fence__rename{display:none!important}.ol-preview-fence__summary:hover .ol-preview-fence__rename,.ol-preview-fence__rename:hover,.ol-preview-fence__rename:focus-visible,.ol-preview-fence[data-ol-section-rename-open=true] .ol-preview-fence__rename{opacity:1}.ol-preview-fence__rename:hover,.ol-preview-fence[data-ol-section-rename-open=true] .ol-preview-fence__rename{border-color:var(--preview-ol-border-current);background:var(--preview-ol-bg);color:var(--preview-ol-accent-current)}.ol-preview-fence__rename:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-fence__delete{appearance:none;width:1.7rem;height:1.7rem;color:var(--preview-ol-heading);cursor:pointer;opacity:.45;background:0 0;border:1px solid #0000;border-radius:.5rem;flex:none;justify-content:center;align-items:center;padding:0;transition:opacity .16s,background-color .16s,border-color .16s,color .16s;display:none}.ol-preview-fence__delete svg{width:.9rem;height:.9rem}[data-ol-section-editing=enabled] .ol-preview-fence__delete{display:inline-flex}.open-lyric-render-surface .ol-preview-fence__delete{display:none!important}.ol-preview-fence__summary:hover .ol-preview-fence__delete,.ol-preview-fence__delete:hover,.ol-preview-fence__delete:focus-visible,.ol-preview-fence__delete[aria-expanded=true]{opacity:1}.ol-preview-fence__delete:hover,.ol-preview-fence__delete[aria-expanded=true]{background:var(--preview-ol-bg);color:#e05260;border-color:#e05260}.ol-preview-fence__delete:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-delete-section-popup{gap:.45rem;width:min(20rem,100vw - 1.5rem);padding:.75rem}.ol-preview-delete-section__question{color:var(--heading);margin:0;font-weight:600}.ol-preview-delete-section__detail{color:var(--song-view-muted);margin:0;font-size:.85em}.ol-preview-delete-section__actions{justify-content:flex-end;gap:.4rem;margin-top:.15rem;display:flex}.ol-preview-delete-section__confirm,.ol-preview-delete-section__cancel{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);color:inherit;font:inherit;cursor:pointer;border-radius:999px;padding:.4rem .9rem;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s}.ol-preview-delete-section__confirm{color:#e05260;border-color:#e05260;font-weight:600}.ol-preview-delete-section__confirm:hover,.ol-preview-delete-section__confirm:focus-visible,.ol-preview-delete-section__cancel:hover,.ol-preview-delete-section__cancel:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-delete-section__cancel:hover,.ol-preview-delete-section__cancel:focus-visible{border-color:var(--preview-ol-accent-current)}.ol-preview-delete-section__confirm:active,.ol-preview-delete-section__cancel:active{transform:scale(.98)}.ol-preview-fence__rename-editor{gap:.6rem;padding:.65rem .7rem .2rem;display:grid}.ol-preview-section-name{flex-wrap:wrap;align-items:flex-end;gap:.5rem .7rem;display:flex}.ol-preview-section-name__field{gap:.2rem;min-width:0;display:grid}.ol-preview-section-name__field--index{max-width:6rem}.ol-preview-section-name__field[hidden]{display:none}.ol-preview-section-name__field-label{color:var(--preview-ol-muted);text-transform:uppercase;letter-spacing:.04em;font-size:.78em}.ol-preview-section-name__type,.ol-preview-section-name__index{box-sizing:border-box;border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);width:100%;min-height:2.1rem;color:inherit;font:inherit;border-radius:.55rem;padding:.3rem .5rem;font-size:.95em}.ol-preview-section-name__type option{background:var(--surface);color:var(--heading)}.ol-preview-section-name__type:focus-visible,.ol-preview-section-name__index:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-section-name__status{color:var(--preview-ol-muted);flex:100%;margin:0;font-size:.82em}.ol-preview-add-section{justify-content:flex-start;margin:.45rem 0 .15rem;display:none}[data-ol-section-editing=enabled] .ol-preview-add-section{display:flex}.open-lyric-render-surface .ol-preview-add-section{display:none!important}.ol-preview-add-section__trigger{appearance:none;border:1px dashed var(--preview-ol-chip-border);background:var(--surface);min-height:2rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;justify-content:center;align-items:center;gap:.45rem;padding:.35rem .9rem;font-weight:600;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s;display:inline-flex}.ol-preview-add-section__trigger:before{content:\"+\";font-size:1rem;line-height:1}.ol-preview-add-section__trigger:hover,.ol-preview-add-section__trigger:focus-visible,.ol-preview-add-section__trigger[aria-expanded=true]{border-style:solid;border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-add-section__trigger:active{transform:scale(.98)}.ol-preview-start{border:1px dashed var(--preview-ol-chip-border);background:var(--surface);border-radius:.9rem;flex-direction:column;align-items:flex-start;gap:.55rem;margin:.75rem 0;padding:1.1rem 1.2rem;display:none}[data-ol-section-editing=enabled] .ol-preview-start{display:flex}.open-lyric-render-surface .ol-preview-start{display:none!important}.ol-preview-start__title{color:var(--preview-ol-heading);margin:0;font-size:1.05em;font-weight:700}.ol-preview-start__hint{color:var(--preview-ol-muted);margin:0;font-size:.9em}.ol-preview-start__trigger{appearance:none;border:1px solid var(--preview-ol-accent-current);background:var(--preview-ol-accent-current);min-height:2.25rem;color:var(--surface);font:inherit;cursor:pointer;border-radius:999px;justify-content:center;align-items:center;gap:.45rem;padding:.4rem 1rem;font-weight:600;transition:box-shadow .16s,transform .16s;display:inline-flex}.ol-preview-start__trigger:before{content:\"+\";font-size:1rem;line-height:1}.ol-preview-start__trigger:hover,.ol-preview-start__trigger:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-start__trigger:active{transform:scale(.98)}.ol-preview-add-section-popup{width:min(20rem,100vw - 1.5rem);padding:.7rem}.ol-preview-add-section__form{gap:.55rem;display:grid}.ol-preview-add-section__hint{color:var(--song-view-muted);margin:0;font-size:.82em}.ol-preview-add-section__actions{justify-content:flex-end;display:flex}.ol-preview-add-section__submit{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;padding:.5rem .9rem;font-weight:600;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s}.ol-preview-add-section__submit:hover,.ol-preview-add-section__submit:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-add-section__submit:active{transform:scale(.98)}.ol-preview-add-section__submit:disabled,.ol-preview-fence__editor-button--save:disabled{opacity:.58;cursor:not-allowed;box-shadow:none}.ol-preview-fence__editor{gap:.5rem;padding:.6rem .7rem .75rem;display:grid}.ol-preview-fence__editor-field{gap:.3rem;display:grid}.ol-preview-fence__editor-input{border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);width:100%;min-height:4.5rem;color:inherit;font:inherit;resize:vertical;white-space:pre;overflow-wrap:normal;border-radius:.6rem;padding:.55rem .65rem;line-height:1.5;overflow-x:auto}.ol-preview-fence__editor-input:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-fence__editor-hint{color:var(--preview-ol-muted);margin:0;font-size:.82em}.ol-preview-fence__editor-actions{flex-wrap:wrap;gap:.4rem;display:flex}.ol-preview-fence__editor-button{appearance:none;border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);color:inherit;font:inherit;cursor:pointer;border-radius:.55rem;padding:.35rem .85rem;font-size:.9em}.ol-preview-fence__editor-button--save{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);font-weight:600}.ol-preview-fence__editor-button:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-chord-tools{gap:.45rem;display:grid}.ol-preview-chord-tools__toggle{appearance:none;border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);min-height:2.25rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;justify-self:start;align-items:center;gap:.35rem;padding:.3rem .8rem;font-size:.9em;font-weight:600;display:inline-flex}.ol-preview-chord-tools__toggle[aria-expanded=true]{border-color:var(--preview-ol-accent-current)}.ol-preview-chord-tools__toggle:focus-visible,.ol-preview-chord-picker__chip:focus-visible,.ol-preview-chord-picker__insert:focus-visible,.ol-preview-chord-picker__bass-select:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-chord-picker{border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);border-radius:.6rem;gap:.6rem;padding:.6rem .65rem;display:grid}.ol-preview-chord-picker[hidden]{display:none!important}.ol-preview-chord-picker__group,.ol-preview-chord-picker__builder{gap:.35rem;display:grid}.ol-preview-chord-picker__heading{color:var(--preview-ol-muted);letter-spacing:.02em;text-transform:uppercase;margin:0;font-size:.78em;font-weight:600}.ol-preview-chord-picker__options{flex-wrap:wrap;gap:.3rem;display:flex}.ol-preview-chord-picker__chip{appearance:none;border:1px solid var(--preview-ol-border-current);background:var(--surface);min-width:2.5rem;min-height:2.25rem;color:inherit;font:inherit;cursor:pointer;border-radius:.5rem;padding:.25rem .55rem;font-size:.9em}.ol-preview-chord-picker__chip--chord{color:var(--preview-ol-accent-current);font-weight:600}.ol-preview-chord-picker__chip:hover{border-color:var(--preview-ol-accent-current)}.ol-preview-chord-picker__chip[aria-pressed=true]{border-color:var(--preview-ol-accent-current);background:color-mix(in srgb, var(--preview-ol-accent-current) 18%, var(--surface));color:var(--preview-ol-accent-current);font-weight:600}.ol-preview-chord-picker__builder-footer{flex-wrap:wrap;align-items:center;gap:.5rem;display:flex}.ol-preview-chord-picker__bass{align-items:center;gap:.35rem;font-size:.88em;display:inline-flex}.ol-preview-chord-picker__bass-select{border:1px solid var(--preview-ol-border-current);background:var(--surface);min-height:2.25rem;color:inherit;font:inherit;border-radius:.5rem;padding:.2rem .4rem}.ol-preview-chord-picker__insert{appearance:none;border:1px solid var(--preview-ol-accent-current);background:var(--surface);min-height:2.25rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:.55rem;padding:.3rem .9rem;font-size:.9em;font-weight:600}.ol-preview-chord-picker__insert:disabled{border-color:var(--preview-ol-border-current);color:var(--preview-ol-muted);cursor:not-allowed}.ol-preview-chord-picker__status{color:var(--preview-ol-muted);margin:0;font-size:.82em}.ol-preview-config__text-value{align-items:baseline;gap:.3rem;max-width:100%;display:inline-flex}.ol-preview-config__text-display{border-radius:.35rem}.ol-preview-config__text-display[hidden]{display:none!important}[data-ol-section-editing=enabled] .ol-preview-config__text-display{cursor:text;transition:background-color .16s}[data-ol-section-editing=enabled] .ol-preview-config__text-display:hover{background:var(--preview-ol-bg)}[data-ol-section-editing=enabled] .ol-preview-config__text-display--empty:after{content:attr(data-config-empty-label);color:var(--preview-ol-muted);font-style:italic}.ol-preview-config__text-edit{appearance:none;width:1.4rem;height:1.4rem;color:var(--preview-ol-heading);cursor:pointer;opacity:.45;background:0 0;border:1px solid #0000;border-radius:.4rem;flex:none;justify-content:center;align-items:center;padding:0;transition:opacity .16s,background-color .16s,border-color .16s,color .16s;display:none}.ol-preview-config__text-edit svg{width:.75rem;height:.75rem}[data-ol-section-editing=enabled] .ol-preview-config__text-edit{display:inline-flex}.ol-preview-config__text-edit[hidden],.open-lyric-render-surface .ol-preview-config__text-edit{display:none!important}.ol-preview-config__entry:hover .ol-preview-config__text-edit,.ol-preview-config__text-edit:hover,.ol-preview-config__text-edit:focus-visible{opacity:1}.ol-preview-config__text-edit:hover{border-color:var(--preview-ol-border-current);background:var(--preview-ol-bg);color:var(--preview-ol-accent-current)}.ol-preview-config__text-edit:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__text-editor{flex-wrap:wrap;align-items:center;gap:.35rem;width:100%;display:inline-flex}.ol-preview-config__text-editor-input{border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);min-width:0;color:inherit;font:inherit;border-radius:.45rem;flex:12rem;padding:.25rem .45rem}.ol-preview-config__text-editor-input:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__text-editor-actions{flex:none;gap:.3rem;display:inline-flex}.ol-preview-config__text-editor-button{appearance:none;border:1px solid var(--preview-ol-border-current);background:var(--preview-ol-bg);color:inherit;font:inherit;cursor:pointer;border-radius:.45rem;padding:.22rem .6rem;font-size:.85em}.ol-preview-config__text-editor-button--save{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);font-weight:600}.ol-preview-config__text-editor-button:focus-visible{box-shadow:0 0 0 3px var(--accent-halo);outline:none}@media print{.ol-preview-fence__edit,.ol-preview-fence__editor,.ol-preview-config__text-edit,.ol-preview-config__text-editor{display:none!important}}.ol-preview-lines{gap:.45rem;display:grid}.ol-preview-line{white-space:pre-wrap;word-break:break-word;margin-left:1rem;margin-right:1rem}.ol-preview-line--comment{color:var(--preview-ol-muted);opacity:.85;font-style:italic}.ol-song-view .ol-preview-line--comment{color:var(--song-view-muted)}.ol-score{grid-template-columns:minmax(0,60em);margin:0 1rem;display:grid}@media print{.ol-score{display:block}}.ol-song-view .ol-score{margin:0}.ol-score .ol-score__source{color:inherit;white-space:pre;background:0 0;border:0;margin:0;padding:0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.82em;line-height:1.6;overflow-x:auto}.ol-score__staves svg{break-inside:avoid;width:100%;height:auto;display:block;overflow:visible}.ol-score__chord{fill:var(--ol-score-chord-color,var(--accent))}.ol-score__problem{color:var(--preview-ol-muted);margin:0 0 .5em;font-size:.85em;font-style:italic}.ol-song-view__section-tile[style*=height]>.ol-song-view__section[data-ol-header=Score]{flex-direction:column;display:flex}.ol-song-view__section-tile[style*=height]>.ol-song-view__section[data-ol-header=Score] .ol-song-view__section-body,.ol-song-view__section-tile[style*=height]>.ol-song-view__section[data-ol-header=Score] .ol-score,.ol-song-view__section-tile[style*=height]>.ol-song-view__section[data-ol-header=Score] .ol-score__staves{justify-content:inherit;flex-direction:column;flex:1 1 0;min-height:0;display:flex}.ol-song-view__section-tile[style*=height]>.ol-song-view__section[data-ol-header=Score] .ol-score{--ol-score-page-systems:all}.ol-song-view__section-tile[style*=height]>.ol-song-view__section[data-ol-header=Score] .ol-score__staves{width:100%;margin-inline:auto}.ol-song-view__section-tile[style*=height]>.ol-song-view__section[data-ol-header=Score] .ol-score__staves svg{min-height:0}.ol-preview-line--chorded{white-space:normal;word-break:normal}.ol-preview-line__content--chorded{white-space:normal;min-width:0;display:block}.ol-preview-line__content--progression{vertical-align:top;max-width:100%;display:inline-block}.ol-preview-lyric-segment{vertical-align:top;grid-template-rows:auto auto;max-width:100%;display:inline-grid}.ol-preview-line--measuring-intrinsic .ol-preview-line__content--chorded{width:max-content;max-width:none}.ol-preview-line--measuring-intrinsic .ol-preview-lyric-segment{max-width:none}.ol-preview-line--measuring-intrinsic .ol-preview-lyric-segment__chord,.ol-preview-line--measuring-intrinsic .ol-preview-lyric-segment__text{white-space:pre}.ol-preview-chord{appearance:none;color:var(--accent);cursor:pointer;font-size:.7em;line-height:inherit;white-space:nowrap;background:0 0;border:0;border-radius:.3rem;margin:0;padding:0;transition:background .16s,box-shadow .16s,color .16s}.ol-preview-chord--with-brackets{align-items:baseline;gap:0;display:inline-flex}.ol-preview-chord--hidden{display:none}.ol-preview-chord__bracket{color:#0000;user-select:none}.ol-preview-chord:hover,.ol-preview-chord:focus-visible{background:var(--preview-ol-chip-bg);box-shadow:0 0 0 1px var(--preview-ol-chip-border);color:var(--preview-ol-accent-current);outline:none}.ol-chord-popup{--ol-chord-popup-pointer-x:50%;--ol-chord-popup-main-diagram-width:124px;--ol-chord-popup-variant-scale:.3;z-index:50;border:1px solid var(--chord-popup-border);background:var(--chord-popup-bg);width:min(136.5px,100vw - 24px);box-shadow:var(--chord-popup-shadow);color:var(--ink);pointer-events:none;opacity:0;border-radius:1rem;padding:.3rem;transition:opacity .12s,transform .12s;position:fixed;top:0;left:0;transform:translateY(6px)scale(.98)}.ol-chord-popup[data-content-type=pattern]{width:min(22rem,100vw - 24px)}.ol-chord-popup.is-visible{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-chord-popup:after{content:\"\";left:var(--ol-chord-popup-pointer-x);border:1px solid var(--chord-popup-border);background:var(--surface);width:12px;height:12px;position:absolute;transform:translate(-50%)rotate(45deg)}.ol-chord-popup[data-placement=bottom]:after{border-bottom:0;border-right:0;top:-7px}.ol-chord-popup[data-placement=top]:after{border-top:0;border-left:0;bottom:-7px}.ol-chord-popup__name,.ol-chord-popup__description,.ol-chord-popup__variants-count,.ol-chord-popup__variants-heading,.ol-chord-popup__variant-label,.ol-chord-popup__status{margin:0}.ol-chord-popup__header{flex-wrap:wrap;align-items:baseline;gap:.18rem;line-height:1.15;display:flex}.ol-chord-popup__actions:not([hidden]){align-self:center;align-items:center;gap:.2rem;margin-left:auto;display:inline-flex}.ol-chord-popup:has(>.ol-chord-popup__panel:not([hidden]))>:is(.ol-chord-popup__diagram,.ol-chord-popup__variants,.ol-chord-popup__status){display:none}.ol-chord-popup__name{letter-spacing:.01em;font-size:.72rem;font-weight:500}.ol-chord-popup__description{color:var(--song-view-muted);font-size:.68rem;line-height:1.2}.ol-chord-popup__description:before{content:\":\";color:var(--song-view-muted);margin-right:.18rem}.ol-chord-popup__diagram{border:1px solid var(--chord-popup-diagram-border);background:var(--chord-popup-diagram-bg);min-height:8.5rem;box-shadow:var(--chord-popup-diagram-shadow);border-radius:.95rem;justify-items:center;margin-top:.38rem;display:grid;overflow:hidden}.ol-chord-popup[data-content-type=pattern] .ol-chord-popup__diagram{justify-items:stretch;min-height:0;padding:.45rem;overflow:visible}.ol-chord-popup__diagram>svg{width:100%;max-width:var(--ol-chord-popup-main-diagram-width);user-select:none;cursor:pointer;height:auto;display:block}.ol-chord-popup__variants{border-top:1px solid var(--line);padding-top:.1rem}.ol-chord-popup__variants-header{justify-content:space-between;align-items:baseline;gap:.5rem;font-size:.4rem;display:flex}.ol-chord-popup__variants-heading{color:var(--song-view-muted);letter-spacing:.12em;text-transform:uppercase}.ol-chord-popup__variants-count{color:var(--song-view-muted);line-height:1.2}.ol-chord-popup__variants-carousel{grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.45rem;margin-top:.3rem;display:grid}.ol-chord-popup__variants-nav{border:1px solid var(--line);background:var(--surface);width:1.85rem;height:1.85rem;color:var(--heading);cursor:pointer;border-radius:999px;justify-content:center;align-items:center;padding:0;transition:border-color .12s,color .12s,box-shadow .12s,transform .12s;display:inline-flex}.ol-chord-popup__variants-nav:hover,.ol-chord-popup__variants-nav:focus-visible{border-color:var(--accent);color:var(--accent);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-chord-popup__variants-nav:active{transform:scale(.96)}.ol-chord-popup__variants-nav:disabled{opacity:.42;cursor:default;box-shadow:none;color:var(--song-view-muted)}.ol-chord-popup__variants-viewport{min-width:0;overflow:hidden}.ol-chord-popup__variants-track{will-change:transform;transition:transform .18s;display:flex}.ol-chord-popup__variant{appearance:none;border:1px solid var(--line);background:var(--surface);width:100%;min-width:0;color:inherit;cursor:pointer;font:inherit;text-align:inherit;border-radius:.8rem;flex:0 0 100%;justify-items:center;gap:.22rem;margin:0;padding:.28rem .2rem .3rem;transition:border-color .12s,box-shadow .12s,transform .12s,background-color .12s;display:grid}.ol-chord-popup__variant:hover,.ol-chord-popup__variant:focus-visible{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-chord-popup__variant:active{transform:scale(.98)}:root{--monaco-popup-viewport-width:100vw;--monaco-popup-viewport-height:100dvh;--monaco-popup-viewport-margin:12px}body>.overflowingContentWidgets,body>.overflowingOverlayWidgets,.context-view.monaco-component,.context-view.monaco-menu-container{z-index:25}.context-view.monaco-component .action-widget{min-width:min(26rem,100vw - 1.5rem);max-width:min(44rem,100vw - 1.5rem)}.context-view.monaco-component .action-widget .monaco-list .monaco-list-row.action{gap:.5rem}.context-view.monaco-component .action-widget .monaco-list-row.action .title{text-overflow:clip;flex:0 auto;min-width:0;overflow:visible}.context-view.monaco-component .action-widget .monaco-list-row.action .description{flex:none}@media (width<=992px){:root{--monaco-mobile-popup-max-width:calc(var(--monaco-popup-viewport-width) - (var(--monaco-popup-viewport-margin) * 2));--monaco-mobile-popup-max-height:calc(var(--monaco-popup-viewport-height) - (var(--monaco-popup-viewport-margin) * 2))}body>.overflowingContentWidgets,body>.overflowingOverlayWidgets,.context-view.monaco-component,.context-view.monaco-menu-container,.monaco-submenu.context-view{max-width:var(--monaco-mobile-popup-max-width);max-height:var(--monaco-mobile-popup-max-height)}.context-view.monaco-menu-container,.context-view.monaco-menu-container .monaco-menu,.monaco-submenu.context-view,.monaco-submenu.context-view .monaco-menu{box-sizing:border-box;width:min(26rem, var(--monaco-mobile-popup-max-width));max-width:var(--monaco-mobile-popup-max-width);max-height:calc(var(--monaco-mobile-popup-max-height) - 8px);overscroll-behavior:contain;overflow-y:auto}.context-view.monaco-menu-container .monaco-action-bar.vertical,.monaco-submenu.context-view .monaco-action-bar.vertical{box-sizing:border-box;max-height:calc(var(--monaco-mobile-popup-max-height) - 8px);overscroll-behavior:contain;overflow-y:auto}.context-view.monaco-menu-container .monaco-action-bar.vertical .actions-container,.monaco-submenu.context-view .monaco-action-bar.vertical .actions-container,.context-view.monaco-menu-container .monaco-action-bar.vertical .action-item,.monaco-submenu.context-view .monaco-action-bar.vertical .action-item,.context-view.monaco-menu-container .monaco-action-bar.vertical .action-menu-item,.monaco-submenu.context-view .monaco-action-bar.vertical .action-menu-item{min-width:0}.context-view.monaco-menu-container .monaco-action-bar.vertical .actions-container,.monaco-submenu.context-view .monaco-action-bar.vertical .actions-container{max-height:calc(var(--monaco-mobile-popup-max-height) - 8px);overscroll-behavior:contain;overflow-y:auto}.context-view.monaco-menu-container .monaco-action-bar.vertical .action-menu-item,.monaco-submenu.context-view .monaco-action-bar.vertical .action-menu-item{align-items:flex-start;height:auto;min-height:2.5rem}.context-view.monaco-menu-container .monaco-action-bar.vertical .action-label:not(.separator),.monaco-submenu.context-view .monaco-action-bar.vertical .action-label:not(.separator),.context-view.monaco-menu-container .monaco-action-bar.vertical .keybinding,.monaco-submenu.context-view .monaco-action-bar.vertical .keybinding{box-sizing:border-box;white-space:normal;overflow-wrap:anywhere;word-break:break-word;min-width:0;max-width:100%;max-height:none;padding-top:.55rem;padding-bottom:.55rem}.context-view.monaco-menu-container .monaco-action-bar.vertical .action-label:not(.separator),.monaco-submenu.context-view .monaco-action-bar.vertical .action-label:not(.separator){flex:1 1 0}.context-view.monaco-menu-container .monaco-action-bar.vertical .keybinding,.monaco-submenu.context-view .monaco-action-bar.vertical .keybinding{text-align:right;flex:0 8.5rem;justify-content:flex-end;align-self:stretch;align-items:center;display:flex}.context-view.monaco-menu-container .monaco-action-bar.vertical .submenu-indicator,.monaco-submenu.context-view .monaco-action-bar.vertical .submenu-indicator{flex:none;align-self:stretch;align-items:center;padding:0 1rem 0 .5rem;display:flex}.context-view.monaco-menu-container .monaco-action-bar.vertical .submenu-indicator.codicon:before,.monaco-submenu.context-view .monaco-action-bar.vertical .submenu-indicator.codicon:before{margin-right:0}.context-view.monaco-menu-container .monaco-action-bar.vertical .menu-item-check{align-self:stretch}body>.overflowingContentWidgets .suggest-widget,body>.overflowingOverlayWidgets .suggest-widget,body>.overflowingContentWidgets .suggest-details,body>.overflowingOverlayWidgets .suggest-details,body>.overflowingContentWidgets .monaco-hover,body>.overflowingOverlayWidgets .monaco-hover,body>.overflowingContentWidgets .parameter-hints-widget,body>.overflowingOverlayWidgets .parameter-hints-widget,.context-view.monaco-component .action-widget,.monaco-editor .find-widget,.monaco-editor .marker-widget{box-sizing:border-box;max-width:var(--monaco-mobile-popup-max-width)!important;max-height:var(--monaco-mobile-popup-max-height)!important}body>.overflowingContentWidgets .suggest-widget>.tree,body>.overflowingOverlayWidgets .suggest-widget>.tree,body>.overflowingContentWidgets .suggest-details>.monaco-scrollable-element,body>.overflowingOverlayWidgets .suggest-details>.monaco-scrollable-element,body>.overflowingContentWidgets .monaco-hover .monaco-scrollable-element,body>.overflowingOverlayWidgets .monaco-hover .monaco-scrollable-element,.context-view.monaco-component .action-widget .monaco-list{max-height:calc(var(--monaco-mobile-popup-max-height) - 2px)!important}body>.overflowingContentWidgets .suggest-details,body>.overflowingOverlayWidgets .suggest-details,body>.overflowingContentWidgets .monaco-hover .hover-contents,body>.overflowingOverlayWidgets .monaco-hover .hover-contents,body>.overflowingContentWidgets .parameter-hints-widget .body,body>.overflowingOverlayWidgets .parameter-hints-widget .body,.context-view.monaco-component .action-widget .title,.monaco-editor .marker-widget .descriptioncontainer{overflow-wrap:anywhere;word-break:break-word}body>.overflowingContentWidgets .monaco-hover .hover-row.status-bar,body>.overflowingOverlayWidgets .monaco-hover .hover-row.status-bar,.monaco-editor .monaco-hover .hover-row.status-bar{flex-wrap:wrap}body>.overflowingContentWidgets .monaco-hover .hover-row.status-bar .info,body>.overflowingOverlayWidgets .monaco-hover .hover-row.status-bar .info,.monaco-editor .monaco-hover .hover-row.status-bar .info{flex:auto;min-width:0}body>.overflowingContentWidgets .monaco-hover .hover-row.status-bar .actions,body>.overflowingOverlayWidgets .monaco-hover .hover-row.status-bar .actions,.monaco-editor .monaco-hover .hover-row.status-bar .actions{flex-wrap:wrap;flex:100%;gap:.35rem .75rem;width:auto;min-width:0;padding-top:.35rem;padding-bottom:.45rem}body>.overflowingContentWidgets .monaco-hover .hover-row.status-bar .actions .action-container,body>.overflowingOverlayWidgets .monaco-hover .hover-row.status-bar .actions .action-container,.monaco-editor .monaco-hover .hover-row.status-bar .actions .action-container{text-wrap:wrap;text-overflow:clip;min-width:0;max-width:100%;margin-right:0;overflow:visible}body>.overflowingContentWidgets .monaco-hover .hover-row.status-bar .actions .action-container a,body>.overflowingOverlayWidgets .monaco-hover .hover-row.status-bar .actions .action-container a,.monaco-editor .monaco-hover .hover-row.status-bar .actions .action-container a{white-space:normal;overflow-wrap:anywhere}.context-view.monaco-component .action-widget{min-width:min(26rem, var(--monaco-mobile-popup-max-width))}.context-view.monaco-component .action-widget .monaco-list-row.action .title{white-space:normal}.monaco-editor .view-overlays .current-line{background-color:#1f2a3703!important}.monaco-editor .view-overlays .current-line.current-line-exact{border-color:#1f2a3708!important}:root[data-theme^=dark] .monaco-editor .view-overlays .current-line{background-color:#e5edf505!important}:root[data-theme^=dark] .monaco-editor .view-overlays .current-line.current-line-exact{border-color:#e5edf50a!important}.monaco-editor .find-widget{left:var(--monaco-popup-viewport-margin)!important;max-width:var(--monaco-mobile-popup-max-width)!important;right:auto!important}.monaco-editor .marker-widget{white-space:normal}}.ol-chord-popup__variant-diagram{width:100%;min-height:calc(8.5rem * var(--ol-chord-popup-variant-scale));border:1px solid var(--chord-popup-diagram-border);background:var(--chord-popup-diagram-bg);box-shadow:var(--chord-popup-diagram-shadow);border-radius:.72rem;justify-items:center;padding:.14rem .08rem .04rem;display:grid}.ol-chord-popup__variant-diagram>svg{width:100%;max-width:calc(var(--ol-chord-popup-main-diagram-width) * var(--ol-chord-popup-variant-scale));height:auto;display:block}.ol-chord-popup__variant-label{color:var(--song-view-muted);text-align:center;font-size:.52rem;line-height:1.25}.ol-chord-popup__status{color:var(--song-view-muted);text-align:center;margin-top:.35rem;font-size:.76rem;line-height:1.25}.ol-chord-popup__pattern-preview{width:100%}.ol-chord-popup__pattern-grid-shell{border-radius:.78rem;overflow:hidden}.ol-chord-popup[data-content-type=pattern] .ol-song-view__pattern-display{border-radius:.72rem;padding:.18rem .18rem .3rem}.ol-chord-popup[data-content-type=pattern] .ol-song-view__pattern-row{grid-template-columns:repeat(var(--pattern-column-count), minmax(1.2rem, 1fr))}.ol-preview-lyric-segment__chord,.ol-preview-lyric-segment__text{display:block}.ol-preview-lyric-segment__text{white-space:pre-wrap;overflow-wrap:break-word}.ol-preview-lyric-segment__chord{white-space:pre;min-height:1.25em}.ol-preview-lyric-segment__chord .ol-preview-bar--hidden,.ol-preview-lyric-segment__chord .ol-preview-chord__bracket:first-child{display:none}.ol-preview-lyric-segment__chord .ol-preview-bar:not(.ol-preview-bar--hidden){margin-right:.2em}.ol-preview-lyric-segment__chord .ol-preview-bar:has(+.ol-preview-bar){margin-right:0}.ol-preview-lyric-segment__chord--empty{visibility:hidden}.ol-preview-lyric-segment__chord--hidden{display:none}.ol-preview-bar{color:var(--preview-ol-muted)}.ol-preview-bar--hidden{visibility:hidden}.ol-preview-bar--omitted{display:none}.ol-preview-directive{color:var(--preview-ol-token);font-weight:400}.ol-preview-pattern-reference{appearance:none;color:var(--preview-ol-accent-current);cursor:pointer;font:inherit;font-weight:500;line-height:inherit;text-underline-offset:.12em;white-space:nowrap;background:0 0;border:none;border-radius:.38rem;align-items:center;margin:0 .05rem;padding:0 .2rem;text-decoration:underline 1px;display:inline-flex}.ol-preview-pattern-reference:hover,.ol-preview-pattern-reference:focus-visible{background:var(--preview-ol-chip-bg);box-shadow:0 0 0 1px var(--preview-ol-chip-border);outline:none}.ol-preview-repeat{border:1px solid var(--preview-repeat-border);background:var(--preview-repeat-bg);color:var(--preview-repeat-text);white-space:nowrap;border-radius:999px;align-items:center;margin-left:.5rem;padding:.01rem .2rem;font-size:.65em;line-height:1.3;display:inline-flex}.ol-preview-structure-line{flex-wrap:wrap;align-items:center;gap:.45rem;display:flex}.ol-preview-structure-link{flex:none;align-items:center;gap:.45rem;display:inline-flex}.ol-preview-structure-step-shell{align-items:center;display:inline-flex;position:relative}.ol-preview-structure-step{border:1px solid var(--preview-ol-step-border,var(--preview-ol-chip-border));background:var(--preview-ol-step-bg,var(--preview-ol-chip-bg));color:var(--preview-ol-step-text,var(--preview-ol-heading));white-space:nowrap;border-radius:999px;flex:none;align-items:center;padding:.28em .65em;font-size:.92em;text-decoration:none;display:inline-flex}.ol-preview-structure-repeat-controls{opacity:0;pointer-events:none;z-index:2;gap:.18rem;transition:opacity .16s,transform .16s;display:inline-flex;position:absolute;top:-.6rem;right:-.4rem;transform:translateY(-.12rem)scale(.96)}.ol-preview-structure-step-shell:hover .ol-preview-structure-repeat-controls,.ol-preview-structure-step-shell:focus-within .ol-preview-structure-repeat-controls{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-structure-repeat-button{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);width:1.35rem;height:1.35rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;justify-content:center;align-items:center;padding:0;font-size:.78rem;line-height:1;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s;display:inline-flex;box-shadow:0 8px 18px #1019231f}.ol-preview-structure-repeat-button:hover,.ol-preview-structure-repeat-button:focus-visible{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-structure-repeat-button:active{transform:scale(.96)}.ol-preview-structure-repeat-button:disabled{color:var(--song-view-muted);cursor:not-allowed;opacity:.72;box-shadow:0 6px 14px #10192314}a.ol-preview-structure-step{cursor:pointer}a.ol-preview-structure-step:hover,a.ol-preview-structure-step:focus-visible{box-shadow:0 0 0 2px var(--accent-halo);outline:none}.ol-preview-structure-arrow{color:var(--preview-ol-muted);flex:none;justify-content:center;align-items:center;line-height:1;display:inline-flex}.ol-preview-structure-arrow-button{appearance:none;font:inherit;cursor:pointer;background:0 0;border:none;border-radius:999px;padding:.14rem .28rem;line-height:1;transition:color .16s,background .16s,box-shadow .16s,transform .16s}.ol-preview-structure-arrow-button:hover,.ol-preview-structure-arrow-button:focus-visible,.ol-preview-structure-arrow-button[aria-expanded=true]{color:var(--preview-ol-accent-current);background:var(--preview-ol-chip-bg);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-structure-arrow-button:active{transform:scale(.96)}.ol-preview-config-shell{gap:.7rem;display:grid}.ol-preview-config{margin:0;display:block}.ol-preview-config__missing-actions{justify-content:flex-start;display:flex}.ol-preview-config__add-button{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);min-height:2rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;justify-content:center;align-items:center;gap:.45rem;padding:.35rem .85rem;font-weight:600;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s;display:inline-flex;box-shadow:0 8px 18px #1019231f}.ol-preview-config__add-button:before{content:\"+\";font-size:1rem;line-height:1}.ol-preview-config__add-button:hover,.ol-preview-config__add-button:focus-visible,.ol-preview-config__add-button[aria-expanded=true]{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__add-button:active{transform:scale(.98)}.ol-preview-config__entry{margin:0 0 .65rem}.ol-preview-config__entry:last-child{margin-bottom:0}.ol-preview-config__entry--inline{box-sizing:border-box;flex-wrap:wrap;align-items:flex-start;gap:.2rem .45rem;width:100%;display:flex}.ol-preview-config__key{color:var(--preview-ol-heading);margin:0}.ol-preview-config__value{margin:0}.ol-preview-config__field-control{align-items:center;min-width:0;max-width:100%;display:inline-flex}.ol-preview-config__key-trigger{font-size:inherit}.ol-preview-config__key-trigger[aria-expanded=true]{background:var(--preview-ol-chip-bg);box-shadow:0 0 0 1px var(--preview-ol-chip-border);color:var(--preview-ol-accent-current)}.ol-preview-config__key-trigger--empty{color:var(--song-view-muted);font-style:italic}.ol-preview-config__tempo-trigger,.ol-preview-config__time-trigger{appearance:none;color:inherit;font:inherit;cursor:pointer;background:0 0;border:none;padding:0}.ol-preview-config__tempo-trigger:hover,.ol-preview-config__tempo-trigger:focus-visible,.ol-preview-config__tempo-trigger[aria-expanded=true],.ol-preview-config__time-trigger:hover,.ol-preview-config__time-trigger:focus-visible,.ol-preview-config__time-trigger[aria-expanded=true]{color:var(--preview-ol-accent-current);outline:none}.ol-preview-config__tempo-trigger--empty,.ol-preview-config__time-trigger--empty{color:var(--song-view-muted);font-style:italic}.ol-preview-config__tempo-trigger:focus-visible,.ol-preview-config__time-trigger:focus-visible{box-shadow:0 2px 0 0 var(--accent-halo)}.ol-preview-config__tempo-suffix{color:var(--song-view-muted);letter-spacing:.08em;text-transform:uppercase;margin-left:.28rem;font-size:.78rem}.ol-preview-config-tempo-popup{gap:.55rem;width:min(14rem,100vw - 1.5rem);min-width:min(12rem,100vw - 1.5rem);padding:.65rem .7rem .6rem}.ol-preview-config__tempo-popup-value{justify-content:center;align-items:baseline;gap:.28rem;display:inline-flex}.ol-preview-config__tempo-popup-output{color:var(--heading);font-size:1.3rem;font-weight:700;line-height:1}.ol-preview-config__tempo-popup-suffix{color:var(--song-view-muted);letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}.ol-preview-config__tempo-range{width:100%;accent-color:var(--preview-ol-accent-current);cursor:pointer;margin:0}.ol-preview-config__tempo-range:focus-visible{outline:none}.ol-preview-config__tempo-scale{color:var(--song-view-muted);justify-content:space-between;align-items:center;font-size:.76rem;display:flex}.ol-preview-config__locales-value{min-height:2rem;padding-right:2.8rem;position:relative}.ol-preview-config__locales-value--empty{align-items:center;display:flex}.ol-preview-config__locales-value--empty .ol-preview-config__part-action{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-config__locales-list{flex-wrap:wrap;align-items:center;gap:.3rem;display:flex}.ol-preview-config__locale-item{border:1px solid var(--preview-ol-chip-border);background:var(--surface);white-space:nowrap;border-radius:999px;align-items:center;gap:.1rem;padding:.1rem .15rem .1rem .6rem;line-height:1.5;display:inline-flex}.ol-preview-config__locale-name{font-variant-numeric:tabular-nums}.ol-preview-config__locale-remove{appearance:none;color:red;cursor:pointer;opacity:0;pointer-events:none;background:0 0;border:0;border-radius:999px;flex:none;justify-content:center;align-items:center;width:1.15rem;height:1.15rem;padding:0;transition:opacity .16s,transform .16s,color .16s;display:inline-flex;transform:scale(.92)}.ol-preview-config__locale-remove:before{content:\"×\";font-size:.92rem;line-height:1}.ol-preview-config__locale-item:hover .ol-preview-config__locale-remove,.ol-preview-config__locale-item:focus-within .ol-preview-config__locale-remove{opacity:1;pointer-events:auto;transform:scale(1)}.ol-preview-config__locale-remove:focus-visible{color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__locale-remove:active{transform:scale(.94)}.ol-preview-config__locales-action{justify-items:end;gap:.4rem;display:grid;position:absolute;top:0;right:0}.ol-preview-config__attachments-value{min-height:2rem;padding-right:2.8rem;position:relative}.ol-preview-config__attachments-value--empty{align-items:center;display:flex}.ol-preview-config__attachments-value--empty .ol-preview-config__part-action{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-config__attachments-list{gap:.35rem;padding-right:.2rem;display:grid}.ol-preview-config__attachment-item{word-break:break-word;align-items:flex-start;gap:.45rem;min-width:0;display:flex}.ol-preview-config__attachment-item a{overflow-wrap:anywhere;min-width:0;max-width:100%}.ol-preview-config__attachment-url{color:var(--muted);font-size:.9em}.ol-preview-config__attachment-remove{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);color:red;cursor:pointer;opacity:0;pointer-events:none;border-radius:999px;flex:none;justify-content:center;align-items:center;width:1.45rem;height:1.45rem;margin-top:.02rem;padding:0;transition:opacity .16s,transform .16s,border-color .16s,color .16s,box-shadow .16s;display:inline-flex;transform:scale(.92);box-shadow:0 8px 18px #1019231f}.ol-preview-config__attachment-remove:before{content:\"×\";font-size:.98rem;line-height:1}.ol-preview-config__attachment-item:hover .ol-preview-config__attachment-remove,.ol-preview-config__attachment-item:focus-within .ol-preview-config__attachment-remove{opacity:1;pointer-events:auto;transform:scale(1)}.ol-preview-config__attachment-remove:focus-visible{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__attachment-remove:hover{border-color:var(--preview-ol-accent-current)}.ol-preview-config__attachment-remove:active{transform:scale(.96)}.ol-preview-config__attachments-action{justify-items:end;gap:.4rem;display:grid;position:absolute;top:0;right:0}.ol-preview-config__value--structure{position:relative}.ol-preview-config__structure-value{min-height:2rem;padding-right:2.8rem;position:relative}.ol-preview-config__structure-value--empty{align-items:center;display:flex}.ol-preview-config__structure-value--empty .ol-preview-config__part-action{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-config__patterns-value{min-height:2rem;padding-right:2.8rem;position:relative}.ol-preview-config__patterns-value--empty .ol-preview-config__part-action{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-config__patterns-action{justify-items:end;gap:.4rem;display:grid;position:absolute;top:0;right:0}.ol-preview-config__pattern-grid{padding-right:.2rem}.ol-preview-config__pattern-card .ol-song-view__pattern-header{justify-content:flex-start}.ol-preview-config__pattern-actions{opacity:0;pointer-events:none;align-items:center;gap:.35rem;margin-left:auto;transition:opacity .16s,transform .16s;display:inline-flex;transform:translateY(-.12rem)}.ol-preview-config__pattern-card:hover .ol-preview-config__pattern-actions,.ol-preview-config__pattern-card:focus-within .ol-preview-config__pattern-actions{opacity:1;pointer-events:auto;transform:translateY(0)}.ol-preview-config__pattern-duplicate,.ol-preview-config__pattern-remove{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);width:1.45rem;height:1.45rem;color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;justify-content:center;align-items:center;padding:0;font-size:.92rem;line-height:1;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s;display:inline-flex;box-shadow:0 8px 18px #1019231f}.ol-preview-config__pattern-remove{color:red}.ol-preview-config__pattern-duplicate-icon{width:.72rem;height:.72rem;display:block;position:relative}.ol-preview-config__pattern-duplicate-icon:before,.ol-preview-config__pattern-duplicate-icon:after{content:\"\";border:1.5px solid;border-radius:.12rem;width:.48rem;height:.48rem;position:absolute}.ol-preview-config__pattern-duplicate-icon:before{top:.02rem;left:.2rem}.ol-preview-config__pattern-duplicate-icon:after{background:var(--surface);top:.2rem;left:.02rem}.ol-preview-config__pattern-duplicate:hover,.ol-preview-config__pattern-duplicate:focus-visible,.ol-preview-config__pattern-remove:hover,.ol-preview-config__pattern-remove:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__pattern-duplicate:active,.ol-preview-config__pattern-remove:active{transform:scale(.96)}.ol-preview-config__structure-action{justify-items:end;gap:.4rem;display:grid;position:absolute;top:0;right:0}.ol-preview-config__part-action{border:1px solid var(--preview-ol-chip-border);background:var(--surface);width:1.9rem;height:1.9rem;color:var(--accent);font:inherit;cursor:pointer;opacity:0;pointer-events:none;border-radius:999px;justify-content:center;align-items:center;padding:0;font-size:1.15rem;line-height:1;transition:opacity .16s,transform .16s,box-shadow .16s,border-color .16s,color .16s;display:inline-flex;transform:translateY(-.12rem)scale(.94);box-shadow:0 8px 20px #1019231f}.ol-preview-config__entry--inline:hover .ol-preview-config__part-action,.ol-preview-config__entry--inline:focus-within .ol-preview-config__part-action,.ol-preview-config__entry--stacked:hover .ol-preview-config__part-action,.ol-preview-config__entry--stacked:focus-within .ol-preview-config__part-action{opacity:1;pointer-events:auto;transform:translateY(0)scale(1)}.ol-preview-config__part-action:hover,.ol-preview-config__part-action:focus-visible,.ol-preview-config__part-action[aria-expanded=true]{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-declare-part-popup{border:1px solid var(--preview-ol-border-current);background:var(--surface);z-index:7;z-index:60;border-radius:.9rem;gap:.35rem;min-width:min(16rem,100vw - 5rem);max-width:min(22rem,100vw - 1.5rem);max-height:min(22rem,100vh - 1.5rem);padding:.5rem;display:grid;position:fixed;overflow:auto;box-shadow:0 18px 32px #10192329}.ol-preview-config-key-popup{grid-template-columns:repeat(auto-fit,minmax(2.5rem,1fr));gap:.3rem;width:min(13rem,100vw - 1.5rem);min-width:min(11.5rem,100vw - 1.5rem);padding:.45rem}.ol-preview-config-time-popup{grid-template-columns:repeat(auto-fit,minmax(3.25rem,1fr));gap:.3rem;width:min(14rem,100vw - 1.5rem);min-width:min(12rem,100vw - 1.5rem);padding:.45rem}.ol-preview-config-attachment-popup{gap:.6rem;width:min(24rem,100vw - 1.5rem);min-width:min(18rem,100vw - 1.5rem);padding:.65rem .7rem}.ol-preview-config-locale-popup{gap:.45rem;width:min(16rem,100vw - 1.5rem);min-width:min(13rem,100vw - 1.5rem);padding:.55rem .6rem}.ol-preview-config__locale-form{grid-template-rows:auto minmax(0,1fr);gap:.45rem;max-height:min(20rem,100vh - 3rem);display:grid}.ol-preview-config__locale-filter{box-sizing:border-box;border:1px solid var(--preview-ol-border-current);background:var(--surface);width:100%;color:var(--heading);font:inherit;border-radius:.72rem;padding:.45rem .6rem}.ol-preview-config__locale-filter::placeholder{color:var(--song-view-muted)}.ol-preview-config__locale-filter:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__locale-options{gap:.2rem;display:grid;overflow-y:auto}.ol-preview-config__declare-part-option--locale{font-variant-numeric:tabular-nums;padding:.4rem .6rem}.ol-preview-config-add-popup{width:min(18rem,100vw - 1.5rem);min-width:min(14rem,100vw - 1.5rem)}.ol-preview-declare-part-popup[hidden]{display:none}.ol-preview-config__declare-part-option{width:100%;color:var(--heading);font:inherit;text-align:left;cursor:pointer;background:0 0;border:1px solid #0000;border-radius:.72rem;padding:.55rem .75rem;transition:background .16s,border-color .16s,color .16s;display:block}.ol-preview-config__declare-part-option--key{text-align:center;border-radius:999px;width:auto;padding:.45rem .35rem;font-weight:600}.ol-preview-config__declare-part-option--time{text-align:center;border-radius:999px;width:auto;padding:.45rem .4rem;font-weight:600}.ol-preview-config__declare-part-option--config{font-weight:600}.ol-preview-config__declare-part-option--key.is-selected,.ol-preview-config__declare-part-option--time.is-selected{border-color:var(--preview-ol-accent-current);background:var(--preview-ol-chip-bg);color:var(--preview-ol-accent-current)}.ol-preview-config__declare-part-option:hover,.ol-preview-config__declare-part-option:focus-visible{border-color:var(--preview-ol-chip-border);background:var(--preview-ol-chip-bg);color:var(--preview-ol-accent-current);outline:none}.ol-preview-config__declare-part-option:disabled{color:var(--song-view-muted);cursor:not-allowed;opacity:.68}.ol-preview-config__attachment-form{gap:.55rem;display:grid}.ol-preview-config__attachment-label{gap:.32rem;display:grid}.ol-preview-config__attachment-label-text{color:var(--heading);font-size:.82rem;font-weight:600}.ol-preview-config__attachment-input{box-sizing:border-box;border:1px solid var(--preview-ol-border-current);background:var(--surface);width:100%;color:var(--heading);font:inherit;border-radius:.72rem;padding:.55rem .7rem}.ol-preview-config__attachment-input::placeholder{color:var(--song-view-muted)}.ol-preview-config__attachment-input:focus-visible{border-color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__attachment-input[aria-invalid=true]{border-color:#dc2626}.ol-preview-config__attachment-help{color:var(--song-view-muted);margin:0;font-size:.78rem;line-height:1.35}.ol-preview-config__attachment-actions{justify-content:flex-end;display:flex}.ol-preview-config__attachment-submit{appearance:none;border:1px solid var(--preview-ol-chip-border);background:var(--surface);color:var(--preview-ol-accent-current);font:inherit;cursor:pointer;border-radius:999px;padding:.5rem .9rem;font-weight:600;transition:border-color .16s,color .16s,box-shadow .16s,transform .16s}.ol-preview-config__attachment-submit:hover,.ol-preview-config__attachment-submit:focus-visible{border-color:var(--preview-ol-accent-current);color:var(--preview-ol-accent-current);box-shadow:0 0 0 3px var(--accent-halo);outline:none}.ol-preview-config__attachment-submit:active{transform:scale(.98)}.ol-preview-config__attachment-submit:disabled{opacity:.58;cursor:not-allowed;box-shadow:none}.ol-preview-config__declare-part-empty{color:var(--song-view-muted);margin:0;padding:.4rem .25rem .1rem;font-size:.84rem}.ol-preview-config__entry--stacked .ol-preview-config__value{margin:.2rem 0 0 1rem}.ol-preview-config__value .ol-preview-chord{font-size:1em}.ol-preview-config__key--patterns,.ol-preview-config__value--patterns{align-self:start}.ol-song-view__structure{box-shadow:0 8px 18px #10192314}.ol-song-view__missing-note,.ol-song-view__empty{background:#ffffff57}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#7c3aed;--preview-ol-accent-current:#7c3aed}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#c2410c;--preview-ol-accent-current:#c2410c}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#15803d;--preview-ol-accent-current:#15803d}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#0f766e;--preview-ol-accent-current:#0f766e}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#2563eb;--preview-ol-accent-current:#2563eb}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#1d4ed8;--preview-ol-accent-current:#1d4ed8}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#4338ca;--preview-ol-accent-current:#4338ca}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#6d28d9;--preview-ol-accent-current:#6d28d9}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#0891b2;--preview-ol-accent-current:#0891b2}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#db2777;--preview-ol-accent-current:#db2777}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#65a30d;--preview-ol-accent-current:#65a30d}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#334155;--preview-ol-accent-current:#334155}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#475569;--preview-ol-accent-current:#475569}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#ea580c;--preview-ol-accent-current:#ea580c}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#ca8a04;--preview-ol-accent-current:#ca8a04}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#dc2626;--preview-ol-accent-current:#dc2626}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#be185d;--preview-ol-accent-current:#be185d}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#d97706;--preview-ol-accent-current:#d97706}:is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score]{--preview-ol-border-current:#0369a1;--preview-ol-accent-current:#0369a1}.ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#7c3aed59;--preview-ol-step-bg:#7c3aed1f;--preview-ol-step-text:#6d28d9}.ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#c2410c59;--preview-ol-step-bg:#c2410c1f;--preview-ol-step-text:#c2410c}.ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#15803d59;--preview-ol-step-bg:#15803d1f;--preview-ol-step-text:#15803d}.ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#0f766e59;--preview-ol-step-bg:#0f766e1f;--preview-ol-step-text:#0f766e}.ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#2563eb57;--preview-ol-step-bg:#2563eb1f;--preview-ol-step-text:#2563eb}.ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#1d4ed857;--preview-ol-step-bg:#1d4ed81f;--preview-ol-step-text:#1d4ed8}.ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#4338ca57;--preview-ol-step-bg:#4338ca1f;--preview-ol-step-text:#4338ca}.ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#6d28d957;--preview-ol-step-bg:#6d28d91f;--preview-ol-step-text:#6d28d9}.ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#0891b257;--preview-ol-step-bg:#0891b21f;--preview-ol-step-text:#0891b2}.ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#db277759;--preview-ol-step-bg:#db27771f;--preview-ol-step-text:#db2777}.ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#65a30d5c;--preview-ol-step-bg:#65a30d24;--preview-ol-step-text:#4d7c0f}.ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#3341554d;--preview-ol-step-bg:#3341551f;--preview-ol-step-text:#334155}.ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#4755694d;--preview-ol-step-bg:#4755691f;--preview-ol-step-text:#475569}.ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#ea580c59;--preview-ol-step-bg:#ea580c1f;--preview-ol-step-text:#c2410c}.ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#ca8a0459;--preview-ol-step-bg:#ca8a0421;--preview-ol-step-text:#a16207}.ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#dc262657;--preview-ol-step-bg:#dc26261f;--preview-ol-step-text:#b91c1c}.ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#be185d57;--preview-ol-step-bg:#be185d1f;--preview-ol-step-text:#be185d}.ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#d9770659;--preview-ol-step-bg:#d977061f;--preview-ol-step-text:#b45309}:root[data-theme=dark] .ol-song-view__structure,[data-ol-theme=dark] .ol-song-view__structure{box-shadow:0 10px 22px #00000038}:root[data-theme=dark] .ol-song-view__missing-note,:root[data-theme=dark] .ol-song-view__empty,[data-ol-theme=dark] .ol-song-view__missing-note,[data-ol-theme=dark] .ol-song-view__empty{background:#080d1347}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#a78bfa;--preview-ol-accent-current:#c4b5fd}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#fb923c;--preview-ol-accent-current:#fdba74}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#4ade80;--preview-ol-accent-current:#86efac}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#2dd4bf;--preview-ol-accent-current:#5eead4}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#60a5fa;--preview-ol-accent-current:#93c5fd}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#3b82f6;--preview-ol-accent-current:#93c5fd}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#818cf8;--preview-ol-accent-current:#a5b4fc}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#a78bfa;--preview-ol-accent-current:#c4b5fd}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#22d3ee;--preview-ol-accent-current:#67e8f9}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#f472b6;--preview-ol-accent-current:#f9a8d4}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#a3e635;--preview-ol-accent-current:#bef264}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#cbd5e1;--preview-ol-accent-current:#e2e8f0}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#94a3b8;--preview-ol-accent-current:#cbd5e1}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fb923c;--preview-ol-accent-current:#fdba74}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#facc15;--preview-ol-accent-current:#fde047}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#f87171;--preview-ol-accent-current:#fca5a5}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#f472b6;--preview-ol-accent-current:#f9a8d4}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#fbbf24;--preview-ol-accent-current:#fde68a}:root[data-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score],[data-ol-theme=dark] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score]{--preview-ol-border-current:#38bdf8;--preview-ol-accent-current:#7dd3fc}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Config],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#a78bfa73;--preview-ol-step-bg:#a78bfa24;--preview-ol-step-text:#ddd6fe}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Intro],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#fb923c6b;--preview-ol-step-bg:#fb923c24;--preview-ol-step-text:#fdba74}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Verse],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#4ade806b;--preview-ol-step-bg:#4ade8024;--preview-ol-step-text:#bbf7d0}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Note],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#2dd4bf6b;--preview-ol-step-bg:#2dd4bf24;--preview-ol-step-text:#99f6e4}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Pre-Chorus],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#60a5fa6b;--preview-ol-step-bg:#60a5fa24;--preview-ol-step-text:#bfdbfe}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Chorus],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#3b82f66b;--preview-ol-step-bg:#3b82f624;--preview-ol-step-text:#bfdbfe}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Post-Chorus],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#818cf86b;--preview-ol-step-bg:#818cf824;--preview-ol-step-text:#c7d2fe}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Final-Chorus],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#a78bfa6b;--preview-ol-step-bg:#a78bfa24;--preview-ol-step-text:#ddd6fe}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Refrain],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#22d3ee6b;--preview-ol-step-bg:#22d3ee24;--preview-ol-step-text:#a5f3fc}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Bridge],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#f472b66b;--preview-ol-step-bg:#f472b624;--preview-ol-step-text:#fbcfe8}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Tag],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#a3e63570;--preview-ol-step-bg:#a3e63524;--preview-ol-step-text:#d9f99d}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Turnaround],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#cbd5e15c;--preview-ol-step-bg:#cbd5e11f;--preview-ol-step-text:#f1f5f9}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Outro],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#94a3b85c;--preview-ol-step-bg:#94a3b81f;--preview-ol-step-text:#e2e8f0}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Instrumental],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fb923c6b;--preview-ol-step-bg:#fb923c24;--preview-ol-step-text:#fdba74}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Interlude],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#facc156b;--preview-ol-step-bg:#facc1524;--preview-ol-step-text:#fde68a}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Breakdown],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#f871716b;--preview-ol-step-bg:#f8717124;--preview-ol-step-text:#fecaca}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Vamp],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#f472b66b;--preview-ol-step-bg:#f472b624;--preview-ol-step-text:#fbcfe8}:root[data-theme=dark] .ol-preview-structure-step[data-ol-header=Solo],[data-ol-theme=dark] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#fbbf246b;--preview-ol-step-bg:#fbbf2424;--preview-ol-step-text:#fde68a}:root[data-theme=light-bs] .ol-song-view__structure,[data-ol-theme=light-bs] .ol-song-view__structure{box-shadow:0 .5rem 1rem #00000026}:root[data-theme=light-bs] .ol-song-view__missing-note,:root[data-theme=light-bs] .ol-song-view__empty,[data-ol-theme=light-bs] .ol-song-view__missing-note,[data-ol-theme=light-bs] .ol-song-view__empty{background:#f8f9fa}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#6f42c1;--preview-ol-accent-current:#6f42c1}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Config],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#6f42c159;--preview-ol-step-bg:#6f42c11f;--preview-ol-step-text:#6f42c1}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#ca6510;--preview-ol-accent-current:#ca6510}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Intro],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#ca651059;--preview-ol-step-bg:#ca65101f;--preview-ol-step-text:#ca6510}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#198754;--preview-ol-accent-current:#198754}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Verse],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#19875459;--preview-ol-step-bg:#1987541f;--preview-ol-step-text:#198754}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#20c997;--preview-ol-accent-current:#20c997}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Note],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#20c99759;--preview-ol-step-bg:#20c9971f;--preview-ol-step-text:#20c997}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#0d6efd;--preview-ol-accent-current:#0d6efd}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Pre-Chorus],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#0d6efd59;--preview-ol-step-bg:#0d6efd1f;--preview-ol-step-text:#0d6efd}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#0a58ca;--preview-ol-accent-current:#0a58ca}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Chorus],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#0a58ca59;--preview-ol-step-bg:#0a58ca1f;--preview-ol-step-text:#0a58ca}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#6610f2;--preview-ol-accent-current:#6610f2}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Post-Chorus],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#6610f259;--preview-ol-step-bg:#6610f21f;--preview-ol-step-text:#6610f2}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#520dc2;--preview-ol-accent-current:#520dc2}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Final-Chorus],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#520dc259;--preview-ol-step-bg:#520dc21f;--preview-ol-step-text:#520dc2}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#0aa2c0;--preview-ol-accent-current:#0aa2c0}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Refrain],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#0aa2c059;--preview-ol-step-bg:#0aa2c01f;--preview-ol-step-text:#0aa2c0}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#d63384;--preview-ol-accent-current:#d63384}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Bridge],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#d6338459;--preview-ol-step-bg:#d633841f;--preview-ol-step-text:#d63384}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#1aa179;--preview-ol-accent-current:#1aa179}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Tag],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#1aa17959;--preview-ol-step-bg:#1aa1791f;--preview-ol-step-text:#1aa179}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#495057;--preview-ol-accent-current:#495057}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Turnaround],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#49505759;--preview-ol-step-bg:#4950571f;--preview-ol-step-text:#495057}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#6c757d;--preview-ol-accent-current:#6c757d}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Outro],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#6c757d59;--preview-ol-step-bg:#6c757d1f;--preview-ol-step-text:#6c757d}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fd7e14;--preview-ol-accent-current:#fd7e14}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Instrumental],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fd7e1459;--preview-ol-step-bg:#fd7e141f;--preview-ol-step-text:#fd7e14}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#cc9a06;--preview-ol-accent-current:#cc9a06}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Interlude],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#cc9a0659;--preview-ol-step-bg:#cc9a061f;--preview-ol-step-text:#cc9a06}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#dc3545;--preview-ol-accent-current:#dc3545}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Breakdown],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#dc354559;--preview-ol-step-bg:#dc35451f;--preview-ol-step-text:#dc3545}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#ab296a;--preview-ol-accent-current:#ab296a}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Vamp],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#ab296a59;--preview-ol-step-bg:#ab296a1f;--preview-ol-step-text:#ab296a}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#997404;--preview-ol-accent-current:#997404}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Solo],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#99740459;--preview-ol-step-bg:#9974041f;--preview-ol-step-text:#997404}:root[data-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score],[data-ol-theme=light-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score]{--preview-ol-border-current:#087990;--preview-ol-accent-current:#087990}:root[data-theme=light-bs] .ol-preview-structure-step[data-ol-header=Score],[data-ol-theme=light-bs] .ol-preview-structure-step[data-ol-header=Score]{--preview-ol-step-border:#08799059;--preview-ol-step-bg:#0879901f;--preview-ol-step-text:#087990}:root[data-theme=dark-bs] .ol-song-view__structure,[data-ol-theme=dark-bs] .ol-song-view__structure{box-shadow:0 .5rem 1rem #00000080}:root[data-theme=dark-bs] .ol-song-view__missing-note,:root[data-theme=dark-bs] .ol-song-view__empty,[data-ol-theme=dark-bs] .ol-song-view__missing-note,[data-ol-theme=dark-bs] .ol-song-view__empty{background:#212529}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#a98eda;--preview-ol-accent-current:#a98eda}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Config],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#a98eda59;--preview-ol-step-bg:#a98eda1f;--preview-ol-step-text:#a98eda}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#feb272;--preview-ol-accent-current:#feb272}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Intro],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#feb27259;--preview-ol-step-bg:#feb2721f;--preview-ol-step-text:#feb272}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#75b798;--preview-ol-accent-current:#75b798}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Verse],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#75b79859;--preview-ol-step-bg:#75b7981f;--preview-ol-step-text:#75b798}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#63e6be;--preview-ol-accent-current:#63e6be}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Note],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#63e6be59;--preview-ol-step-bg:#63e6be1f;--preview-ol-step-text:#63e6be}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#6ea8fe;--preview-ol-accent-current:#6ea8fe}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Pre-Chorus],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#6ea8fe59;--preview-ol-step-bg:#6ea8fe1f;--preview-ol-step-text:#6ea8fe}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#3d8bfd;--preview-ol-accent-current:#3d8bfd}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Chorus],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#3d8bfd59;--preview-ol-step-bg:#3d8bfd1f;--preview-ol-step-text:#3d8bfd}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#a370f7;--preview-ol-accent-current:#a370f7}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Post-Chorus],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#a370f759;--preview-ol-step-bg:#a370f71f;--preview-ol-step-text:#a370f7}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#c29ffa;--preview-ol-accent-current:#c29ffa}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Final-Chorus],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#c29ffa59;--preview-ol-step-bg:#c29ffa1f;--preview-ol-step-text:#c29ffa}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#6edff6;--preview-ol-accent-current:#6edff6}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Refrain],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#6edff659;--preview-ol-step-bg:#6edff61f;--preview-ol-step-text:#6edff6}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#e685b5;--preview-ol-accent-current:#e685b5}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Bridge],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#e685b559;--preview-ol-step-bg:#e685b51f;--preview-ol-step-text:#e685b5}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#79dfc1;--preview-ol-accent-current:#79dfc1}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Tag],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#79dfc159;--preview-ol-step-bg:#79dfc11f;--preview-ol-step-text:#79dfc1}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#ced4da;--preview-ol-accent-current:#ced4da}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Turnaround],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#ced4da59;--preview-ol-step-bg:#ced4da1f;--preview-ol-step-text:#ced4da}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#adb5bd;--preview-ol-accent-current:#adb5bd}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Outro],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#adb5bd59;--preview-ol-step-bg:#adb5bd1f;--preview-ol-step-text:#adb5bd}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fd9843;--preview-ol-accent-current:#fd9843}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Instrumental],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fd984359;--preview-ol-step-bg:#fd98431f;--preview-ol-step-text:#fd9843}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#ffda6a;--preview-ol-accent-current:#ffda6a}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Interlude],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#ffda6a59;--preview-ol-step-bg:#ffda6a1f;--preview-ol-step-text:#ffda6a}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#ea868f;--preview-ol-accent-current:#ea868f}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Breakdown],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#ea868f59;--preview-ol-step-bg:#ea868f1f;--preview-ol-step-text:#ea868f}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#de5c9d;--preview-ol-accent-current:#de5c9d}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Vamp],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#de5c9d59;--preview-ol-step-bg:#de5c9d1f;--preview-ol-step-text:#de5c9d}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#ffcd39;--preview-ol-accent-current:#ffcd39}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Solo],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#ffcd3959;--preview-ol-step-bg:#ffcd391f;--preview-ol-step-text:#ffcd39}:root[data-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score],[data-ol-theme=dark-bs] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score]{--preview-ol-border-current:#3dd5f3;--preview-ol-accent-current:#3dd5f3}:root[data-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Score],[data-ol-theme=dark-bs] .ol-preview-structure-step[data-ol-header=Score]{--preview-ol-step-border:#3dd5f359;--preview-ol-step-bg:#3dd5f31f;--preview-ol-step-text:#3dd5f3}[data-ol-theme=light][data-ol-theme] .ol-song-view__structure{box-shadow:0 8px 18px #10192314}[data-ol-theme=light][data-ol-theme] .ol-song-view__missing-note,[data-ol-theme=light][data-ol-theme] .ol-song-view__empty{background:#ffffff57}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#7c3aed;--preview-ol-accent-current:#7c3aed}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#c2410c;--preview-ol-accent-current:#c2410c}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#15803d;--preview-ol-accent-current:#15803d}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#0f766e;--preview-ol-accent-current:#0f766e}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#2563eb;--preview-ol-accent-current:#2563eb}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#1d4ed8;--preview-ol-accent-current:#1d4ed8}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#4338ca;--preview-ol-accent-current:#4338ca}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#6d28d9;--preview-ol-accent-current:#6d28d9}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#0891b2;--preview-ol-accent-current:#0891b2}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#db2777;--preview-ol-accent-current:#db2777}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#65a30d;--preview-ol-accent-current:#65a30d}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#334155;--preview-ol-accent-current:#334155}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#475569;--preview-ol-accent-current:#475569}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#ea580c;--preview-ol-accent-current:#ea580c}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#ca8a04;--preview-ol-accent-current:#ca8a04}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#dc2626;--preview-ol-accent-current:#dc2626}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#be185d;--preview-ol-accent-current:#be185d}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#d97706;--preview-ol-accent-current:#d97706}[data-ol-theme=light][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score]{--preview-ol-border-current:#0369a1;--preview-ol-accent-current:#0369a1}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#7c3aed59;--preview-ol-step-bg:#7c3aed1f;--preview-ol-step-text:#6d28d9}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#c2410c59;--preview-ol-step-bg:#c2410c1f;--preview-ol-step-text:#c2410c}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#15803d59;--preview-ol-step-bg:#15803d1f;--preview-ol-step-text:#15803d}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#0f766e59;--preview-ol-step-bg:#0f766e1f;--preview-ol-step-text:#0f766e}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#2563eb57;--preview-ol-step-bg:#2563eb1f;--preview-ol-step-text:#2563eb}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#1d4ed857;--preview-ol-step-bg:#1d4ed81f;--preview-ol-step-text:#1d4ed8}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#4338ca57;--preview-ol-step-bg:#4338ca1f;--preview-ol-step-text:#4338ca}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#6d28d957;--preview-ol-step-bg:#6d28d91f;--preview-ol-step-text:#6d28d9}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#0891b257;--preview-ol-step-bg:#0891b21f;--preview-ol-step-text:#0891b2}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#db277759;--preview-ol-step-bg:#db27771f;--preview-ol-step-text:#db2777}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#65a30d5c;--preview-ol-step-bg:#65a30d24;--preview-ol-step-text:#4d7c0f}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#3341554d;--preview-ol-step-bg:#3341551f;--preview-ol-step-text:#334155}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#4755694d;--preview-ol-step-bg:#4755691f;--preview-ol-step-text:#475569}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#ea580c59;--preview-ol-step-bg:#ea580c1f;--preview-ol-step-text:#c2410c}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#ca8a0459;--preview-ol-step-bg:#ca8a0421;--preview-ol-step-text:#a16207}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#dc262657;--preview-ol-step-bg:#dc26261f;--preview-ol-step-text:#b91c1c}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#be185d57;--preview-ol-step-bg:#be185d1f;--preview-ol-step-text:#be185d}[data-ol-theme=light][data-ol-theme] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#d9770659;--preview-ol-step-bg:#d977061f;--preview-ol-step-text:#b45309}[data-ol-theme=dark][data-ol-theme] .ol-song-view__structure{box-shadow:0 10px 22px #00000038}[data-ol-theme=dark][data-ol-theme] .ol-song-view__missing-note,[data-ol-theme=dark][data-ol-theme] .ol-song-view__empty{background:#080d1347}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#a78bfa;--preview-ol-accent-current:#c4b5fd}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#fb923c;--preview-ol-accent-current:#fdba74}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#4ade80;--preview-ol-accent-current:#86efac}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#2dd4bf;--preview-ol-accent-current:#5eead4}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#60a5fa;--preview-ol-accent-current:#93c5fd}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#3b82f6;--preview-ol-accent-current:#93c5fd}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#818cf8;--preview-ol-accent-current:#a5b4fc}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#a78bfa;--preview-ol-accent-current:#c4b5fd}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#22d3ee;--preview-ol-accent-current:#67e8f9}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#f472b6;--preview-ol-accent-current:#f9a8d4}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#a3e635;--preview-ol-accent-current:#bef264}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#cbd5e1;--preview-ol-accent-current:#e2e8f0}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#94a3b8;--preview-ol-accent-current:#cbd5e1}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fb923c;--preview-ol-accent-current:#fdba74}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#facc15;--preview-ol-accent-current:#fde047}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#f87171;--preview-ol-accent-current:#fca5a5}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#f472b6;--preview-ol-accent-current:#f9a8d4}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#fbbf24;--preview-ol-accent-current:#fde68a}[data-ol-theme=dark][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score]{--preview-ol-border-current:#38bdf8;--preview-ol-accent-current:#7dd3fc}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#a78bfa73;--preview-ol-step-bg:#a78bfa24;--preview-ol-step-text:#ddd6fe}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#fb923c6b;--preview-ol-step-bg:#fb923c24;--preview-ol-step-text:#fdba74}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#4ade806b;--preview-ol-step-bg:#4ade8024;--preview-ol-step-text:#bbf7d0}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#2dd4bf6b;--preview-ol-step-bg:#2dd4bf24;--preview-ol-step-text:#99f6e4}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#60a5fa6b;--preview-ol-step-bg:#60a5fa24;--preview-ol-step-text:#bfdbfe}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#3b82f66b;--preview-ol-step-bg:#3b82f624;--preview-ol-step-text:#bfdbfe}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#818cf86b;--preview-ol-step-bg:#818cf824;--preview-ol-step-text:#c7d2fe}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#a78bfa6b;--preview-ol-step-bg:#a78bfa24;--preview-ol-step-text:#ddd6fe}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#22d3ee6b;--preview-ol-step-bg:#22d3ee24;--preview-ol-step-text:#a5f3fc}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#f472b66b;--preview-ol-step-bg:#f472b624;--preview-ol-step-text:#fbcfe8}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#a3e63570;--preview-ol-step-bg:#a3e63524;--preview-ol-step-text:#d9f99d}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#cbd5e15c;--preview-ol-step-bg:#cbd5e11f;--preview-ol-step-text:#f1f5f9}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#94a3b85c;--preview-ol-step-bg:#94a3b81f;--preview-ol-step-text:#e2e8f0}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fb923c6b;--preview-ol-step-bg:#fb923c24;--preview-ol-step-text:#fdba74}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#facc156b;--preview-ol-step-bg:#facc1524;--preview-ol-step-text:#fde68a}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#f871716b;--preview-ol-step-bg:#f8717124;--preview-ol-step-text:#fecaca}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#f472b66b;--preview-ol-step-bg:#f472b624;--preview-ol-step-text:#fbcfe8}[data-ol-theme=dark][data-ol-theme] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#fbbf246b;--preview-ol-step-bg:#fbbf2424;--preview-ol-step-text:#fde68a}[data-ol-theme=light-bs][data-ol-theme] .ol-song-view__structure{box-shadow:0 .5rem 1rem #00000026}[data-ol-theme=light-bs][data-ol-theme] .ol-song-view__missing-note,[data-ol-theme=light-bs][data-ol-theme] .ol-song-view__empty{background:#f8f9fa}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#6f42c1;--preview-ol-accent-current:#6f42c1}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#6f42c159;--preview-ol-step-bg:#6f42c11f;--preview-ol-step-text:#6f42c1}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#ca6510;--preview-ol-accent-current:#ca6510}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#ca651059;--preview-ol-step-bg:#ca65101f;--preview-ol-step-text:#ca6510}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#198754;--preview-ol-accent-current:#198754}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#19875459;--preview-ol-step-bg:#1987541f;--preview-ol-step-text:#198754}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#20c997;--preview-ol-accent-current:#20c997}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#20c99759;--preview-ol-step-bg:#20c9971f;--preview-ol-step-text:#20c997}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#0d6efd;--preview-ol-accent-current:#0d6efd}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#0d6efd59;--preview-ol-step-bg:#0d6efd1f;--preview-ol-step-text:#0d6efd}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#0a58ca;--preview-ol-accent-current:#0a58ca}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#0a58ca59;--preview-ol-step-bg:#0a58ca1f;--preview-ol-step-text:#0a58ca}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#6610f2;--preview-ol-accent-current:#6610f2}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#6610f259;--preview-ol-step-bg:#6610f21f;--preview-ol-step-text:#6610f2}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#520dc2;--preview-ol-accent-current:#520dc2}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#520dc259;--preview-ol-step-bg:#520dc21f;--preview-ol-step-text:#520dc2}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#0aa2c0;--preview-ol-accent-current:#0aa2c0}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#0aa2c059;--preview-ol-step-bg:#0aa2c01f;--preview-ol-step-text:#0aa2c0}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#d63384;--preview-ol-accent-current:#d63384}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#d6338459;--preview-ol-step-bg:#d633841f;--preview-ol-step-text:#d63384}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#1aa179;--preview-ol-accent-current:#1aa179}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#1aa17959;--preview-ol-step-bg:#1aa1791f;--preview-ol-step-text:#1aa179}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#495057;--preview-ol-accent-current:#495057}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#49505759;--preview-ol-step-bg:#4950571f;--preview-ol-step-text:#495057}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#6c757d;--preview-ol-accent-current:#6c757d}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#6c757d59;--preview-ol-step-bg:#6c757d1f;--preview-ol-step-text:#6c757d}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fd7e14;--preview-ol-accent-current:#fd7e14}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fd7e1459;--preview-ol-step-bg:#fd7e141f;--preview-ol-step-text:#fd7e14}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#cc9a06;--preview-ol-accent-current:#cc9a06}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#cc9a0659;--preview-ol-step-bg:#cc9a061f;--preview-ol-step-text:#cc9a06}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#dc3545;--preview-ol-accent-current:#dc3545}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#dc354559;--preview-ol-step-bg:#dc35451f;--preview-ol-step-text:#dc3545}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#ab296a;--preview-ol-accent-current:#ab296a}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#ab296a59;--preview-ol-step-bg:#ab296a1f;--preview-ol-step-text:#ab296a}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#997404;--preview-ol-accent-current:#997404}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#99740459;--preview-ol-step-bg:#9974041f;--preview-ol-step-text:#997404}[data-ol-theme=light-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score]{--preview-ol-border-current:#087990;--preview-ol-accent-current:#087990}[data-ol-theme=light-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Score]{--preview-ol-step-border:#08799059;--preview-ol-step-bg:#0879901f;--preview-ol-step-text:#087990}[data-ol-theme=dark-bs][data-ol-theme] .ol-song-view__structure{box-shadow:0 .5rem 1rem #00000080}[data-ol-theme=dark-bs][data-ol-theme] .ol-song-view__missing-note,[data-ol-theme=dark-bs][data-ol-theme] .ol-song-view__empty{background:#212529}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Config]{--preview-ol-border-current:#a98eda;--preview-ol-accent-current:#a98eda}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Config]{--preview-ol-step-border:#a98eda59;--preview-ol-step-bg:#a98eda1f;--preview-ol-step-text:#a98eda}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Intro]{--preview-ol-border-current:#feb272;--preview-ol-accent-current:#feb272}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Intro]{--preview-ol-step-border:#feb27259;--preview-ol-step-bg:#feb2721f;--preview-ol-step-text:#feb272}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Verse]{--preview-ol-border-current:#75b798;--preview-ol-accent-current:#75b798}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Verse]{--preview-ol-step-border:#75b79859;--preview-ol-step-bg:#75b7981f;--preview-ol-step-text:#75b798}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Note]{--preview-ol-border-current:#63e6be;--preview-ol-accent-current:#63e6be}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Note]{--preview-ol-step-border:#63e6be59;--preview-ol-step-bg:#63e6be1f;--preview-ol-step-text:#63e6be}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Pre-Chorus]{--preview-ol-border-current:#6ea8fe;--preview-ol-accent-current:#6ea8fe}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Pre-Chorus]{--preview-ol-step-border:#6ea8fe59;--preview-ol-step-bg:#6ea8fe1f;--preview-ol-step-text:#6ea8fe}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Chorus]{--preview-ol-border-current:#3d8bfd;--preview-ol-accent-current:#3d8bfd}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Chorus]{--preview-ol-step-border:#3d8bfd59;--preview-ol-step-bg:#3d8bfd1f;--preview-ol-step-text:#3d8bfd}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Post-Chorus]{--preview-ol-border-current:#a370f7;--preview-ol-accent-current:#a370f7}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Post-Chorus]{--preview-ol-step-border:#a370f759;--preview-ol-step-bg:#a370f71f;--preview-ol-step-text:#a370f7}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Final-Chorus]{--preview-ol-border-current:#c29ffa;--preview-ol-accent-current:#c29ffa}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Final-Chorus]{--preview-ol-step-border:#c29ffa59;--preview-ol-step-bg:#c29ffa1f;--preview-ol-step-text:#c29ffa}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Refrain]{--preview-ol-border-current:#6edff6;--preview-ol-accent-current:#6edff6}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Refrain]{--preview-ol-step-border:#6edff659;--preview-ol-step-bg:#6edff61f;--preview-ol-step-text:#6edff6}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Bridge]{--preview-ol-border-current:#e685b5;--preview-ol-accent-current:#e685b5}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Bridge]{--preview-ol-step-border:#e685b559;--preview-ol-step-bg:#e685b51f;--preview-ol-step-text:#e685b5}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Tag]{--preview-ol-border-current:#79dfc1;--preview-ol-accent-current:#79dfc1}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Tag]{--preview-ol-step-border:#79dfc159;--preview-ol-step-bg:#79dfc11f;--preview-ol-step-text:#79dfc1}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Turnaround]{--preview-ol-border-current:#ced4da;--preview-ol-accent-current:#ced4da}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Turnaround]{--preview-ol-step-border:#ced4da59;--preview-ol-step-bg:#ced4da1f;--preview-ol-step-text:#ced4da}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Outro]{--preview-ol-border-current:#adb5bd;--preview-ol-accent-current:#adb5bd}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Outro]{--preview-ol-step-border:#adb5bd59;--preview-ol-step-bg:#adb5bd1f;--preview-ol-step-text:#adb5bd}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Instrumental]{--preview-ol-border-current:#fd9843;--preview-ol-accent-current:#fd9843}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Instrumental]{--preview-ol-step-border:#fd984359;--preview-ol-step-bg:#fd98431f;--preview-ol-step-text:#fd9843}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Interlude]{--preview-ol-border-current:#ffda6a;--preview-ol-accent-current:#ffda6a}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Interlude]{--preview-ol-step-border:#ffda6a59;--preview-ol-step-bg:#ffda6a1f;--preview-ol-step-text:#ffda6a}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Breakdown]{--preview-ol-border-current:#ea868f;--preview-ol-accent-current:#ea868f}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Breakdown]{--preview-ol-step-border:#ea868f59;--preview-ol-step-bg:#ea868f1f;--preview-ol-step-text:#ea868f}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Vamp]{--preview-ol-border-current:#de5c9d;--preview-ol-accent-current:#de5c9d}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Vamp]{--preview-ol-step-border:#de5c9d59;--preview-ol-step-bg:#de5c9d1f;--preview-ol-step-text:#de5c9d}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Solo]{--preview-ol-border-current:#ffcd39;--preview-ol-accent-current:#ffcd39}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Solo]{--preview-ol-step-border:#ffcd3959;--preview-ol-step-bg:#ffcd391f;--preview-ol-step-text:#ffcd39}[data-ol-theme=dark-bs][data-ol-theme] :is(.ol-preview-fence,.ol-song-view__section)[data-ol-header=Score]{--preview-ol-border-current:#3dd5f3;--preview-ol-accent-current:#3dd5f3}[data-ol-theme=dark-bs][data-ol-theme] .ol-preview-structure-step[data-ol-header=Score]{--preview-ol-step-border:#3dd5f359;--preview-ol-step-bg:#3dd5f31f;--preview-ol-step-text:#3dd5f3}@media (width<=992px){.ol-lyric-panel [data-ol-ref=openLyricPreview]{flex:auto;min-height:0;padding:1rem}.open-lyric-render-surface{padding:1rem}.ol-song-view__structures{flex-direction:column}.ol-song-view__structure,.ol-song-view__pattern-card{width:100%}}@media (width<=640px){.ol-lyric-panel [data-ol-ref=openLyricPreview],.open-lyric-render-surface{padding:.85rem}}";
 //#endregion
 //#region src/editor/components/internal/preview-styles.ts
 /**
@@ -10188,12 +12245,17 @@ function renderMarkdownPreview(markdown, options = {}) {
 		const helperOptions = options && typeof options === "object" ? { ...options } : {};
 		if (helperOptions.showEmptyDocumentStart && !String(markdown ?? "").trim()) return sanitizeHtml(renderOpenLyricEmptyDocumentHtml(createPreviewHelpers(helperOptions)));
 		if (!Object.prototype.hasOwnProperty.call(helperOptions, "patternPreviewContext")) helperOptions.patternPreviewContext = createStrummingPatternPreviewContextFromMarkdown(markdown);
+		helperOptions.scoreDisplay ??= { defaults: readScoreDefaults(markdown) };
 		return previewParser.parse(markdown, { context: { previewHelpers: createPreviewHelpers(helperOptions) } });
 	} catch (error) {
 		console.error("Failed to render markdown preview", error);
 		return sanitizeHtml(renderFallbackMarkdown(String(markdown || "")));
 	}
 }
+//#endregion
+//#region src/plugins/OpenLyric/preview/controller/docx-scores.ts
+/** A picture of a system, for `export-docx.ts` to put in the document. */
+var DOCX_SCORE_PICTURE_CLASS = "ol-score__picture";
 //#endregion
 //#region src/plugins/OpenLyric/preview/controller/export-docx.ts
 var DOCX_ORDERED_LIST_REFERENCE = "markdown-preview-ordered-list";
@@ -10657,6 +12719,25 @@ function getDocxFenceChordText(chordElement) {
 	if (!label) return "";
 	return chordElement.classList.contains("ol-preview-chord--with-brackets") ? `[${label}]` : label;
 }
+/**
+* A score, one line each: the systems `pictureDocxScores` drew, or else the
+* notation — from the tune it was drawn from, where the staves took its place.
+*/
+function collectDocxScore(element, collector, style) {
+	const pictures = Array.from(element.querySelectorAll(`.${DOCX_SCORE_PICTURE_CLASS}`));
+	const sourceLines = Array.from(element.querySelectorAll(".ol-score__line"), (line) => String(line.textContent ?? ""));
+	const runs = pictures.length ? pictures.map((picture) => ({
+		text: "",
+		picture
+	})) : (sourceLines.length ? sourceLines : String(element.getAttribute("data-ol-score-tune") ?? "").split("\n")).map((text) => ({
+		...style,
+		text,
+		code: true
+	}));
+	breakDocxFenceLine(collector);
+	runs.forEach((run) => collector.lines.push([run]));
+	collector.lines.push([]);
+}
 function collectDocxFenceNodes(nodes, collector, style = {}) {
 	Array.from(nodes || []).forEach((node) => {
 		if (node?.nodeType === Node.TEXT_NODE) {
@@ -10675,6 +12756,10 @@ function collectDocxFenceElement(element, collector, style = {}) {
 			...style,
 			bold: true
 		});
+		return;
+	}
+	if (element.hasAttribute("data-ol-score")) {
+		collectDocxScore(element, collector, style);
 		return;
 	}
 	if (element.hasAttribute("data-pattern-source")) {
@@ -10740,6 +12825,20 @@ function collectDocxFenceElement(element, collector, style = {}) {
 	collectDocxFenceNodes(element.childNodes, collector, nextStyle);
 	if (startsLine) breakDocxFenceLine(collector);
 }
+function createDocxPictureRun(docxModule, picture) {
+	return new docxModule.ImageRun({
+		type: "png",
+		data: String(picture.getAttribute("src") ?? ""),
+		transformation: {
+			width: Number(picture.getAttribute("width")),
+			height: Number(picture.getAttribute("height"))
+		},
+		altText: {
+			name: picture.alt,
+			description: picture.alt
+		}
+	});
+}
 function createDocxFenceRuns(docxModule, runs, context) {
 	const children = [];
 	let pendingLink = "";
@@ -10753,6 +12852,11 @@ function createDocxFenceRuns(docxModule, runs, context) {
 		pendingLinkRuns = [];
 	};
 	runs.forEach((run) => {
+		if (run.picture) {
+			flushLink();
+			children.push(createDocxPictureRun(docxModule, run.picture));
+			return;
+		}
 		const runOptions = { text: run.text.replace(/ /gu, " ") };
 		if (run.bold) runOptions.bold = true;
 		if (run.italics) runOptions.italics = true;
@@ -10780,6 +12884,7 @@ function trimDocxFenceLine(runs) {
 	const trimmed = runs.map((run) => ({ ...run }));
 	while (trimmed.length) {
 		const lastRun = trimmed[trimmed.length - 1];
+		if (lastRun.picture) break;
 		lastRun.text = lastRun.text.replace(/[\s ]+$/u, "");
 		if (lastRun.text) break;
 		trimmed.pop();
@@ -10812,7 +12917,7 @@ function convertOlFenceToDocxBlocks(docxModule, segmentElement, context = {}) {
 		inline: false
 	};
 	collectDocxFenceNodes(bodyElement === fenceElement ? Array.from(fenceElement.childNodes).filter((node) => node !== summaryElement) : bodyElement.childNodes, collector);
-	const lines = collector.lines.map((runs) => trimDocxFenceLine(runs)).filter((runs) => runs.some((run) => run.text.trim()));
+	const lines = collector.lines.map((runs) => trimDocxFenceLine(runs)).filter((runs) => runs.some((run) => run.picture || run.text.trim()));
 	const bodyContext = {
 		...context,
 		indentLeftTwip: baseIndentTwip + DOCX_INDENT_STEP_TWIP
@@ -15523,7 +17628,7 @@ function addOpenLyricPowerPointLyricSlide(pptx, theme, presentationData, typogra
 	});
 }
 function buildOpenLyricPowerPointSlideDescriptors(presentationData, maxLinesPerSlide = 8) {
-	return (presentationData?.sections || []).flatMap((sectionData) => {
+	return (presentationData?.sections || []).filter((sectionData) => !sectionData.isScore).flatMap((sectionData) => {
 		const chunks = chunkOpenLyricPowerPointLineGroups(sectionData.lineGroups, maxLinesPerSlide);
 		return chunks.map((chunk, chunkIndex) => ({
 			chunkIndex,
@@ -15572,6 +17677,7 @@ function toPreviewOptions(options = {}) {
 		hideAttachments: Boolean(options.hideAttachments),
 		showComments: Boolean(options.showComments),
 		hideNotes: Boolean(options.hideNotes),
+		hideScores: Boolean(options.hideScores),
 		partNameFilter: String(options.section ?? "").trim()
 	};
 }
@@ -15986,7 +18092,7 @@ var deckOptionsShape = {
 function registerRenderingTools({ server, files }) {
 	server.registerTool("render_song", {
 		title: "Render a song",
-		description: "Render through the editor's renderers. text: the plain-text song (title, meta, structure, sections in performance order). lyric-html: the lyric view fragment. markdown-html: the whole document with fences as cards. html-document: a standalone page with the stylesheet inlined (large — to save it, use export_song with outputPath).",
+		description: "Render through the editor's renderers. text: the plain-text song (title, meta, structure, sections in performance order, then the notes and sheet music outside it). lyric-html: the lyric view fragment. markdown-html: the whole document with fences as cards. html-document: a standalone page with the stylesheet inlined (large — to save it, use export_song with outputPath). Sheet music (ol:Score) comes as its ABC notation; the Open Lyric apps draw the staves.",
 		inputSchema: {
 			...songSourceShape,
 			format: z.enum([
@@ -16114,13 +18220,13 @@ function registerRenderingTools({ server, files }) {
 //#endregion
 //#region src/open-lyric-mcp/version.ts
 /** The `open-lyric-mcp` package version, reported as the server version. */
-var OPEN_LYRIC_MCP_VERSION = "0.1.22";
+var OPEN_LYRIC_MCP_VERSION = "0.1.25";
 //#endregion
 //#region src/open-lyric-mcp/server.ts
-var OPEN_LYRIC_MCP_INSTRUCTIONS = `Open Lyric songs are Markdown documents with \`\`\`ol:<Section> fences: one ol:Config fence (Title and Structure required; Key, Tempo, Time, Locales …) and one fence per section (Verse 1, Chorus, Bridge, Intro …). Chords are [G] annotations placed just before the syllable they land on; Intro/Outro/Instrumental lines may be bar progressions (| G | D/F# |). Structure is the compact performance order, e.g. IV1CV2CBCx2O.
+var OPEN_LYRIC_MCP_INSTRUCTIONS = `Open Lyric songs are Markdown documents with \`\`\`ol:<Section> fences: one ol:Config fence (Title and Structure required; Key, Tempo, Time, Locales …) and one fence per section (Verse 1, Chorus, Bridge, Intro …). Chords are [G] annotations placed just before the syllable they land on; Intro/Outro/Instrumental lines may be bar progressions (| G | D/F# |). Structure is the compact performance order, e.g. IV1CV2CBCx2O. Sheet music is an ol:Score in ABC notation; Structure never names one, and the Config field Score Notation says which ones show.
 
 - Before writing notation by hand, read open-lyric://docs/notation (or get_notation_reference).
-- Prefer the structural tools (create_song, add_section, rename_section, set_config_field, transpose_song …): they keep Structure in step and return the validation.
+- Prefer the structural tools (create_song, add_section, rename_section, set_config_field, transpose_song …): they keep Structure and Score Notation in step and return the validation.
 - After any change, make sure validate_song reports no errors; diagnostics carry 1-based lines and columns, and apply_fixes applies every one that carries a fix.
 - Song files (*.ol.md) are read and written only inside the allowed roots. Tools given a path edit that file in place — pass dryRun to preview.`;
 /**
@@ -16251,4 +18357,4 @@ async function runHttpServer(createServer$1, { port = 3333, host = "127.0.0.1", 
 //#endregion
 export { listNotationSections as A, importPlainText as B, getNotationGrammar as C, listExamples as D, listConfigFields as E, createSong as F, SongOperationError as G, setConfigField as H, deleteSection as I, listSongChords as J, describeStructure as K, deriveStructure as L, KHMER_FORMAT_HINT as M, addSection as N, listFenceTypes as O, applyFixes as P, formatSong as R, getNotationDocument as S, getSongJsonSchema as T, setSectionLines as U, renameSection as V, songFromObject as W, summarizeValidation as X, listSongSections as Y, validateSong as Z, describeChord as _, OPEN_LYRIC_MCP_VERSION as a, transposeSong as b, SONG_EXPORT_FONT_MAX_BYTES as c, exportSong as d, renderSong as f, renderSongText as g, renderSongMarkdownHtml as h, createOpenLyricMcpServer as i, listStructureCodes as j, listKeys as k, SONG_EXPORT_FORMATS as l, renderSongLyricHtml as m, runStdioServer as n, SONG_DECK_FONT_SIZE as o, renderSongHtmlDocument as p, getSongInfo as q, OPEN_LYRIC_MCP_INSTRUCTIONS as r, SONG_DECK_TRANSITIONS as s, runHttpServer as t, createSongFileStem as u, getKeyChords as v, getNotationSection as w, getExample as x, transposeChord as y, getSectionLines as z };
 
-//# sourceMappingURL=transports-BhNll5HZ.js.map
+//# sourceMappingURL=transports-DlapAXYE.js.map

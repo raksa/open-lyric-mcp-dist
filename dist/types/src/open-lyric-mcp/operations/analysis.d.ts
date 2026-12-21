@@ -58,7 +58,7 @@ export interface StructureInfo {
     steps: StructureStepInfo[];
     /** Parts the structure names that no fence declares. */
     undeclaredParts: string[];
-    /** Declared sections the structure never plays. */
+    /** Declared sections the structure never plays, though it could. */
     unusedSections: string[];
 }
 /**
@@ -99,6 +99,7 @@ export interface SongInfo {
     keywords: string[];
     year?: string;
     melody?: string;
+    version?: string;
     structure: StructureInfo;
     sections: SongSectionInfo[];
     chords: string[];
@@ -108,6 +109,8 @@ export interface SongInfo {
         link: string;
     }[];
     strummingPatterns: OpenLyricSongStrummingPattern[];
+    /** As `Score Notation` lists them. The lyric view shows no other score. */
+    scoreNotation: string[];
     /** What the song object could not carry (comments, unknown fields …). */
     warnings: string[];
 }

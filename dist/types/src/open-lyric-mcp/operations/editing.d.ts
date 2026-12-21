@@ -33,6 +33,8 @@ export interface CreateSongInput {
     year?: string | number;
     /** The tune the lyrics are sung to. */
     melody?: string;
+    /** `1` or `"2.3.4"`. */
+    version?: string | number;
     attachments?: string[];
     strummingPatterns?: (string | {
         label?: string;
@@ -40,6 +42,8 @@ export interface CreateSongInput {
     })[];
     /** The compact performance order. Derived from `sections` when omitted. */
     structure?: string;
+    /** The scores the lyric view shows, in order. Default: all of `sections`. */
+    scoreNotation?: string[];
     /** Sections in written order. Default: one empty `Verse 1`. */
     sections?: {
         header: string;

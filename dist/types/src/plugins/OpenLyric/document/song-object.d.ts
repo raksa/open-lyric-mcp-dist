@@ -35,8 +35,12 @@ interface OpenLyricSongConfig {
     Keywords?: string[];
     Year?: string;
     Melody?: string;
+    /** `'2.3.4'` or `1`. Read back as text, so `1.10` keeps its zero. */
+    Version?: string | number;
     Attachments?: string[];
     'Strumming Patterns'?: OpenLyricSongStrummingPattern[];
+    /** The scores the lyric view shows, by section name. Without it, none. */
+    'Score Notation'?: string[];
 }
 interface OpenLyricSongSection {
     header: string;
