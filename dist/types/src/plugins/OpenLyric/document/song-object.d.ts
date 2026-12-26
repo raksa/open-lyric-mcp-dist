@@ -24,17 +24,37 @@ interface OpenLyricSongConfig {
     Subtitle?: string;
     Description?: string[];
     Artist?: string;
+    /** Who wrote the words. */
+    Lyricist?: string;
+    /** Who wrote the music. */
+    Composer?: string;
+    /** Who translated the words. */
+    Translator?: string;
     Copyright?: string;
+    /** The rights holder. */
+    Publisher?: string;
+    /** The CCLI song number, `'7068424'`. */
+    CCLI?: string;
     Locales?: string[];
     Key?: string;
+    /** The capo fret, `'2'`. */
+    Capo?: string;
     Tempo?: string;
     Time?: string;
+    /** Minutes and seconds, `'4:30'`. */
+    Duration?: string;
     Theme?: string;
     Genre?: string;
     Style?: string;
     Keywords?: string[];
+    /** The Bible passages the song draws on, `'Psalm 23; John 10:11'`. */
+    Scripture?: string;
     Year?: string;
     Melody?: string;
+    /** The album the song appears on. */
+    Album?: string;
+    /** The hymnal and the song's number in it, `'Hymns of Praise, 12'`. */
+    Songbook?: string;
     /** `'2.3.4'` or `1`. Read back as text, so `1.10` keeps its zero. */
     Version?: string | number;
     Attachments?: string[];

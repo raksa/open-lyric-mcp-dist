@@ -18,21 +18,41 @@ export interface CreateSongInput {
     subtitle?: string;
     description?: string | string[];
     artist?: string;
+    /** Who wrote the words. */
+    lyricist?: string;
+    /** Who wrote the music. */
+    composer?: string;
+    /** Who translated the words. */
+    translator?: string;
     copyright?: string;
+    /** The rights holder. */
+    publisher?: string;
+    /** The CCLI song number: `7068424` or `"7068424"`. */
+    ccli?: string | number;
     locales?: string[];
     key?: string;
+    /** The capo fret: `2` or `"2"`. */
+    capo?: string | number;
     /** `72` or `72bpm`. */
     tempo?: string | number;
     time?: string;
+    /** Minutes and seconds, `"4:30"`. */
+    duration?: string;
     theme?: string;
     genre?: string;
     style?: string;
     /** Written as one comma-separated line. */
     keywords?: string[];
+    /** The Bible passages the song draws on, `"Psalm 23; John 10:11"`. */
+    scripture?: string;
     /** `2024` or `"2024"`. */
     year?: string | number;
     /** The tune the lyrics are sung to. */
     melody?: string;
+    /** The album the song appears on. */
+    album?: string;
+    /** The hymnal and the song's number in it, `"Hymns of Praise, 12"`. */
+    songbook?: string;
     /** `1` or `"2.3.4"`. */
     version?: string | number;
     attachments?: string[];

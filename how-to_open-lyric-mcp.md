@@ -149,7 +149,7 @@ why — an unknown section, a file outside the roots, an invalid key.
 | --- | --- |
 | `validate_song` | Every diagnostic, from the editor's validator. |
 | `parse_song` | The song object `{ config, sections }` (schema: `open-lyric://schema/song.schema.json`) plus the Markdown `preamble` outside the fences. |
-| `get_song_info` | Title and metadata, Structure step by step (with undeclared and unused parts), the sections, every chord, attachments, strumming patterns, and the scores `Score Notation` lists (`scoreNotation`; empty when the field is missing, and then the lyric view shows no score). |
+| `get_song_info` | Title and metadata (every Config field that has a value, under its camel-case name: `lyricist`, `ccli`, `capo`, `songbook` …), Structure step by step (with undeclared and unused parts), the sections, every chord, attachments, strumming patterns, and the scores `Score Notation` lists (`scoreNotation`; empty when the field is missing, and then the lyric view shows no score). |
 | `list_sections` | Each section fence in written order: part name, type, line range, whether Structure plays it. |
 | `get_section` | One section's body lines (`section`: its part name, e.g. `Verse 1`). |
 | `explain_structure` | A Structure value read step by step (`structure`, optionally with the song to check it against). |
@@ -168,7 +168,7 @@ why — an unknown section, a file outside the roots, an invalid key.
 
 | Tool | |
 | --- | --- |
-| `create_song` | A new valid song from fields (`title` required; `key`, `tempo` — `72` becomes `72bpm` —, `time`, `locales`, `keywords`, `year`, `melody`, `version` — `1` or `"2.3.4"` —, `attachments`, `strummingPatterns`, `scoreNotation` — the `Score` sections to show, such as `["Score 1"]`; every one by default —, …) and `sections`. Structure defaults to every section once, in order, adjacent repeats merged (`Cx2`), without any `Score`: sheet music is never a step of it. |
+| `create_song` | A new valid song from fields (`title` required; `artist`, `lyricist`, `composer`, `translator`, `copyright`, `publisher`, `ccli` — `7068424` or `"7068424"` —, `key`, `capo` — `2` or `"2"` —, `tempo` — `72` becomes `72bpm` —, `time`, `duration` — `"4:30"` —, `locales`, `keywords`, `scripture`, `year`, `melody`, `album`, `songbook`, `version` — `1` or `"2.3.4"` —, `attachments`, `strummingPatterns`, `scoreNotation` — the `Score` sections to show, such as `["Score 1"]`; every one by default —, …) and `sections`. Structure defaults to every section once, in order, adjacent repeats merged (`Cx2`), without any `Score`: sheet music is never a step of it. |
 | `song_from_json` | A song object → notation, validated. |
 | `import_plain_text` | Plain text in Open Lyric's own text layout (what `render_song` `text` produces: title/artist lines, a `Key: G, Tempo: 68bpm, Time: 4/4` line, `Section:` headings, indented chord/lyric lines) → notation. Unknown section labels are mapped and reported. |
 | `set_config_field` | Set, replace, or (empty `value`) remove one Config field; a new field goes in canonical order. Title and Structure cannot be removed. |
@@ -204,7 +204,7 @@ key the song is rendered in (the markdown view keeps the key it is written in).
 This server draws no staves; the Open Lyric apps do. `text` has the scores last,
 and the lyric view has them over the sections. Both follow `Score Notation`.
 
-`export_song` `format`: `docx` (Word, from the markdown view), `pptx` (text
+`export_song` `format`: `docx` (Word, from the markdown view; its Author is the song's `Artist`, else `Lyricist` and `Composer`, its Tags the `Keywords`), `pptx` (text
 slides: a title slide, then each section in performance order, then the song
 notes the Structure leaves out; `theme`, default `dark`), `slideshow` (that
 same deck as one self-contained `.html` slide show page, the kind the editor's

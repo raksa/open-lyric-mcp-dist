@@ -1,5 +1,12 @@
 import '../headless.ts';
 import { createSvguitarData } from '../../plugins/OpenLyric/domain/chord-voicings.js';
+/**
+ * Music theory over a song: transposing the notation itself (every chord
+ * annotation and progression token, the notes of its sheet music, plus the
+ * Config `Key`), single chords,
+ * the chords of a key, and a chord's voicings on guitar or ukulele from the
+ * chord database the editor's chord popup uses.
+ */
 export interface SongTransposeOptions {
     /** The key to move to — one of the Config `Key` values. */
     toKey?: string;
